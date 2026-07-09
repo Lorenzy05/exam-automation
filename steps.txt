@@ -151,13 +151,53 @@ Solution: Make sure your file ends with .json
 ✅ You can see what's happening in the logs on the webpage
 
 
-============================================================
-   📞 Still Need Help?
-============================================================
+Go to Deepseek and upload : "Opgaven", "Corectievoorschrift"
 
-If something goes wrong:
-1. Take a screenshot of the black window (errors in red)
-2. Take a screenshot of the webpage (any error messages)
-3. Send them to IT support
+Copy those prompte into Deepseek
 
-============================================================
+'''
+我需要你从下面的 PDF 内容中提取所有题目和答案，生成一个 JSON 文件。
+
+## 提取规则
+
+1. 每个题目（Vraag）生成一个 JSON 对象，包含：
+   - "id": 题号，如 "Vraag 1"
+   - "score": 分值，如 "maximumscore 3"
+   - "introductie": 该题独立的背景介绍文字（如果有的话）
+   - "answer": 答案内容（从 correctievoorschrift 中提取）
+
+2. 每道题的 introductie 和 answer 是分开的：
+   - introductie 是题目开头的背景介绍（通常包含情境、公式、图表说明等）
+   - answer 是 correctievoorschrift 中的答案内容
+
+3. 数学公式处理：
+   - 行内公式用 \(...\) 包裹
+   - 独立公式用 \[...\] 包裹
+   - 保留所有数学符号和运算
+
+4. 换行处理：
+   - 保留原文的换行结构
+   - 列表项用 \n• 开头
+   - 多个段落用 \n\n 分隔
+
+5. 如果题目没有 introductie，则 "introductie": ""
+   - 如果题目没有答案，则 "answer": ""
+
+## 输出格式
+
+只输出 JSON 数组，不要添加任何额外文字。
+
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 3",
+    "introductie": "背景介绍文字...\n\n可能包含公式 \( E = mc^2 \)...",
+    "answer": "• 答案要点1\n• 答案要点2"
+  }
+]
+
+## PDF 内容
+
+[在这里粘贴 PDF 提取的文字]
+'''
+
