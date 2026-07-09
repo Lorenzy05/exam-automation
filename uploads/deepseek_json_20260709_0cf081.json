@@ -1,0 +1,107 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 3",
+    "answer": "• 200 (Hz)\n• 7000 (Hz)\n• 10 000 (Hz)"
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 3",
+    "answer": "• Er geldt: g³ = 0,5\n• Beschrijven hoe deze vergelijking opgelost kan worden\n• De gevraagde groeifactor is 0,794"
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 3",
+    "answer": "• Invullen van D = 100 levert T = 8·0,79^|100-80|\n• T = 8·0,79²⁰ = 0,071... (uur)\n• De conclusie: maximaal 4 minuten\n\nOpmerking: Als een kandidaat gerekend heeft met de in de vorige vraag berekende groeifactor in drie decimalen of met de groeifactor 0,5^t en correct heeft afgerond, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 3",
+    "answer": "• De vergelijking 70 = 20·log(p) – 26,02 moet worden opgelost\n• Beschrijven hoe deze vergelijking opgelost kan worden\n• Het antwoord: 63 000 (μPa)"
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 3",
+    "answer": "• Bij dubbele geluidsdruk is D = 20·log(2p) – 26,02\n• Dus D = 20·log(2) + 20·log(p) – 26,02\n• 20·log(2) ≈ 6 (dus de bewering is juist)\n\nOpmerkingen:\n- Als een kandidaat zich bij de beantwoording van deze vraag uitsluitend baseert op een of meer uitgewerkte getallenvoorbeelden, hiervoor geen scorepunten toekennen.\n- Als een kandidaat in het tweede antwoordelement de factor 20 voor log(p) is vergeten, maximaal 1 scorepunt voor deze vraag toekennen."
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 3",
+    "answer": "• M = 330/17 = 19,41...\n• V = (√(1+19,41...) − 1) / 19,41... = 0,181...\n• 0,181... × 330 = 60 (gram)"
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 3",
+    "answer": "• V = (√(1+500/f) − 1) / (500/f)\n• Dan volgt G = (√(1+500/f) − 1) / (500/f) × f\n• Dus G = f × (√(1+500/f) − 1) = √(f²+500f) − f\n\nof\n\n• V = f/500 · (√(1+500/f) − 1)\n• V = f/500 · √(1+500/f) − f/500 en dan volgt G = f/500 · √(1+500/f) − f/500 × f\n• Dus G = √(f²+500f) − f"
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 4",
+    "answer": "• Beschrijven hoe dV/dM (met de GR) kan worden bepaald\n• Een getekende schets van dV/dM\n• De grafiek van dV/dM ligt geheel onder de horizontale as, dus de grafiek van V is dalend (voor alle waarden van M)\n• Dus (naarmate de grootte van de fles toeneemt, neemt M toe en dus) neemt de optimale vullingsgraad af"
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 4",
+    "answer": "• Een eeneiige drieling bestaat uit drie genetisch identieke jongens of drie genetisch identieke meisjes, dus er zijn 2 samenstellingen voor een eeneiige drieling\n• Een twee-eiige drieling bestaat uit twee genetisch identieke jongens en één daarvan verschillende jongen of meisje, of bestaat uit twee genetisch identieke meisjes en één daarvan verschillende jongen of meisje, dus er zijn (2×2=)4 samenstellingen voor een twee-eiige drieling\n• Een drie-eiige drieling bestaat uit drie jongens, drie meisjes, twee jongens en een meisje of twee meisjes en een jongen, dus er zijn 4 samenstellingen voor een drie-eiige drieling\n• Het antwoord: (2+4+4=)10 (samenstellingen)\n\nof\n\n• Er zijn 3 samenstellingen met drie jongens, namelijk drie genetisch identieke jongens, twee genetisch identieke jongens en één daarvan verschillende jongen of drie onderling verschillende jongens\n• Er zijn 2 samenstellingen met twee jongens en één meisje, namelijk twee genetisch identieke jongens en een meisje of twee verschillende jongens en een meisje\n• Het aantal samenstellingen voor drie meisjes is gelijk aan het aantal samenstellingen voor drie jongens en het aantal samenstellingen voor twee meisjes en één jongen is gelijk aan het aantal samenstellingen voor twee jongens en één meisje\n• Het antwoord: 2×(3+2)=10 (samenstellingen)"
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 3",
+    "answer": "• In 1980 was het percentage drie(-plus)lingen: 25/180517 × 100 = 0,01384... (%) en in 1991 was dat: 124/196698 × 100 = 0,06304... (%)\n• De gevraagde toename is: (0,06304... - 0,01384...) / 0,01384... × 100%\n• Het antwoord: 355(%)\n\nof\n\n• Het aantal drie(-plus)lingen is 124/25 = 4,96 keer zo groot en het aantal geboorten is 196698/180517 = 1,089... keer zo groot\n• De gevraagde toename is (4,96/1,089... - 1) × 100%\n• Het antwoord: 355(%)"
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 3",
+    "answer": "• (Het betreft een rij van de vorm) P(n) = 100 × (89/100)^n\n• Hieruit volgt P(n) = 100 × 0,89^n\n• Dit geeft P(n) = 100 × 0,89^n\n\nof\n\n• In de formule P(n) = b·r^n is de groeifactor r = 89/100 = 0,89\n• Beschrijven hoe de vergelijking b·0,89^2 = 100 · 0,89² opgelost kan worden\n• (b = 8900 dus) P(n) = 8900 · 0,89^(n+2)"
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 4",
+    "answer": "• Het inzicht dat de formule voor P(n) verandert in P(n) = P(n-1) × (1/80), met P(2) = 100\n• Het inzicht dat de som ΣP(k) berekend moet worden van k=2 tot 9\n• ΣP(k) = 1,26...\n• Het antwoord: 98,7(%)\n\nof\n\n• Het berekenen van de som 1/80 + 1/80² + ... + 1/80^7 = 0,0126...\n• Dus 1,26...(%) is meerling\n• Het antwoord: 98,7(%)\n\nOpmerking: Voor het tweede antwoordalternatief mag voor het eerste antwoordelement voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 2",
+    "answer": "• (Het aantal hectare grasland in 1990 was) 150 000 / 0,14 = 1 071 428,... (of 150/0,14 = 1071,4... duizend)\n• Het antwoord: 1 071 428,... – 150 000 = 921 428,..., dus 921 000 (hectare) (of 1071,4... – 150 = 921,4..., dus 921 duizend (hectare))\n\nof\n\n• 150 000 × 86/14 = 921 428,..., dus 921 000 (hectare)\n(of 150 × 86/14 = 921,4..., dus 921 duizend (hectare))\n\nOpmerking: Voor het tweede antwoordalternatief mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 4",
+    "answer": "• Het aflezen van de percentages (–)9,6(%) in de periode 1990–2000 (en (–)7,8(%) in de periode 2001–2005)\n• De groeifactoren 0,904 in de periode 1990–2000 en 0,922 in de periode 2001–2005\n• Over de periode 1990–2005 is de groeifactor 0,904¹¹ × 0,922⁵\n• Het antwoord: (0,904¹¹ × 0,922⁵ = 0,219..., dus) 78(%)\n\nOpmerking: Voor het aflezen van de percentages mag een afleesmarge van 0,2% gehanteerd worden."
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 4",
+    "answer": "• (Voor de factor r van de rij geldt) r¹⁵ = 0,4\n• Dit geeft r = 0,9407...\n• De recursieve formule is P(t) = 0,941·P(t-1)\n• De beginterm is P(0) = 100\n\nof\n\n• Per 15 jaar geldt een factor 0,4\n• De recursieve formule is P(T) = 0,4·P(T-1)\n• T is per 15 jaar (dus T = 0 in 1990 en T = 1 in 2005)\n• De beginterm is P(0) = 100\n\nOpmerkingen:\n- Als de kandidaat gebruikmaakt van de recursieve formule voor een rekenkundige rij, voor deze vraag maximaal 1 scorepunt toekennen.\n- Als de kandidaat alleen de directe formule opstelt, voor deze vraag maximaal 2 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 4",
+    "answer": "• Voor grote waarden van T (is e^(−0,307T) ongeveer gelijk aan 0, dus) is 1420·e^(−0,307T) ongeveer gelijk aan 0\n• Dan is 1+1420·e^(−0,307T) ongeveer gelijk aan 1\n• 22 / (1+1420·e^(−0,307T)) is dan ongeveer gelijk aan 22\n• De gevraagde grenswaarde is (22+9=) 31 (gram)"
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 4",
+    "answer": "• De afgeleide van 1420·e^(−0,307·T) is 1420·e^(−0,307·T) · (−0,307)\n• Dus wordt de afgeleide van G gegeven door:\n  dG/dT = (22·1420·e^(−0,307·T)·0,307) / (1+1420·e^(−0,307·T))²\n  (of een gelijkwaardige uitdrukking)\n• Beschrijven hoe het maximum van dG/dT kan worden bepaald\n• Het antwoord: 1,7 (gram per mm)"
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 4",
+    "answer": "• De groeifactor per 7 jaar is 2600/400 = 6,5\n• De groeifactor per jaar is dus 6,5^(1/7) = 1,3065...\n• De waarde bij t=0 is 400 / 1,3065²¹ = 1,4565...\n• Een formule is dus S = 1,457 × 1,307^t\n\nof\n\n• De groeifactor per 7 jaar is 2600/400 = 6,5\n• De groeifactor per jaar is dus 6,5^(1/7) = 1,3065...\n• De waarde bij t=21 is 400\n• Een formule is dus S = 400 × 1,307^(t-21)\n\nOpmerkingen:\n- Als gerekend wordt met 400/2600^(1/7), voor deze vraag maximaal 2 scorepunten toekennen.\n- Als gerekend wordt met (2600/400)/7, voor deze vraag maximaal 2 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 4",
+    "answer": "• Beschrijven hoe de grenswaarde van W gevonden kan worden\n• De grenswaarde is 5500\n• 4540/5500 = 0,8254...\n• Het antwoord: 17,5(%) (lager)"
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 3",
+    "answer": "• De gemiddelde WAR-waarde per wedstrijd voor 24-jarigen is 0,26\n• Het salaris per WAR-punt is dus 0,66/0,26 = 2,538... (miljoen dollar)\n• 2,538... × 0,76 = 1,929... dus het antwoord: 1,93 (miljoen dollar)\n\nOpmerking: Het scorepunt voor het eerste antwoordelement kan alleen worden toegekend indien de afgelezen WAR-waarde ligt in het interval [0,25; 0,27]."
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 9",
+    "answer": "Een aanpak als:\n• De sinusfunctie is van de vorm W_sin(t) = a + b·sin(c(t-d)), met W_sin de waterstand t.o.v. NAP in cm en t de tijd in uren na laagwater\n• De amplitude van de sinusfunctie is (87-(-123))/2 = 105 cm, dus b = 105\n• (De periode van de sinusfunctie is 12 uur, dus) c = π/6 (of 0,523...)\n• (De evenwichtsstand is -18 cm t.o.v. NAP en bij t = 3 gaat de grafiek stijgend door de evenwichtsstand, dus) a = -18 en d = 3\n  (dus W_sin(t) = -18 + 105·sin(0,523...(t-3)))\n• Volgens de twaalfdelenregel stijgt het water het eerste uur na laagwater met 105/6 = 17,5 (cm)\n• Voor de eerste periode van de twaalfdelenregel geldt de formule W_twaalfdelenregel(t) = -123 + 17,5t\n• Het inzicht dat het maximale verschil tussen W_sin(t) = -18 + 105·sin(0,523...(t-3)) en W_twaalfdelenregel(t) = -123 + 17,5t bepaald moet worden (op het interval [0,1])\n• Beschrijven hoe dit maximale verschil gevonden kan worden\n• (Het maximale verschil is) 5,4 dus het antwoord is 54 (mm) (of 5,4 cm)"
+  }
+]

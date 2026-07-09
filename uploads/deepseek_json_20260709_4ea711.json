@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Vraag 1",
+    "introductie": "De laatste tientallen jaren wordt er door de overheid aandacht besteed aan duurzamer leven.\n\nOp de website milieucentraal.nl zijn onder andere de volgende tips over duurzamer douchen te vinden:\n\n- Gebruik een waterbesparende douchekop, die laat 7,2 liter water per minuut door in plaats van 10 liter water per minuut bij een gewone douchekop.\n- Douch korter, 5 minuten in plaats van 7,4 minuten.\n- Douch minder vaak, niet dagelijks, maar vijf keer per week en was je de andere twee keer bij de wastafel. Bij wassen bij de wastafel wordt gemiddeld maar 3 liter water per keer verbruikt.\n\nWe bekijken een Nederlander die dagelijks 7,4 minuten met een gewone douchekop doucht. Deze persoon besluit alle hierboven genoemde tips op te volgen. Hierdoor neemt het waterverbruik per week flink af."
+  },
+  {
+    "id": "Vraag 2",
+    "introductie": "Het water dat uit een douchekop komt, noemen we douchewater. In het vervolg van deze opgave nemen we het volgende aan:\n\n- De temperatuur van douchewater is gelijk aan 38 °C.\n- Tijdens een douchebeurt wordt 7,2 liter douchewater per minuut gebruikt.\n\nIn de meeste huishoudens wordt voor douchewater koud water met warm water vermengd. De verhouding tussen de hoeveelheid koud en warm water bepaalt de temperatuur van het douchewater.\n\nAls er 3,2 liter koud water van 10 °C met 4 liter warm water van 60 °C vermengd wordt, ontstaat er 7,2 liter douchewater van afgerond 38 °C. Bereken in één decimaal nauwkeurig de temperatuur in °C van dit douchewater."
+  },
+  {
+    "id": "Vraag 3",
+    "introductie": "Water verwarmen kost energie. Door gebruik te maken van douche warmteterugwinning kan er duurzamer worden gedoucht. Bij deze techniek wordt er uit het water dat het riool instroomt warmte gehaald, waardoor er minder energie nodig is om douchewater (van 38 °C) te verkrijgen. Het apparaat waarmee dit gebeurt, wordt een douche-wtw genoemd.\n\nAls er geen douche-wtw geïnstalleerd is, zijn de energiekosten tijdens een douchebeurt gemiddeld 5,8 cent per minuut.\n\nAls er wel een douche-wtw geïnstalleerd is, zijn de energiekosten voor een douchebeurt te berekenen met de formule:\nK = 5,75 + 2,92t\n\nHierin is K de energiekosten per douchebeurt in centen en t de tijd in minuten die een douchebeurt duurt, met t groter dan 0.\n\nEen vierpersoonshuishouden laat bij de verbouwing van de badkamer voor 650 euro een douche-wtw installeren. De energiekosten om douchewater te verkrijgen gaan hierdoor omlaag in vergelijking met de situatie zonder douche-wtw. We nemen aan dat alle vier de personen vijf dagen per week douchen en dat elke douchebeurt vijf minuten duurt. Op een bepaald moment zal dit huishouden met de douche-wtw in totaal net zoveel aan energiekosten voor het douchen bespaard hebben als dat de installatie van de douche-wtw gekost heeft."
+  },
+  {
+    "id": "Vraag 4",
+    "introductie": "Een punt in figuur 1 stelt niet de huurprijs van één appartement voor, maar de gemiddelde huurprijs van alle appartementen met dezelfde reistijd.\n\nVerhuurders van appartementen gebruiken soms de volgende vuistregel:\n\nVoor elke kamer meer in een appartement stijgt de huurprijs met ongeveer 25%.\n\nWe bekijken appartementen met een reistijd van 25 minuten."
+  },
+  {
+    "id": "Vraag 5",
+    "introductie": "In figuur 2 op de uitwerkbijlage zijn aan figuur 1 twee trendlijnen toegevoegd. In het vervolg van deze opgave gaan we uit van deze trendlijnen en niet meer van de individuele datapunten.\n\nWe bekijken een 1-kamerappartement met een reistijd van 15 minuten tot 42nd Street. Voor de huurprijs van dit appartement kun je ook een 3-kamerappartement huren. De reistijd tot 42nd Street vanaf dat 3-kamerappartement is wel langer dan de reistijd vanaf het 1-kamerappartement."
+  },
+  {
+    "id": "Vraag 6",
+    "introductie": "De formule die past bij de trendlijn van de 3-kamerappartementen is:\n\nH = 20 367 · r^(-0,571)\n\nHierin is H de huurprijs per maand van een 3-kamerappartement in dollars en r de reistijd tot 42nd Street in minuten."
+  },
+  {
+    "id": "Vraag 7",
+    "introductie": "Voor 1-kamerappartementen is de formule van de trendlijn:\n\nP = 5800 - 2572 · log(r)\n\nHierin is P de huurprijs per maand van een 1-kamerappartement in dollars en r de reistijd tot 42nd Street in minuten.\n\nEr zijn in New York bewoners van een 1-kamerappartement met een bepaalde reistijd tot 42nd Street die theoretisch minstens $75 huur zouden kunnen besparen door één minuut verder weg van 42nd Street in een ander 1-kamerappartement te gaan wonen.\n\nOfwel, voor deze bewoners geldt: als de reistijd tot 42nd Street met één minuut toeneemt, dan daalt de huurprijs met minstens $75."
+  },
+  {
+    "id": "Vraag 8",
+    "introductie": "Gedurende het hele jaar veranderen het tijdstip van zonsopkomst en het tijdstip van zonsondergang van dag tot dag. In de figuur zie je periodieke grafieken van de tijdstippen van de zonsopkomst en de zonsondergang in De Bilt voor een jaar met 365 dagen. In de figuur is geen rekening gehouden met de zomertijd.\n\nHet meest vroege tijdstip waarop de zon onder gaat is op 12 december om 16:30 uur. Het meest late tijdstip dat de zon onder gaat is in de zomer om 21:00 uur. Met behulp van deze gegevens kan voor het tijdstip van de zonsondergang een model opgesteld worden van de vorm:\n\nT_onder = a + b · sin(c(t - d))\n\nHierin is T_onder het tijdstip van de zonsondergang in uren en t de tijd in gehele dagen met t = 0 op 1 januari. Bijvoorbeeld bij 12 december hoort t = 345. Dit geeft T_onder = 16,5 dus de zon gaat dan onder om 16:30 uur.\n\nNa afronding van c en d geldt: T_onder = 18,75 + 2,25sin(0,0172(t - 71))."
+  },
+  {
+    "id": "Vraag 9",
+    "introductie": "Het model voor het tijdstip van de zonsopkomst is:\n\nT_op = 6,58 + 2,25sin(0,0172(t - 272))\n\nHierin is T_op het tijdstip van de zonsopkomst in uren en t de tijd in gehele dagen met t = 0 op 1 januari."
+  },
+  {
+    "id": "Vraag 10",
+    "introductie": "Het meest vroege tijdstip van zonsopkomst valt later in het jaar dan het meest late tijdstip van de zonsondergang."
+  },
+  {
+    "id": "Vraag 11",
+    "introductie": "Doordat het tijdstip van zonsopkomst en het tijdstip van zonsondergang gedurende het hele jaar veranderen, verandert gedurende het jaar ook de daglengte, dat is de tijd tussen zonsopkomst en zonsondergang.\n\nOp 21 maart begint op het noordelijk halfrond de lente. De daglengte neemt dan het meest toe."
+  },
+  {
+    "id": "Vraag 12",
+    "introductie": "In 2020 publiceerde de onderzoeker Charlie Giattino de resultaten van een onderzoek naar de welvaart in een land. Welvaart is een maat voor hoe goed mensen het financieel hebben en wordt (vaak) uitgedrukt in dollars.\n\nVolgens zijn onderzoek was de verdubbelingstijd van de welvaart in Duitsland in de periode 1850-1940 gelijk aan 47 jaar.\n\nVerder volgde uit het onderzoek dat de welvaart in Duitsland vanaf 1950 bij benadering toeneemt volgens de formule:\n\nW_D = 6742e^(0,0315t) (formule 1)\n\nHierin is W_D de welvaart in Duitsland in dollars en t de tijd in gehele jaren met t = 0 het jaar 1950.\n\nDe welvaart nam in de periode 1850-1940 langzamer toe dan dat hij sinds 1950 toeneemt."
+  },
+  {
+    "id": "Vraag 13",
+    "introductie": "Giattino deed ook onderzoek naar het verband tussen de welvaart in een land en het aantal uren dat een werknemer in dat land gemiddeld per jaar werkt. Voor Duitsland wordt dit verband gegeven door de formule:\n\nU_D = -529,4ln(W_D) + 6983 (formule 2)\n\nHierin is U_D het aantal uren dat een werknemer in Duitsland gemiddeld per jaar werkt en W_D de welvaart in Duitsland in dollars. Op basis van formule 2 concludeerde Giattino dat naarmate de welvaart toeneemt, het aantal gewerkte uren afneemt.\n\nAls de welvaart in Duitsland met 50% toeneemt, dan neemt het gemiddeld aantal gewerkte uren per werknemer per jaar met een vast aantal af."
+  },
+  {
+    "id": "Vraag 14",
+    "introductie": "Als in Duitsland de welvaart toeneemt dan neemt het gemiddeld aantal gewerkte uren per werknemer per jaar sneller af bij een hogere welvaart dan bij een lagere welvaart."
+  },
+  {
+    "id": "Vraag 15",
+    "introductie": "Door formule 1 en formule 2 te combineren, kan een formule opgesteld worden die het verband benadert tussen het gemiddeld aantal gewerkte uren per werknemer per jaar in Duitsland en het jaar. Deze formule is van de vorm U_D = p·t + q."
+  },
+  {
+    "id": "Vraag 16",
+    "introductie": "In Nederland groeit de welvaart bij benadering ook exponentieel sinds 1950. In 1960 was de welvaart in Nederland $11 529 en in 2000 was dat $34 497. Uit de gegevens volgt dat de welvaart in Nederland kan worden beschreven met de formule:\n\nW_N = 8766 · 1,028^t (formule 3)\n\nHierin is W_N de welvaart in Nederland in dollars en t de tijd in gehele jaren met t = 0 het jaar 1950.\n\nIn formule 3 is de beginhoeveelheid afgerond op helen tot 8766 en de jaarlijkse groeifactor is afgerond op drie decimalen tot 1,028."
+  },
+  {
+    "id": "Vraag 17",
+    "introductie": "In 1950 was de welvaart in Nederland groter dan in Duitsland. Bovendien nam de welvaart in Nederland toen sneller toe dan die in Duitsland. Decennia later haalde de welvaart in Duitsland die in Nederland in. Hieruit volgt dat vanaf een bepaald moment de welvaart in Duitsland sneller toenam dan die in Nederland."
+  },
+  {
+    "id": "Vraag 18",
+    "introductie": "Studenten van de Technische Universiteit Eindhoven hebben in 2016 een brug van kratten gebouwd. Zie de foto. Naast de foto zie je ook een afbeelding van een computeranimatie uit de ontwerpfase van de krattenbrug.\n\nDe krattenbrug bestaat uit twee even grote torens met daartussen een overspanning.\n\nElke toren bestaat uit 29 lagen gestapelde kratten. De bovenste laag geven we nummer 1, de laag direct daaronder nummer 2, enzovoorts.\n\nVoor de bovenste 11 lagen geldt voor het aantal kratten per laag:\n\nA(n) = 3,5n + 3,5 voor lagen met een oneven nummer\nA(n) = 3,5n + 3 voor lagen met een even nummer\n\nHierin is A(n) het aantal kratten en n het nummer van de laag.\n\nElke laag (behalve de bovenste laag natuurlijk) met een oneven nummer heeft eenzelfde aantal kratten meer dan de direct daarboven gelegen laag met een even nummer."
+  },
+  {
+    "id": "Vraag 19",
+    "introductie": "Neem aan dat voor de overspanning in totaal 4950 kratten zijn gebruikt. Voor beide torens geldt dat laag 12 tot en met laag 29 elk evenveel kratten bevatte als laag 11."
+  },
+  {
+    "id": "Vraag 20",
+    "introductie": "Op de foto is te zien dat de krattenbrug over een rivier is gebouwd. Deze rivier, de Dommel, stroomt midden onder de brug door. In de figuur is de situatie schematisch weergegeven in een assenstelsel. In deze figuur zijn van de brug alleen de torens en de onderkant van de overspanning weergegeven. Deze onderkant noemen we de boog.\n\nIn de figuur is de grond als x-as genomen en gaat de y-as door het hoogste punt van de boog.\n\nVerder zijn de volgende gegevens bekend, zie de figuur:\n- De boog is 26,7 meter breed.\n- De maximale hoogte van de boog is 5,3 meter ten opzichte van de grond.\n- De Dommel is 9,0 meter breed.\n\nVoor de boog kan een formule worden opgesteld van de vorm y = a·x² + b.\n\nEen persoon met een lengte van 1,90 meter loopt op een afstand van 6 meter van de waterkant onder de brug door."
+  },
+  {
+    "id": "Vraag 21",
+    "introductie": "In deze opgave bekijken we de tweepersoonsvariant van het spel Quoridor dat gespeeld wordt met een witte en een zwarte pion en meerdere muurtjes op een speelbord van negen bij negen velden. Zie foto 1.\n\nHet doel van het spel is om met je pion zo snel mogelijk de overkant van het speelbord te bereiken. Om beurten doen de spelers een zet. Een zet bestaat uit het verplaatsen van de eigen pion of het neerzetten van een nieuw muurtje. In deze opgave kijken we alleen naar het neerzetten van de eerste twee muurtjes waarbij de pionnen niet verplaatst worden.\n\nDe velden zijn vierkantjes en de muurtjes worden in de gleuven tussen de velden neergezet. De muurtjes zijn identiek en even lang als twee velden en één gleuf. De muurtjes worden zo neergezet dat zich aan elke zijde van het muurtje precies twee velden en een gleuf bevinden. Zie foto 2. De letters in foto 2 staan niet echt op het speelbord, maar die zijn toegevoegd om de velden een naam te geven.\n\nMuurtjes kunnen niet geheel of gedeeltelijk over elkaar heen neergezet worden, daarom zijn er met elk neergezet muurtje minder mogelijkheden om een volgend muurtje neer te zetten.\n\nHet muurtje op foto 2 staat ergens midden op het speelbord. Het volgende muurtje kan niet op een van de volgende vier plaatsen neergezet worden: rechts van A en B, rechts van B en C, rechts van C en D, onder B en F.\n\nAls het eerste muurtje ergens midden op het bord neergezet is, dan zijn er dus vier plaatsen minder om het tweede muurtje neer te zetten. Grenst het eerste muurtje met een uiteinde aan de rand van het speelbord, dan zijn er drie plaatsen minder om het tweede muurtje neer te zetten.\n\nOp foto 1 zie je een mogelijke situatie waarin beide spelers een muurtje hebben neergezet en de witte en zwarte pion nog op hun startpositie staan."
+  }
+]

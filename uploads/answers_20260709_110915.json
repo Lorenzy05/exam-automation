@@ -1,0 +1,128 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 2",
+    "introductie": "Voor twee-onder-een-kapwoningen hanteert Amsterdam het volgende lineaire model:\n\n\\[H_{\\text{twee}} = -5,63V + 2366,67 \\text{ met } 30 \\le V \\le 250\\]\n\nHierin zijn Htwee de herbouwkosten voor een twee-onder-een-kapwoning in euro's per m2 vloeroppervlak en is V het vloeroppervlak van de woning in m2.",
+    "answer": "• Htwee = 1353,27 (euro per m2)\n• 1353,27·180 = 243 588,6 (en dat is afgerond 243 600 (euro))"
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 5",
+    "introductie": "Voor portiekflats met 30 ≤ V ≤ 180 wordt ook een lineair model voor de herbouwkosten per m2 vloeroppervlak (Hportiek) gehanteerd. Dit model is gebaseerd op de volgende gegevens:\n\nV (in m2): 50 | 90\nHportiek (in euro's per m2): 2429 | 2080",
+    "answer": "• (Hportiek = aV + b met) (a =) (2080 - 2429)/(90 - 50) = -8,725\n• (Bijvoorbeeld V = 50 en Hportiek = 2429 geeft) -8,725·50 + b = 2429, dus b = 2865,25 (dus Hportiek = -8,725V + 2865,25)\n• Dus de herbouwkosten zijn (-8,725V + 2865,25)·V\n• Beschrijven hoe het maximum van (-8,725V + 2865,25)·V gevonden kan worden\n• Het gevraagde antwoord is 235 200 (euro)"
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 4",
+    "introductie": "De formule die wordt gebruikt is van de vorm Hhoek = b · g^V + 1375 met 30 ≤ V ≤ 250.\n\nOp de grafiek in de figuur liggen de punten (30, 3480) en (250, 1387).",
+    "answer": "• De vergelijkingen b·g^30 + 1375 = 3480 en b·g^250 + 1375 = 1387 opstellen (of twee gelijkwaardige vergelijkingen)\n• Hieruit volgt g^220 = 2105/12105\n• Dit geeft g = (2105/12105)^(1/220) (= 0,97678..), dus de gevraagde waarde van g is 0,9768\n• (Bijvoorbeeld) b·0,97678...^30 = 2105 geeft (b = 2105/0,97678...^30 = 4258,5..., dus) de gevraagde waarde van b is 4259\n\nOpmerking: Als gerekend is met g^220 = 1387/3480, voor deze vraag maximaal 3 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 4",
+    "introductie": "In de regelgeving hanteert men ook de volgende (nauwkeuriger) formule voor hoekwoningen:\n\n\\[H_{\\text{hoek}} = e^{-0.02359V + 8.36} + 1375 \\text{ met } 30 \\le V \\le 250\\]\n\nHierin zijn Hhoek de herbouwkosten voor een hoekwoning in euro's per m2 vloeroppervlak en is V het vloeroppervlak van de woning in m2.\n\nDe herbouwkosten van een hoekwoning zijn soms lager dan die van een twee-onder-een-kapwoning met hetzelfde vloeroppervlak.",
+    "answer": "• De vergelijking (e^(-0,02359V+8,36) + 1375)·V = (-5,63V + 2366,67)·V ofwel e^(-0,02359V+8,36) + 1375 = -5,63V + 2366,67 moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Dit geeft V = 94,5... en V = 157,7...\n• Het antwoord: vanaf 95 tot en met 157 (m2)\n\nOpmerking: Als gerekend is met de bij vraag 3 gevonden formule, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 3",
+    "introductie": "De formule Hhoek = e^(-0,02359V+8,36) + 1375 is te herleiden tot de vorm Hhoek = b·g^V + 1375.",
+    "answer": "• e^(-0,02359V+8,36) = e^8,36 · e^(-0,02359V)\n• e^(-0,02359V) = (e^(-0,02359))^V\n• De gevraagde waarden zijn b = 4273 en g = 0,9767"
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 4",
+    "introductie": "De formule die men voor tussenwoningen gebruikt, is:\n\n\\[H_{\\text{tussen}} = e^{-0,02398V+8,144} + 1144 \\text{ met } 30 \\le V \\le 250\\]\n\nHierin zijn Htussen de herbouwkosten voor een tussenwoning in euro's per m2 vloeroppervlak en is V weer het vloeroppervlak van de woning in m2.\n\nIn elk model gaat men ervan uit dat de herbouwkosten per m2 afnemen naarmate het vloeroppervlak groter is. De mate waarin de herbouwkosten per m2 afnemen, verschilt per model.",
+    "answer": "• dHhoek/dV = -0,02359·e^(-0,02359V+8,36)\n• dHtussen/dV = -0,02398·e^(-0,02398V+8,144)\n• Een schets van beide afgeleiden in één figuur (op het domein [30, 250]), waarbij duidelijk onderscheid is gemaakt tussen beide afgeleiden\n• De grafiek van dHhoek/dV ligt (op het domein [30,250]) verder onder de V-as dan de grafiek van dHtussen/dV, dus de mate waarin de herbouwkosten per m2 afnemen, is groter bij hoekwoningen (dan bij tussenwoningen)\n\nOpmerkingen:\n– Als de kettingregel niet is gebruikt, voor deze vraag maximaal 2 scorepunten toekennen.\n– Als gerekend is met de afgeleide van de bij vraag 5 gevonden formule, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 3",
+    "introductie": "Model 1:\n\n\\[P_n = r \\cdot P_{n-1}\\]\n\\[P_0 = c\\]\n\nIn dit model geldt:\n– Pn is de populatiefractie na n jaar. Dat is de grootte van de populatie als deel van de maximale populatie. Pn is dus een getal tussen 0 en 1.\n– c is de startpopulatiefractie. Ook dit getal wordt uitgedrukt als een deel van de maximale populatie (en dus geldt 0 < c < 1).\n– r is de reproductiefactor: een getal dat aangeeft hoe snel een populatie zich per jaar uitbreidt.\n\nNeem aan dat in een bepaald bosrijk gebied een populatie van 165 vossen leeft. De reproductiefactor van de vossen in dit gebied is 1,28 en in het gebied is plaats voor maximaal 500 vossen.",
+    "answer": "• Er geldt c = 165/500 = 0,33\n• Het inzicht dat gezocht moet worden naar de waarde van n waarvoor geldt Pn = 1\n• Het geven van ten minste de waarden P4 = 0,885... en P5 = 1,133..., dus na 5 jaar\n\nof\n\n• (Het is een meetkundige rij en) c = 0,33 (dus de populatie kan worden beschreven met de formule Pn = 0,33·1,28^n)\n• Het inzicht dat 0,33·1,28^n = 1 moet worden opgelost\n• Dit geeft n = 4,49... , dus na 5 jaar"
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 3",
+    "introductie": "Model 2 (logistisch model):\n\n\\[P_n = r \\cdot P_{n-1} \\cdot (1 - P_{n-1})\\]\n\\[P_0 = c\\]\n\nDe variabelen in dit model hebben dezelfde betekenis als in model 1.\n\nDe Oostvaardersplassen is een natuurgebied in de buurt van Lelystad. In 2020 leefden er in dit gebied een groot aantal edelherten. Door dit grote aantal konden andere diersoorten, voornamelijk vogels, zich niet meer goed ontwikkelen. Mede daarom wordt sinds 2021 de populatie door het afschieten van de dieren stabiel gehouden op 500 edelherten.\n\nNeem aan dat er maximaal 2000 edelherten in de Oostvaardersplassen kunnen leven. Er geldt vanaf 2021 dat r = 1,58 en c = 0,25.",
+    "answer": "• Beschrijven hoe P2 berekend kan worden\n• P2 = 0,329... en dat komt overeen met 658 (of 659) edelherten\n• Dat is dus een toename van 158 (of 159) edelherten"
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 3",
+    "introductie": "In de rest van deze opgave gaan we bekijken hoe model 2 zich gedraagt bij verschillende waarden van r.\n\nAls je voor r een getal tussen de 0 en 1 invult, dan nadert P voor iedere startwaarde c (met 0 < c < 1) naar 0.",
+    "answer": "Een redenering als:\n• Om Pn te berekenen moet je de drie getallen r, Pn-1 en 1-Pn-1 met elkaar vermenigvuldigen\n• (Pn-1 is een getal tussen 0 en 1, dus) 1-Pn-1 is een getal tussen 0 en 1\n• Omdat je steeds vermenigvuldigt met een getal tussen 0 en 1 zal de uitkomst steeds kleiner worden, en dus nadert de uitkomst (Pn) op den duur naar 0"
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 3",
+    "introductie": "Voor waarden van r groter dan 1 wordt het model erg onvoorspelbaar.\n\nIn de figuur is de grafiek getekend voor r = 3,15 en c = 0,25. Er is te zien dat de waarde van P op den duur heen en weer gaat springen tussen twee vaste waarden.",
+    "answer": "• Beschrijven hoe de gevraagde waarden kunnen worden berekend\n• De ene waarde is 0,53\n• De andere waarde is 0,78"
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 2",
+    "introductie": "Teksten bestaan uit woorden (en leestekens, maar die laten we in deze opgave buiten beschouwing). Deze woorden zijn niet allemaal verschillend. Dat wil zeggen dat ze niet allemaal uniek zijn. Hoe meer unieke woorden je naar verhouding tegenkomt, hoe moeilijker de tekst is.\n\nIn deze opgave kijken we naar het percentage unieke woorden in een tekst. Dit percentage wordt bepaald aan de hand van twee grootheden:\nU: het aantal unieke woorden in een stuk tekst;\nT: het totaal aantal woorden in dat stuk tekst.\n\nWe bekijken de eerste twee zinnen van deze opgave:\n\"Teksten bestaan uit woorden (en leestekens, maar die laten we in deze opgave buiten beschouwing). Deze woorden zijn niet allemaal verschillend.\"",
+    "answer": "• T = 21 en U = 19 ('woorden' en 'deze' komen twee keer voor)\n• (19/21)·100 = 90,4... dus het gevraagde percentage is 90\n\nOpmerking: Als een kandidaat uitgaat van U=17 en daardoor in het eindantwoord uitkomt op het percentage 81, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 5",
+    "introductie": "Van het boek On The Origin of Species van Charles Darwin is het verband tussen U en T bepaald. Zie figuur 1.\n\nOn The Origin of Species bevat in totaal 191 740 woorden en er komen 8842 unieke woorden in voor. Naarmate je verder leest, kom je steeds minder nieuwe unieke woorden tegen. Als je een kwart van dit boek hebt gelezen, ben je al meer dan de helft van het totaal aantal unieke woorden tegengekomen.",
+    "answer": "• Een kwart van het boek is 191740/4 = 47 935 woorden en log(47 935) = 4,68...\n• 47 935 zit (0,68...·4 =) 2,7 cm rechts van 10 000\n• Met behulp van de figuur de bijbehorende waarde aflezen op de verticale as\n• Deze waarde is 10^(3+0,75) = 5623\n• (5623/8842)·100 = 63,5... dus het gevraagde percentage is 64\n\nOpmerkingen:\n– Bij het aflezen is een marge van 1 mm toegestaan.\n– Als de kandidaat geen gebruikmaakt van de logaritmische schaal op (een van) de assen, voor deze vraag maximaal 2 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 2",
+    "introductie": "De taalkundige Gustav Herdan ontdekte een algemeen verband tussen U en T voor grotere teksten. Dit verband werd door Harold Stanley Heap bekendgemaakt en wordt de wet van Herdan-Heap genoemd.\n\nDe internationale nieuwsdienst Reuters heeft een database – de zogeheten RCV1 – beschikbaar gesteld ten behoeve van taalonderzoek. Onderzoekers hebben voor RCV1 het verband tussen U en T bepaald. Zie figuur 2, waarin log(U) tegen log(T) is uitgezet.\n\nDe grafiek in figuur 2 geeft het werkelijke verband tussen U en T in RCV1 en de gestippelde lijn geeft een benadering volgens de wet van Herdan-Heap.",
+    "answer": "• 7432 < 10 000 (of: log(7432) = 3,8...) dus je moet links van de waarde log(T) = 4 kijken\n• Daar liggen de grafiek en de stippellijn uit elkaar, dus de tekst voldoet niet aan de wet van Herdan-Heap"
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 3",
+    "introductie": "Een formule voor de gestippelde lijn in figuur 2 is log(U) = 0,49·log(T) + 1,64.",
+    "answer": "• De vergelijking log(U) = 0,49·log(1000000) + 1,64 moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• (U = 38 018,... dus) het gevraagde aantal is 38 000"
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 4",
+    "introductie": "De formule log(U) = 0,49·log(T) + 1,64 kan worden herleid tot de vorm U = c · T^n.",
+    "answer": "• Uit log(U) = 0,49·log(T) + 1,64 volgt U = 10^(0,49·log(T) + 1,64)\n• Dit geeft U = 10^(log(T^0,49) + 1,64)\n• Hieruit volgt U = T^0,49 · 10^1,64\n• (10^1,64 = 43,65... dus) de gevraagde waarde van c is 43,7\n\nof\n\n• Uit log(U) = 0,49·log(T) + 1,64 volgt log(U) = log(T^0,49) + log(10^1,64)\n• Dit geeft log(U) = log(T^0,49 · 10^1,64)\n• Hieruit volgt U = 10^(log(T^0,49)) · 10^1,64 = T^0,49 · 10^1,64\n• (10^1,64 = 43,65... dus) de gevraagde waarde van c is 43,7"
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 4",
+    "introductie": "Na afronding van c op gehelen geldt U = 44 · T^0,49.\n\nNaarmate je vanaf het begin onafgebroken verder leest in RCV1, komen er steeds minder unieke woorden bij. Vanaf een bepaald totaal aantal woorden komt er (gemiddeld) minder dan één uniek woord per 50 woorden bij.",
+    "answer": "• Het inzicht dat gebruik moet worden gemaakt van het verschil tussen U(T + 50) en U(T)\n• De vergelijking 44(T + 50)^0,49 – 44T^0,49 = 1 moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Het antwoord: (dit geeft T = 883 688,..., dus bij) 884 000 (woorden)\n\nof\n\n• Het inzicht dat gebruik moet worden gemaakt van het verschil tussen U(T + 50) en U(T)\n• Een aanpak (met tabellen) waarbij in ieder geval gegeven wordt: (U(883 000) = 36 055,657... en U(883 050) = 36 056,658..., dus) U(883 050) – U(883 000) = 1,000... (>1) en (U(884 000) = 36 075,660... en U(884 050) = 36 076,659..., dus) U(884 050) – U(884 000) = 0,999... (<1)\n• Het antwoord: (dus bij) 884 000 (woorden)\n\nof\n\n• Er moet (bij benadering) gelden: de afgeleide is (kleiner dan) 1/50 (of 0,02)\n• dU/dT = 0,49 · 44T^(-0,51) = 21,56T^(-0,51)\n• Beschrijven hoe de vergelijking 0,49 · 44T^(-0,51) = 0,02 kan worden opgelost\n• Het antwoord: (dit geeft T = 883 713,..., dus bij) 884 000 (woorden)\n\nOpmerkingen:\n– Voor het tweede antwoordalternatief mag voor het tweede antwoordelement voor een niet volledig juist antwoord 1 scorepunt worden toegekend.\n– Als een kandidaat is uitgegaan van een nauwkeuriger waarde van c uit de vorige vraag, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 3",
+    "introductie": "De London Eye is een reuzenrad in London. Zie de foto.\n\nEen toerist heeft een kaartje gekocht waarmee hij zelf een dagprogramma kan samenstellen. Zo'n dagprogramma bestaat uit een bezoek aan de London Eye en aan nog twee andere attracties. Die twee andere attracties mag hij kiezen uit vijf bekende attracties in London. De toerist mag zelf bepalen in welke volgorde hij de drie attracties bezoekt.",
+    "answer": "• Er zijn 5 boven 2 = 10 verschillende tweetallen attracties mogelijk (naast de London Eye)\n• 3 attracties kun je op 3! = 6 manieren rangschikken\n• Dus er zijn (10·6 =) 60 mogelijke dagprogramma's\n\nof\n\n• Als tweede attractie (naast de London Eye) kun je kiezen uit 5 mogelijkheden en daarnaast kun je als derde attractie nog kiezen uit 4 mogelijkheden (dus 5·4 = 20 mogelijke combinaties voor deze twee attracties samen)\n• De London Eye kun je als eerste, tweede of derde bezoeken (dus 3 mogelijkheden)\n• Dus er zijn (20·3 =) 60 mogelijke dagprogramma's"
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 2",
+    "introductie": "De London Eye heeft 32 gondels, waarin de bezoekers plaatsnemen. Eén rondgang van een gondel duurt precies 30 minuten. De grafiek in de figuur hoort bij de hoogte van een van de gondels.\n\nBij deze grafiek hoort de formule h = 75 + 60·sin(0,209t). Hierbij is h de hoogte van de gondel boven de grond in meters en t de tijd in minuten met t = 0 om 11.00 uur 's ochtends.\n\nDeze grafiek hoort echter niet bij de gondel die zich om 11.00 uur bij het instapplatform in het laagste punt bevindt. De grafiek van de gondel die zich om 11.00 uur in het laagste punt bevindt, heeft een formule van de vorm h = 75 + 60·sin(0,209(t − d)).",
+    "answer": "• (Eén rondgang duurt) 30 minuten, een kwart hiervan is 7,5 minuten\n• Een mogelijke waarde van d is 7,5"
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 5",
+    "introductie": "Hoe hoger je in het reuzenrad komt, hoe verder je kunt kijken. Met de formule a = √(h² + 12742000h), waarbij a de maximale kijkafstand in meters is en h de hoogte boven de grond in meters, kun je benaderen hoe ver je kunt kijken vanaf een bepaalde hoogte boven de grond.",
+    "answer": "• Een tijdstip waarop h = 75 + 60·sin(0,209t) de evenwichtsstand passeert, bijvoorbeeld t = 0\n• De maximale helling van de grafiek van h is te berekenen met [dh/dt] op t=0\n• Beschrijven hoe deze waarde gevonden kan worden\n• De maximale helling is 12,54 (meter/minuut)\n• (12,54·60/1000·3,6 = 0,7524 dus) de gevraagde snelheid is 0,75 (km/uur)"
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 5",
+    "introductie": "Windsor Castle ligt hemelsbreed 40 kilometer van de London Eye vandaan. Op een heldere dag kun je vanuit de London Eye Windsor Castle zien liggen.",
+    "answer": "• Beschrijven hoe de vergelijking √(h² + 12 742 000h) = 40 000 kan worden opgelost\n• Het antwoord h = 125,56...\n• Beschrijven hoe de vergelijking 75 + 60·sin(0,209t) = 125,56... kan worden opgelost\n• Dit geeft de antwoorden t = 4,79... en t = 10,23...\n• Het antwoord (10,23... – 4,79... =) 5,4..., dus 5 minuten"
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 7",
+    "introductie": "Voor reizigers met het openbaar vervoer verkoopt de NS de zogenaamde NS Flex-abonnementen. Je kunt dan voor elke maand opnieuw het abonnement kiezen waarmee je in die maand in totaal de laagste kosten hebt.\n\nDrie van deze Flex-abonnementen zijn Dal Voordeel, Altijd Voordeel en Dal Vrij. In de tabel staan voor deze abonnementen de kosten per maand aangegeven en de kortingen die bij deze abonnementen gegeven worden. In deze opgave beperken we ons tot deze drie abonnementen.\n\ntabel:\nDal Voordeel: € 5,- per maand, 40% korting in het weekend, 40% korting buiten de spits, geen korting in de spits\nAltijd Voordeel: € 23,- per maand, 40% korting in het weekend, 40% korting buiten de spits, 20% korting in de spits\nDal Vrij: € 105,- per maand, onbeperkt reizen in het weekend, onbeperkt reizen buiten de spits, geen korting in de spits\n\nEefje woont in Enschede en werkt in Deventer. Ze reist altijd met de trein naar haar werk. Het aantal dagen dat ze per maand moet reizen is verschillend. Eefje wil een schema maken waaruit ze voor elk mogelijk aantal reisdagen per maand kan aflezen welk abonnement voor haar het voordeligst is.\n\nVoor het maken van dit schema moet rekening gehouden worden met de volgende gegevens:\n– Eefjes werkdagen zijn van maandag tot en met donderdag.\n– Eefjes heenreis is met de trein van 6.16 uur vanuit Enschede.\n– Eefjes terugreis is met de trein van 17.30 uur vanuit Deventer.\n– Eefje reist altijd 2e klas en via de goedkoopste route.\n– Eefje reist alleen voor haar werk met de trein.\n– De spits is op werkdagen van 6.30 tot 9.00 uur en van 16.00 tot 18.30 uur.\n– Het tijdstip waarop je incheckt, bepaalt de korting die wordt berekend voor de hele reis.\n– Een enkele reis Enschede-Deventer vol tarief 2e klas kost € 12,10.",
+    "answer": "Na berekening kan een schema gemaakt worden als:\n\naantal reisdagen per maand | Dal Voordeel | Altijd Voordeel | Dal Vrij\nminder dan 8 | Dal Voordeel | — | —\nminimaal 8, maximaal 16 | — | Altijd Voordeel | —\n17 of meer | — | — | Dal Vrij\n\n• Met Dal Voordeel moet 0,6+1 = 1,6 keer het vol tarief per reisdag worden betaald; met Altijd Voordeel 0,6+0,8 = 1,4 keer het vol tarief per reisdag; met Dal Vrij 0+1 = 1 keer het vol tarief per reisdag\n• Met Dal Voordeel kost een reisdag 1,6·12,10 = 19,36 (euro); met Altijd Voordeel kost een reisdag 1,4·12,10 = 16,94 (euro); met Dal Vrij kost een reisdag 1·12,10 = 12,10 (euro)\n• Bij x reisdagen per maand zijn de kosten per abonnement:\n  Dal Voordeel: K_Dal Voordeel = 5 + 19,36x\n  Altijd Voordeel: K_Altijd Voordeel = 23 + 16,94x\n  Dal Vrij: K_Dal Vrij = 105 + 12,10x\n• Het inzicht dat de snijpunten van K_Dal Voordeel en K_Altijd Voordeel en van K_Altijd Voordeel en K_Dal Vrij berekend moeten worden\n• K_Dal Voordeel = K_Altijd Voordeel geeft x = 7,4...\n• K_Altijd Voordeel = K_Dal Vrij geeft x = 16,9...\n• Het antwoord: een schema zoals bovenaan het antwoordmodel van deze vraag is weergegeven\n\nof\n\n• Met Dal Voordeel moet 0,6+1 = 1,6 keer het vol tarief per reisdag worden betaald; met Altijd Voordeel 0,6+0,8 = 1,4 keer het vol tarief per reisdag; met Dal Vrij 0+1 = 1 keer het vol tarief per reisdag\n• Met Dal Voordeel kost een reisdag 1,6·12,10 = 19,36 (euro); met Altijd Voordeel kost een reisdag 1,4·12,10 = 16,94 (euro); met Dal Vrij kost een reisdag 1·12,10 = 12,10 (euro)\n• Een schema als:\n  reisdagen | Dal Voordeel | Altijd Voordeel | Dal Vrij\n  1 | € 24,36 | € 39,94 | € 117,10\n  ...\n  7 | € 140,52 | € 141,58 | —\n  8 | € 159,88 | € 158,52 | —\n  ...\n  16 | € 294,04 | € 298,60 | —\n  17 | € 310,98 | € 310,70 | —\n• Het antwoord: een schema zoals bovenaan het antwoordmodel van deze vraag is weergegeven of in het hierboven gegeven schema duidelijk aangegeven bij welke aantallen reisdagen de verschillende abonnementen het voordeligst zijn\n\nOpmerkingen bij het tweede antwoordalternatief:\n– De tabel moet minstens de waarden die hierboven gegeven zijn voor 7, 8, 16 en 17 reisdagen bevatten.\n– Bij het derde antwoordelement voor elke fout in de waarden bij 7, 8, 16 en 17 reisdagen 1 scorepunt in mindering brengen.\n\nof\n\n• Met Dal Voordeel moet 0,6+1 = 1,6 keer het vol tarief per reisdag worden betaald; met Altijd Voordeel 0,6+0,8 = 1,4 keer het vol tarief per reisdag; met Dal Vrij 0+1 = 1 keer het vol tarief per reisdag\n• Met Dal Voordeel kost een reisdag 1,6·12,10 = 19,36 (euro); met Altijd Voordeel kost een reisdag 1,4·12,10 = 16,94 (euro); met Dal Vrij kost een reisdag 1·12,10 = 12,10 (euro)\n• Met Dal Voordeel is een reisdag (19,36 – 16,94 =) 2,42 (euro) duurder dan met Altijd Voordeel; met Altijd Voordeel is een reisdag (16,94 – 12,10 =) 4,84 (euro) duurder dan met Dal Vrij\n• De vaste kosten zijn bij Dal Voordeel (23 – 5 =) 18 (euro) per maand lager dan bij Altijd Voordeel; de vaste kosten zijn bij Altijd Voordeel (105 – 23 =) 82 (euro) per maand lager dan bij Dal Vrij\n• Om de grens te bepalen tussen Dal Voordeel en Altijd Voordeel: 18/2,42 = 7,4...\n• Om de grens te bepalen tussen Altijd Voordeel en Dal Vrij: 82/4,84 = 16,9...\n• Het antwoord: een schema zoals bovenaan het antwoordmodel van deze vraag is weergegeven"
+  }
+]

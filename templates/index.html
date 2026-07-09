@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Exam Answer Auto-Filler</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            font-family: 'Inter', -apple-system, sans-serif;
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 40px;
+            padding: 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+        }
+
+        .header h1 {
+            color: white;
+            font-weight: 700;
+            font-size: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .header h1 i {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 12px;
+            border-radius: 16px;
+            font-size: 1.5rem;
+        }
+
+        .status-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 0.5rem 1.5rem;
+            border-radius: 40px;
+            color: #a8b5d9;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 24px;
+            padding: 1.8rem;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .card-title {
+            color: #a8b5d9;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .upload-area {
+            border: 2px dashed rgba(255, 255, 255, 0.15);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .upload-area:hover {
+            border-color: #667eea;
+            background: rgba(102, 126, 234, 0.05);
+        }
+
+        .upload-area i {
+            font-size: 2.5rem;
+            color: #667eea;
+            margin-bottom: 0.8rem;
+        }
+
+        .upload-area p {
+            color: #c8d0e6;
+            font-weight: 500;
+        }
+
+        .upload-area .hint {
+            color: #6b7a9e;
+            font-size: 0.85rem;
+            margin-top: 0.4rem;
+        }
+
+        #file-name {
+            display: none;
+            background: rgba(102, 126, 234, 0.15);
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            color: #a8b5d9;
+            font-size: 0.9rem;
+            margin-top: 0.8rem;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .filter-row {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 0.8rem;
+            align-items: center;
+        }
+
+        .filter-row label {
+            color: #c8d0e6;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .filter-row select {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 0.6rem 1rem;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            outline: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-row select:hover {
+            border-color: #667eea;
+        }
+
+        .filter-row select option {
+            background: #24243e;
+            color: white;
+        }
+
+        .btn {
+            padding: 0.8rem 2rem;
+            border-radius: 16px;
+            border: none;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: #c8d0e6;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .logs-container {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 16px;
+            padding: 1rem;
+            max-height: 300px;
+            overflow-y: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85rem;
+            margin-top: 1.5rem;
+        }
+
+        .logs-container::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .logs-container::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+
+        .logs-container::-webkit-scrollbar-thumb {
+            background: #667eea;
+            border-radius: 10px;
+        }
+
+        .log-line {
+            color: #a8b5d9;
+            padding: 0.15rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+            line-height: 1.6;
+        }
+
+        .log-line .timestamp {
+            color: #4a5a7a;
+            margin-right: 0.8rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+
+        .progress-bar .fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+            width: 0%;
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            color: #a8b5d9;
+            font-size: 0.85rem;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .action-buttons .btn {
+            flex: 1;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2col {
+                grid-template-columns: 1fr;
+            }
+            .container {
+                padding: 1.5rem;
+            }
+            .filter-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .status-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 0.5rem;
+        }
+
+        .status-dot.running { background: #fbbf24; animation: pulse 1s infinite; }
+        .status-dot.completed { background: #34d399; }
+        .status-dot.failed { background: #f87171; }
+        .status-dot.pending { background: #6b7280; }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .file-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <div class="header">
+        <h1>
+            <i class="fas fa-robot"></i>
+            Exam Answer Auto-Filler
+        </h1>
+        <div class="status-badge" id="statusBadge">
+            <i class="fas fa-circle" style="color: #6b7280; font-size: 0.6rem;"></i>
+            Ready
+        </div>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="grid-2col">
+        <!-- Left: Upload & Filters -->
+        <div>
+            <div class="card">
+                <div class="card-title">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    Upload Answer File
+                </div>
+                <div class="upload-area" id="uploadArea">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <p><strong>Click to upload</strong> or drag a JSON file here</p>
+                    <div class="hint">Supports the deepseek_json_*.json format</div>
+                    <div id="file-name">📄 No file selected</div>
+                    <input type="file" id="fileInput" accept=".json" style="display: none;">
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 1.5rem;">
+                <div class="card-title">
+                    <i class="fas fa-sliders-h"></i>
+                    Filter Options
+                </div>
+                <div class="filter-group">
+                    <div class="filter-row">
+                        <label><i class="fas fa-book"></i> Subject</label>
+                        <select id="filterVak">
+                            <option value="Wiskunde A">Wiskunde A</option>
+                            <option value="Wiskunde B">Wiskunde B</option>
+                            <option value="Nederlands">Nederlands</option>
+                            <option value="Engels">Engels</option>
+                            <option value="Biologie">Biologie</option>
+                        </select>
+                    </div>
+                    <div class="filter-row">
+                        <label><i class="fas fa-graduation-cap"></i> Level</label>
+                        <select id="filterNiveau">
+                            <option value="vwo">vwo</option>
+                            <option value="havo">havo</option>
+                            <option value="vmbo">vmbo</option>
+                        </select>
+                    </div>
+                    <div class="filter-row">
+                        <label><i class="far fa-calendar-alt"></i> Year</label>
+                        <select id="filterJaar">
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                            <option value="2024">2024</option>
+                        </select>
+                    </div>
+                    <div class="filter-row">
+                        <label><i class="fas fa-layer-group"></i> Session</label>
+                        <select id="filterTijdvak">
+                            <option value="1">1</option>
+                            <option value="2" selected>2</option>
+                            <option value="3">3</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Actions & Status -->
+        <div>
+            <div class="card">
+                <div class="card-title">
+                    <i class="fas fa-play-circle"></i>
+                    Control Panel
+                </div>
+                
+                <div class="progress-bar">
+                    <div class="fill" id="progressFill"></div>
+                </div>
+                <div class="progress-info">
+                    <span id="progressText">0%</span>
+                    <span id="questionInfo">等待开始...</span>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-secondary" id="resetBtn">
+                        <i class="fas fa-undo"></i> Reset
+                    </button>
+                    <button class="btn btn-primary" id="startBtn" disabled>
+                        <i class="fas fa-play"></i> Start Automation
+                    </button>
+                </div>
+
+                <div style="margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span id="statusDot" class="status-dot pending"></span>
+                    <span id="statusText" style="color: #a8b5d9; font-size: 0.9rem;">Waiting for a JSON file upload...</span>
+                </div>
+            </div>
+
+            <!-- Logs -->
+            <div class="card" style="margin-top: 1.5rem;">
+                <div class="card-title">
+                    <i class="fas fa-terminal"></i>
+                    Live Logs
+                    <span style="margin-left: auto; font-size: 0.7rem; color: #4a5a7a;" id="logCount">0 条</span>
+                </div>
+                <div class="logs-container" id="logsContainer">
+                    <div class="log-line" style="color: #4a5a7a;">
+                        <span class="timestamp">[System]</span> Waiting for the task to start...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // DOM elements
+    const fileInput = document.getElementById('fileInput');
+    const uploadArea = document.getElementById('uploadArea');
+    const fileName = document.getElementById('file-name');
+    const startBtn = document.getElementById('startBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const progressFill = document.getElementById('progressFill');
+    const progressText = document.getElementById('progressText');
+    const questionInfo = document.getElementById('questionInfo');
+    const statusDot = document.getElementById('statusDot');
+    const statusText = document.getElementById('statusText');
+    const statusBadge = document.getElementById('statusBadge');
+    const logsContainer = document.getElementById('logsContainer');
+    const logCount = document.getElementById('logCount');
+
+    // Filters
+    const filterVak = document.getElementById('filterVak');
+    const filterNiveau = document.getElementById('filterNiveau');
+    const filterJaar = document.getElementById('filterJaar');
+    const filterTijdvak = document.getElementById('filterTijdvak');
+
+    // State
+    let uploadedFile = null;
+    let taskId = null;
+    let statusInterval = null;
+
+    // Upload
+    uploadArea.addEventListener('click', () => fileInput.click());
+    uploadArea.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        uploadArea.style.borderColor = '#667eea';
+    });
+    uploadArea.addEventListener('dragleave', () => {
+        uploadArea.style.borderColor = 'rgba(255, 255, 255, 0.15)';
+    });
+    uploadArea.addEventListener('drop', (e) => {
+        e.preventDefault();
+        uploadArea.style.borderColor = 'rgba(255, 255, 255, 0.15)';
+        if (e.dataTransfer.files.length > 0) {
+            handleFile(e.dataTransfer.files[0]);
+        }
+    });
+
+    fileInput.addEventListener('change', (e) => {
+        if (e.target.files.length > 0) {
+            handleFile(e.target.files[0]);
+        }
+    });
+
+    function handleFile(file) {
+        if (!file.name.endsWith('.json')) {
+            alert('Please upload a JSON file!');
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append('file', file);
+
+        fetch('/api/upload', {
+            method: 'POST',
+            body: formData
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                uploadedFile = data;
+                fileName.style.display = 'inline-block';
+                fileName.innerHTML = `📄 ${file.name} (${data.count} questions)`;
+                startBtn.disabled = false;
+                updateStatus('ready', `Ready - ${data.count} questions loaded`);
+                addLog('system', `✅ Upload successful: ${file.name} (${data.count} questions)`);
+            } else {
+                alert('Upload failed: ' + data.error);
+            }
+        })
+        .catch(err => {
+            alert('Upload error: ' + err.message);
+        });
+    }
+
+    // Start automation
+    startBtn.addEventListener('click', () => {
+        if (!uploadedFile) return;
+
+        const filters = {
+            vak: filterVak.value,
+            niveau: filterNiveau.value,
+            jaar: filterJaar.value,
+            tijdvak: filterTijdvak.value
+        };
+
+        fetch('/api/run', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                filename: uploadedFile.filename,
+                filters: filters
+            })
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                taskId = data.task_id;
+                startBtn.disabled = true;
+                updateStatus('running', 'Running...');
+                addLog('system', '🚀 Automation started, the browser will open automatically...');
+                addLog('system', `📋 Filters: ${filters.vak}, ${filters.niveau}, ${filters.jaar}, session ${filters.tijdvak}`);
+                
+                // Start polling status
+                if (statusInterval) clearInterval(statusInterval);
+                statusInterval = setInterval(pollStatus, 1000);
+            } else {
+                alert('Failed to start: ' + data.error);
+            }
+        })
+        .catch(err => {
+            alert('Request error: ' + err.message);
+        });
+    });
+
+    // Poll status
+    function pollStatus() {
+        if (!taskId) return;
+
+        fetch(`/api/status/${taskId}`)
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                const task = data.task;
+                
+                // Update progress
+                progressFill.style.width = task.progress + '%';
+                progressText.textContent = task.progress + '%';
+                questionInfo.textContent = task.current_question ? 
+                    `Processing: ${task.current_question}/${task.total_questions}` : 
+                    `Total ${task.total_questions} questions`;
+
+                // Update logs
+                if (task.logs && task.logs.length > 0) {
+                    const newLogs = task.logs.slice(-5); // Show the latest 5 entries
+                    newLogs.forEach(log => {
+                        addLog('output', log);
+                    });
+                }
+
+                // Update status
+                if (task.status === 'completed') {
+                    updateStatus('completed', '✅ Completed!');
+                    addLog('system', '🎉 All questions have been processed!');
+                    clearInterval(statusInterval);
+                    startBtn.disabled = false;
+                    statusInterval = null;
+                } else if (task.status === 'failed') {
+                    updateStatus('failed', '❌ Failed');
+                    addLog('system', '❌ Automation failed, please check the logs');
+                    clearInterval(statusInterval);
+                    startBtn.disabled = false;
+                    statusInterval = null;
+                }
+            }
+        })
+        .catch(err => {
+            console.error('Status poll error:', err);
+        });
+    }
+
+    // Reset
+    resetBtn.addEventListener('click', () => {
+        if (statusInterval) {
+            clearInterval(statusInterval);
+            statusInterval = null;
+        }
+        uploadedFile = null;
+        taskId = null;
+        fileName.style.display = 'none';
+        fileName.innerHTML = '📄 未选择文件';
+        startBtn.disabled = true;
+        progressFill.style.width = '0%';
+        progressText.textContent = '0%';
+        questionInfo.textContent = 'Waiting to start...';
+        updateStatus('pending', 'Reset');
+        logsContainer.innerHTML = '';
+        addLog('system', '🔄 Reset complete, waiting for a new task');
+        fileInput.value = '';
+    });
+
+    // Helper functions
+    function updateStatus(state, text) {
+        const dots = {
+            'pending': 'pending',
+            'ready': 'pending',
+            'running': 'running',
+            'completed': 'completed',
+            'failed': 'failed'
+        };
+        statusDot.className = `status-dot ${dots[state] || 'pending'}`;
+        statusText.textContent = text;
+        statusBadge.innerHTML = `<i class="fas fa-circle" style="color: ${state === 'running' ? '#fbbf24' : state === 'completed' ? '#34d399' : state === 'failed' ? '#f87171' : '#6b7280'}; font-size: 0.6rem;"></i> ${text}`;
+    }
+
+    function addLog(type, message) {
+        const div = document.createElement('div');
+        div.className = 'log-line';
+        const timestamp = new Date().toLocaleTimeString();
+        const icon = type === 'system' ? '💻' : '📝';
+        div.innerHTML = `<span class="timestamp">[${timestamp}]</span> ${icon} ${message}`;
+        logsContainer.appendChild(div);
+        logsContainer.scrollTop = logsContainer.scrollHeight;
+        
+        // Update count
+        const logs = logsContainer.querySelectorAll('.log-line');
+        logCount.textContent = logs.length + ' 条';
+    }
+
+    // Initial state
+    updateStatus('pending', 'Waiting for a JSON file upload...');
+    addLog('system', '💡 Please upload the JSON answer file and set the filters');
+    addLog('system', '💡 After clicking "Start Automation", the browser will open automatically');
+
+    console.log('🚀 Exam Answer Auto-Filler loaded');
+    console.log('📌 Visit: http://localhost:5000');
+</script>
+
+</body>
+</html>
