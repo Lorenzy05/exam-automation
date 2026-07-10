@@ -1,0 +1,156 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 3",
+    "vraag": "Haalt het peloton de vluchters in voordat zij bij de eindstreep zijn, ervan uitgaand dat zowel de vluchters als het peloton niet harder of langzamer gaan rijden? Licht je antwoord toe.",
+    "introductie": "Vlakke etappes van grote meerdaagse wielerwedstrijden, zoals de Tour de France, voltrekken zich vaak volgens hetzelfde patroon. Een groep wielrenners, de vluchters, vertrekt vroeg in de etappe voor een aanval en blijft daarna een aantal uren voor de rest van de wielrenners, het peloton, uit rijden. Deze opgave gaat uitsluitend over vlakke etappes.\n\nOp zeker moment in een bepaalde etappe is er een groep vluchters die met een snelheid van 50 km/uur rijdt. De vluchters zijn op dat moment op 25 km van de eindstreep. Het peloton rijdt met een snelheid van 53 km/uur en is op datzelfde moment nog 28 km van de eindstreep.",
+    "answer": "• De vluchters zijn nog 25/50 = 0,5 (uur) onderweg\n• Het peloton is nog 28/53 = 0,52... (uur) onderweg\n• Het peloton haalt de vluchters dus niet in\n\nof\n\n• De vluchters zijn nog 25/50 = 0,5 (uur) onderweg\n• Het peloton legt (in een half uur) 0,5·53 = 26,5 (km) af\n• (Dit is minder dan 28 km, dus) het peloton haalt de vluchters niet in"
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 3",
+    "vraag": "Bereken met de formule de minimale snelheid waarmee het peloton moet gaan jagen om de vluchters te kunnen inhalen. Geef je antwoord in een geheel aantal km/uur.",
+    "introductie": "In het laatste uur van de etappe gaan de wielrenners in het peloton vaak jagen: ze gaan dan nog wat harder fietsen om de vluchters in te halen.\n\nDe wiskundige Hendrik Van Maldeghem heeft een formule ontwikkeld waarmee voor vlakke etappes berekend kan worden hoeveel kilometer het peloton nodig heeft om een groep vluchters in te halen.\n\nAls de vluchters een constante snelheid hebben van 50 km/uur, ziet de formule er als volgt uit:\n\n\\[K = \\frac{6 \\cdot a \\cdot p^2}{3(p-50) + \\sqrt{6 \\cdot a \\cdot p \\cdot c + 9(p-50)^2}}\\]\n\nHierin is:\nK het aantal kilometers voor de eindstreep waarop het peloton moet beginnen te jagen om de achterstand nog in te lopen;\na de achterstand van het peloton op het moment dat het jagen moet beginnen, uitgedrukt in uren;\np de snelheid van het peloton tijdens het jagen in km/uur, met p tussen 50 en 75 km/u;\nc hangt af van het aantal vluchters s:\n– als s < 10, dan geldt c = 10 – s,\n– als s ≥ 10, dan geldt c = 0.\n\nBij deze formule wordt ervan uitgegaan dat het peloton tijdens het jagen met dezelfde constante snelheid blijft rijden.\n\nWe gaan er in deze opgave steeds van uit dat de vluchters een constante snelheid hebben van 50 km/uur.\n\nOp een gegeven moment heeft een groep van 8 vluchters 10 minuten voorsprong. De afstand van het peloton tot de aankomst is op dat moment nog 80 km. Het peloton begint op dat moment te jagen.",
+    "answer": "• De vergelijking 80 = (6·(1/6)·p^2) / (3(p-50) + √(6·(1/6)·p·2 + 9(p-50)^2)) moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Het antwoord: (p = 56,07... dus) 57 (km/uur)\n\nOpmerking: Voor het eindantwoord 56 (km/uur) geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 4",
+    "vraag": "Toon aan dat deze formule van de afgeleide volgt uit de formule van K.",
+    "introductie": "Voor groepen vluchters die uit 10 of meer wielrenners bestaan, en waarvoor de achterstand van het peloton 6 minuten is, is de formule te herleiden tot:\n\n\\[K = \\frac{0,1 \\cdot p^2}{p - 50}\\]\n\nOok hier nemen we aan dat het peloton altijd rijdt met snelheden tussen 50 en 75 km/uur.\n\nVoor de afgeleide dK/dp geldt:\n\n\\[\\frac{dK}{dp} = \\frac{0,1 \\cdot p \\cdot (p - 100)}{(p - 50)^2}\\]",
+    "answer": "• dK/dp = (2·0,1·p·(p-50) - 0,1·p^2·1)/(p-50)^2 (of dK/dp = 2·0,1·p·(p-50)^(-1) + 0,1·p^2·-1·(p-50)^(-2))\n• dK/dp = (0,2·p^2 - 0,2·50p - 0,1·p^2)/(p-50)^2\n• Dit herleiden tot dK/dp = (0,1·p^2 - 10·p)/(p-50)^2 = (0,1·p·(p-100))/(p-50)^2\n\nOpmerkingen:\n– Als bij het differentiëren de product- of de quotiëntregel niet is gebruikt, mogen voor het eerste antwoordelement geen scorepunten worden toegekend.\n– Voor het eerste antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 3",
+    "vraag": "Toon dit aan met behulp van een schets van de grafiek van dK/dp.",
+    "introductie": "De afstand K, benodigd om de vluchters in te halen, wordt steeds kleiner als de snelheid p van het peloton hoger wordt.",
+    "answer": "• Een schets van dK/dp (met p tussen 50 en 75)\n• De grafiek van dK/dp ligt voor p tussen 50 en 75 onder de p-as, dus K is voor p tussen 50 en 75 een dalende functie\n• De afstand K wordt dus steeds kleiner als p groter wordt"
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 3",
+    "vraag": "Onderzoek vanaf welke hoogte dat is. Geef je antwoord in hele kilometers.",
+    "introductie": "De prestaties van een vliegtuig zijn afhankelijk van vele factoren, zoals de luchtdruk, de temperatuur en de hoogte waarop het vliegtuig vliegt. Voor en tijdens een vlucht worden er allerlei berekeningen gemaakt, bijvoorbeeld om te bepalen hoeveel brandstof het vliegtuig nodig heeft en hoe steil het vliegtuig kan stijgen en dalen.\n\nOm onder allerlei verschillende omstandigheden dezelfde (veiligheids)richtlijnen te kunnen hanteren, ontwikkelde de Internationale Burgerluchtvaartorganisatie het model van de zogeheten standaardatmosfeer.\n\nDit model geldt slechts beperkt, want in werkelijkheid blijft de temperatuur vanaf een bepaalde hoogte constant op -56,5 °C.\n\nIn het model gelden de volgende formules:\n– Voor de temperatuur: T = 15 - 0,0065h met T de temperatuur in °C en h de hoogte in meter (m).\n– Voor de luchtdruk: L = 1013,25 · (1 - 0,0065h/288,15)^5,2561 met L de luchtdruk in hectopascal (hPa) en h de hoogte in meter (m).\n\nDe luchtdruk L is nooit kleiner dan nul. Vanaf een bepaalde hoogte geeft de formule voor L geen uitkomsten meer.",
+    "answer": "• L(44 000) = 6,6...·10^(-9)\n• L(45 000) bestaat niet\n• Het antwoord: (vanaf) 45 (km)\n\nof\n\n• De formule is niet meer geldig als 1 - 0,0065h/288,15 < 0\n• Beschrijven hoe de vergelijking 1 - 0,0065h/288,15 = 0 kan worden opgelost\n• Het antwoord: h = 44 330,7... (m), dus het antwoord: (vanaf) 45 (km)\n\n(Opmerking in correctievoorschrift: Bij vraag 5 moeten altijd 3 scorepunten worden toegekend, ongeacht of er wel of geen antwoord gegeven is, en ongeacht het gegeven antwoord.)"
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 3",
+    "vraag": "Bereken volgens het model de luchtdruk op de hoogte waar de temperatuur -56,5 °C is. Geef je antwoord in hPa en in één decimaal.",
+    "introductie": "In het model neemt de temperatuur af bij toenemende hoogte.",
+    "answer": "• Beschrijven hoe de vergelijking 15 - 0,0065h = -56,5 kan worden opgelost\n• De oplossing: h = 11 000\n• L = (1013,25 · (1 - 0,0065·11000/288,15)^5,2561 =) 226,3 (hPa)"
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 5",
+    "vraag": "Beredeneer aan de hand van een formule van de afgeleide van L, zonder getallen in te vullen of een schets/tekening te maken, of de luchtdruk toenemend of afnemend daalt als h toeneemt.",
+    "introductie": "De luchtdruk neemt af bij toenemende hoogte, dus de grafiek van L is dalend.",
+    "answer": "• L' = 5,2561 · 1013,25 · (1 - 0,0065h/288,15)^4,2561 · (-0,0065/288,15) (of een gelijkwaardige uitdrukking)\n• Als h toeneemt, neemt (1 - 0,0065h/288,15) af\n• (L' is steeds negatief en) als (1 - 0,0065h/288,15) afneemt, wordt L' steeds minder negatief\n• L is dus afnemend dalend\n\nOpmerkingen:\n– Als bij het differentiëren de kettingregel niet is gebruikt, mogen voor het eerste antwoordelement geen scorepunten worden toegekend.\n– Voor het eerste antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 4",
+    "vraag": "Bereken de dichtheidshoogte die hierbij hoort. Geef je antwoord in hele meters.",
+    "introductie": "In werkelijkheid zal een vliegtuig zelden in een standaardatmosfeer vliegen. Daarom worden de werkelijke omstandigheden waarin het vliegtuig zich bevindt, omgerekend naar de standaardatmosfeer. Het resultaat van deze berekening is de zogenoemde dichtheidshoogte (D). Dit is de theoretische hoogte waarop het vliegtuig zich zou bevinden in de standaardatmosfeer. Met de berekende dichtheidshoogte kan de piloot volgens de richtlijnen de veilige landingssnelheid bepalen.\n\nHet berekenen van de dichtheidshoogte D gaat als volgt:\n1. Meet de werkelijke luchtdruk en bereken met behulp van de formule voor L de bijbehorende theoretische hoogte. Deze hoogte wordt de drukhoogte (hP) (in m) genoemd.\n2. Bereken de theoretische temperatuur (TP) die volgens het model van de standaardatmosfeer hoort bij deze drukhoogte.\n3. Meet de werkelijke temperatuur (TW).\n4. Nu geldt voor de dichtheidshoogte: D = hP + 36,576 · (TW - TP), met D en hP in m, TW en TP in °C.\n\nDe piloot van een vliegtuig wil haar landing inzetten. De luchtdrukmeter geeft 990 hPa aan, de temperatuur is 21,4 °C.",
+    "answer": "• Beschrijven hoe de vergelijking 1013,25 · (1 - 0,0065h/288,15)^5,2561 = 990 kan worden opgelost\n• De oplossing: h = 195,3...\n• Bij hP = 195,3... hoort TP = 15 - 0,0065·195,3... (= 13,7...)\n• D = 195,3... + 36,576·(21,4 - 13,7...) = 475,8..., dus het antwoord is 476 (m)"
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 3",
+    "vraag": "Bereken de waarden van a en b. Geef a en b in drie decimalen.",
+    "introductie": "Er bestaat een vuistregel om de drukhoogte hP te bepalen. Deze vuistregel is op grote hoogte niet bruikbaar, maar is wel geschikt als een vliegtuig op een lagere hoogte vliegt.\n\nDe vuistregel luidt: hP = 8,23·(1013,25 - M) met M de gemeten luchtdruk in hPa en hP in m.\n\nDoor deze formule voor de drukhoogte in te vullen in de formule voor de temperatuur in het model van de standaardatmosfeer, kan een lineair verband worden opgesteld tussen M en TP.\n\nDit verband heeft de vorm TP = a · M + b met M in hPa en TP in °C.",
+    "answer": "• TP = 15 - 0,0065·(8,23·(1013,25 - M))\n• a = (-0,0065·8,23·-1) = 0,053\n• b = (15 - 0,0065·8,23·1013,25) = -39,204"
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 4",
+    "vraag": "Bereken mogelijke waarden voor a, b, c en d in deze formule. Geef a, b en c in twee decimalen en d in gehelen.",
+    "introductie": "In Utrecht staat het kunstwerk Beweging van de kunstenaar Lolke van der Bij. Het is opgebouwd uit drie even grote golvende stalen balken die onder gelijke hoeken tegen elkaar staan.\n\nZoals je in het bovenaanzicht kunt zien, kijk je bij de foto recht naar de linker balk. Je ziet slechts twee balken, want de derde balk bevindt zich precies achter de rechter balk op de foto. Op de foto is de breedte van de rechter balk precies de helft van die van de linker balk.\n\nIn de figuur is in een assenstelsel een verkleind model van de situatie op de foto weergegeven. De randen van de linker en rechter balk zijn sinusoïden.\n\nDoor het midden van het kunstwerk loopt een denkbeeldige verticale lijn waarop de balken elkaar raken. Deze lijn is de x-as in het model. In het verkleinde model zijn de x- en y-waarden de afmetingen in mm. Een formule voor de bovenste sinusoïde in de figuur is:\n\ny = 5,70 + 1,90 sin(π/22 (x - 33))\n\nZoals eerder vermeld, is op de foto de breedte van de rechter balk precies de helft van die van de linker balk. De formule van de onderste sinusoïde in de figuur heeft de vorm y = a + b sin(c(x - d)).",
+    "answer": "• De evenwichtsstand is a = -5,70/2 = -2,85\n• De amplitude is b = 1,90/2 = 0,95 en de periode blijft gelijk, dus c = (π/22 =) 0,14\n• Uit c = π/22 volgt dat de periode 44 is\n• De grafiek gaat bij x = 1/4 · 44 stijgend door de evenwichtsstand dus d = 11\n\nof\n\n• De evenwichtsstand is a = -5,70/2 = -2,85\n• De amplitude is 1,90/2 = 0,95 en de periode blijft gelijk, dus c = (π/22 =) 0,14\n• Wegens symmetrie: de grafiek gaat dalend door de evenwichtsstand bij x = 33\n• Dus b = -0,95 en d = 33"
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 5",
+    "vraag": "Stel een formule op voor de werkelijke afstand in cm tussen de binnenrand van de linker balk en de denkbeeldige verticale lijn door het midden van het kunstwerk uitgedrukt in x, de hoogte vanaf de grond in cm.",
+    "introductie": "De formule y = 5,70 + 1,90 sin(π/22 (x - 33)) hoort bij de bovenste sinusoïde in de figuur, dus bij de buitenrand van de linker balk op de foto. De sinusoïde daaronder in de figuur hoort bij de binnenrand van de linker balk op de foto.\n\nIn werkelijkheid zijn de afmetingen van het kunstwerk 80 keer zo groot als die van het model.",
+    "answer": "• Een formule die hoort bij de binnenrand van de linker balk in de figuur is y = 1,90 + 1,90 sin(π/22 (x - 33))\n• De werkelijke evenwichtsstand en amplitude zijn 1,90·80 = 152 mm, dit is 15,2 cm\n• Een x-coördinaat van het beginpunt wordt 33·80/10 = 264 cm\n• De periode wordt 44·80/10 = 352 cm, dit geeft c = 2π/352 (= π/176)\n• Een formule is y = 15,2 + 15,2 sin(π/176 (x - 264))\n\nOpmerkingen:\n– Als het omrekenen van mm naar cm vergeten is, hiervoor in totaal 1 scorepunt in mindering brengen.\n– Als de waarde van c wordt gegeven als decimaal getal, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 3",
+    "vraag": "Bereken op welke andere dag in 2021 dit voor de tweede keer gebeurt. Je kunt hierbij de tabel gebruiken.",
+    "introductie": "Op zonnige dagen werpt het kunstwerk een schaduw op het grasveld. De lengte van deze schaduw is afhankelijk van de hoogte van de zon op dat moment.\n\nDe maximale hoogte waarop de zon op een bepaalde dag in 2021 staat, wordt bij benadering gegeven door de formule:\n\nH = 38,0 + 23,5 sin(0,0172(t - 80))\n\nHierin is H de hoogte van de zon boven de horizon in graden en t de betreffende dag in het jaar met t = 0 op 1 januari 2021.\n\nAls de maximale hoogte van de zon op een dag 45 graden is, wordt de schaduw van het kunstwerk op dat moment even lang als het kunstwerk zelf. Dit gebeurt op twee dagen in 2021, op 8 april voor het eerst.",
+    "answer": "• De vergelijking 45 = 38,0 + 23,5 sin(0,0172(t - 80)) moet worden opgelost\n• Oplossen van deze vergelijking geeft (t = 97,5... en) t = 245,0...\n• De tweede dag (bij t = 245,0...) is: 3 september"
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 2",
+    "vraag": "Stel voor zowel de staande kaarten als voor de liggende kaarten in de n-de laag een directe formule op en toon daarmee aan dat K(n) = 3n - 1.",
+    "introductie": "Door speelkaarten op elkaar te stapelen, kan je een kaartenhuis bouwen. Op de foto zie je een kaartenhuis van drie lagen.\n\nHet kaartenhuis op de foto is gebouwd volgens de zogeheten driehoeksconstructie. Bij de driehoeksconstructie ga je als volgt te werk:\n– Zet steeds naast elkaar twee kaarten schuin tegen elkaar (de zwarte lijnstukken in de figuur hieronder).\n– Leg een kaart op de toppen (de gestippelde lijnstukken in de figuur).\n– Ga door tot het kaartenhuis af is.\n\nIn deze opgave beschouwen we kaartenhuizen die volgens de driehoeksconstructie zijn gebouwd.\n\nZowel het aantal staande kaarten als het aantal liggende kaarten in een laag vormt een rekenkundige rij. Door voor beide aantallen een directe formule op te stellen, kan een directe formule voor het totaal aantal kaarten in een laag gevonden worden.\n\nDeze formule is K(n) = 3n - 1, met K(n) het totaal aantal kaarten in de n-de laag. De liggende kaarten horen bij de laag waarop ze liggen, dus de bovenste liggende kaart in de figuur hoort bij laag 2.",
+    "answer": "• Het aantal staande kaarten in de n-de laag is 2n\n• Het aantal liggende kaarten in de n-de laag is n - 1, dus K(n) = 2n + n - 1 = 3n - 1\n\nof\n\n• Het aantal liggende kaarten in de n-de laag is n - 1\n• Het aantal staande kaarten in de n-de laag is 2n, dus K(n) = 2n + n - 1 = 3n - 1"
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 4",
+    "vraag": "Toon met behulp van de formules van K(n) en T(n) aan dat inderdaad geldt dat T(n) - T(n-1) = K(n).",
+    "introductie": "Het totaal aantal kaarten in een kaartenhuis van n lagen noemen we T(n). Een directe formule hiervoor is T(n) = 3/2 n^2 + 1/2 n.\n\nOmdat T(n) de somrij is van K(n) moet gelden: T(n) - T(n - 1) = K(n).",
+    "answer": "• T(n-1) = 3/2 (n-1)^2 + 1/2 (n-1)\n• Dit geeft T(n-1) = 3/2 (n^2 - 2n + 1) + 1/2 (n - 1)\n• Dus T(n-1) = 3/2 n^2 - 2,5 n + 1\n• Hieruit volgt T(n) - T(n-1) = 3/2 n^2 + 1/2 n - (3/2 n^2 - 2,5 n + 1) = 3n - 1 (= K(n))"
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 3",
+    "vraag": "Bereken hoeveel pakjes speelkaarten nodig zijn voor het kaartenhuis waarbij voor de onderste laag zoveel mogelijk kaarten van één pakje speelkaarten zijn gebruikt.",
+    "introductie": "Een pakje speelkaarten, inclusief jokers, bestaat uit 54 kaarten.",
+    "answer": "• K(n) = 54 geeft n = 18,3..., dus het aantal lagen is 18\n• Er geldt T(18) = 495\n• 495/54 = 9,1..., dus 10 pakjes speelkaarten"
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 4",
+    "vraag": "Onderzoek met een berekening welke kaartenhuizen gebouwd zullen worden.",
+    "introductie": "Met de kaarten van drie pakjes speelkaarten wordt een zo hoog mogelijk kaartenhuis gebouwd. Met de kaarten die overblijven wordt daarna een tweede zo hoog mogelijk kaartenhuis gebouwd. Zo gaat men door totdat alle kaarten op zijn of totdat er te weinig kaarten over zijn om nog een kaartenhuis te bouwen.",
+    "answer": "• T(2) = 7, T(10) = 155 en T(11) = 187\n• (3·54 = 162, dus) het eerste kaartenhuis heeft 10 lagen en er blijven (162 - 155) = 7 kaarten over voor het tweede kaartenhuis\n• Daarmee kan precies een tweede kaartenhuis van 2 lagen worden gebouwd\n\nof\n\n• (3·54 = 162, dus) de vergelijking T(n) = 162 moet worden opgelost\n• Beschrijven hoe de oplossing n = 10,2... kan worden gevonden\n• Het eerste kaartenhuis heeft 10 lagen en er blijven (162 - 155) = 7 kaarten over voor het tweede kaartenhuis\n• T(2) = 7, dus er kan precies een tweede kaartenhuis van 2 lagen worden gebouwd\n\nOpmerking: Voor het eerste antwoordelement in het eerste antwoordalternatief mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 3",
+    "vraag": "Herleid T = 3/2 (n + 1/6)^2 - 1/24 tot een formule van de vorm n = a√(T + b) + c. Geef de waarden van a, b en c in twee decimalen.",
+    "introductie": "De formule voor T(n) is te herleiden tot T(n) = 3/2 (n + 1/6)^2 - 1/24.\n\nOmdat je bij het bouwen van een kaartenhuis met de n-de laag begint, moet je van tevoren weten uit hoeveel lagen een kaartenhuis bestaat als je weet hoeveel speelkaarten je gebruikt. Daarvoor is het handig om een formule te hebben waarin n wordt uitgedrukt in T.",
+    "answer": "• (n + 1/6)^2 = (T + 1/24)/(3/2) (of (n + 0,166...)^2 = T/1,5 + 0,0416...)\n• Dit geeft n + 1/6 = √((T + 1/24)/(3/2)) (of n + 0,166... = √(T/1,5 + 0,0416...))\n• Het antwoord: n = √(0,67T + 0,03) - 0,17"
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 4",
+    "vraag": "Bereken met behulp van deze aanname de wereldbevolking op 1 juli 2025. Geef je antwoord in gehele miljoenen.",
+    "introductie": "Deze opgave gaat over een algemeen model voor de bevolkingsgroei waarbij men gebruikmaakt van de populatiegroei-ratio. Dit is een maat voor de bevolkingsgroei. De populatiegroei-ratio is als volgt gedefinieerd:\n\nr = 1000 · (ln(W(t)/W(0)))/t\n\nHierin is r de populatiegroei-ratio, W(0) de wereldbevolking in miljoenen op een bepaald tijdstip en W(t) de wereldbevolking in miljoenen t jaar later.\n\nDoor verschillende aannames voor de populatiegroei-ratio te doen, komt men tot verschillende voorspellingen voor de grootte van de wereldbevolking.\n\nOp 1 juli 2015 was de wereldbevolking 7383 miljoen en op 1 juli 2020 was dat 7834 miljoen.\n\nMen wil de wereldbevolking op 1 juli 2025 berekenen met behulp van de populatiegroei-ratio uit de periode 2015-2020. Neem aan dat deze ratio in de toekomst gelijk blijft.",
+    "answer": "• r = 1000 · ln(7834/7383)/5 = 11,858...\n• De vergelijking 1000 · ln(W(10)/7383)/10 = 11,858... moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Het antwoord: 8313 (miljoen)\n\nof\n\n• Omdat r gelijk blijft, geldt 1000 · ln(7834/7383)/5 = 1000 · ln(W(10)/7834)/5\n• Dit geeft W(10)/7834 = 7834/7383\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Het antwoord: 8313 (miljoen)"
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 3",
+    "vraag": "Geef deze herleiding.",
+    "introductie": "De formule voor de populatiegroei-ratio kan worden herleid tot een formule van de vorm:\n\nW(t) = W(0) · e^(0,001·r·t)",
+    "answer": "• r = 1000 · (ln(W(t)/W(0)))/t geeft (ln(W(t)/W(0))) = (r·t)/1000\n• Dit geeft W(t)/W(0) = e^((r·t)/1000)\n• Hieruit volgt W(t) = W(0) · e^((r·t)/1000) (en dit geeft W(t) = W(0) · e^(0,001·r·t))"
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 4",
+    "vraag": "Toon met behulp van de rekenregels voor logaritmen aan dat r1 + r2 = 2r.",
+    "introductie": "Als de populatiegroei-ratio over twee even lange aaneengesloten perioden bekend is, kan de populatiegroei-ratio over de twee perioden samen als volgt worden berekend:\n\nr = (r1 + r2)/2 ofwel r1 + r2 = 2r.\n\nHierin is r1 de populatiegroei-ratio over de eerste periode, r2 de populatiegroei-ratio over de tweede periode en r de populatiegroei-ratio over de twee perioden samen.\n\nNeem r1 = 1000 · (ln(W(t)/W(0)))/t, r2 = 1000 · (ln(W(2t)/W(t)))/t en r = 1000 · (ln(W(2t)/W(0)))/(2t).",
+    "answer": "• De formule van r1 + r2 als één breuk schrijven: r1 + r2 = 1000 · (ln(W(t)/W(0)) + ln(W(2t)/W(t)))/t\n• Dit herleiden tot 1000 · (ln((W(t)·W(2t))/(W(0)·W(t))))/t\n• Dit vereenvoudigen tot 1000 · (ln(W(2t)/W(0)))/t\n• Dus r1 + r2 = 1000 · (ln(W(2t)/W(0)))/t = 2 · 1000 · (ln(W(2t)/W(0)))/(2t) = 2r\n\nof\n\n• De formule van r1 + r2 als één breuk schrijven: r1 + r2 = 1000 · (ln(W(t)/W(0)) + ln(W(2t)/W(t)))/t\n• Dit herleiden tot 1000 · ((ln W(t) - ln W(0)) + (ln W(2t) - ln W(t)))/t\n• Dit vereenvoudigen tot 1000 · (ln W(2t) - ln W(0))/t\n• Dus r1 + r2 = 1000 · (ln(W(2t)/W(0)))/t = 2 · 1000 · (ln(W(2t)/W(0)))/(2t) = 2r"
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 4",
+    "vraag": "Bereken dit percentage. Geef je antwoord in hele procenten.",
+    "introductie": "In het algemeen geldt:\n\nAls r1, r2, …, rn de populatiegroei-ratio's over n aaneengesloten even lange perioden zijn, dan is de populatiegroei-ratio r over de totale periode gelijk aan r = (r1 + r2 + … + rn)/n.\n\nIn de tabel zijn populatiegroei-ratio's gegeven over periodes van vijf aaneengesloten jaren in de periode 2020-2050. Deze waarden horen bij een bepaalde voorspelling van de wereldbevolking.\n\nperiode: 2020-2025 | 2025-2030 | 2030-2035 | 2035-2040 | 2040-2045 | 2045-2050\npopulatiegroei-ratio: 12,4 | 11,8 | 10,7 | 10,0 | 9,8 | 9,6\n\nMet behulp van de populatiegroei-ratio's uit de tabel en de eerder genoemde formule W(t) = W(0) · e^(0,001·r·t) kun je berekenen met hoeveel procent de wereldbevolking volgens deze voorspelling groeit in de totale periode 2020-2050.",
+    "answer": "De populatiegroei-ratio voor de periode 2020-2050 is (12,4 + 11,8 + 10,7 + 10,0 + 9,8 + 9,6)/6 = 10,716...\nDe factor e^(0,001·10,716...·30)\ne^(0,001·10,716...·30) = 1,379...\nHet antwoord: 38(%)\n\nof\n\nDe populatiegroei-ratio voor de periode 2020-2050 is (12,4 + 11,8 + 10,7 + 10,0 + 9,8 + 9,6)/6 = 10,716...\nW(30) = 7834 · e^(0,001·10,716...·30) (= 10804,6...)\n10804,6.../7834 = 1,379...\nHet antwoord: 38(%)"
+  },
+  {
+    "id": "Vraag 22",
+    "score": "maximumscore 6",
+    "vraag": "Onderzoek hoeveel verschillende einduitslagen er mogelijk zijn op basis van bovenstaande gegevens.",
+    "introductie": "De Volvo Ocean Race (VOR) is een zeilwedstrijd rond de wereld die om de drie jaar gevaren wordt. Aan de editie van 2017-2018 namen zeven teams deel.\n\nDe VOR bestaat uit etappes en havenraces. De etappes gaan van de ene havenplaats naar de andere en duren meerdere dagen. De havenraces zijn wedstrijden van enkele uren dicht bij de kust.\n\nZowel voor de etappes als voor de havenraces zijn punten te verdienen. De tussenstand na tien etappes en negen havenraces staat in de tabel.\n\nplaats | team | punten voor de etappes | punten voor de havenraces\n1 | MAPFRE (M) | 65 | 56\n2 | Team Brunel (B) | 65 | 41\n3 | Dongfeng Race Team (D) | 64 | 49\n4 | Team AkzoNobel (A) | 53 | 39\n5 | Vestas 11th Hour Racing (V) | 38 | 26\n6 | Team Sun Hung Kai/Scallywag (S) | 30 | 21\n7 | Turn the Tide on Plastic (T) | 29 | 17\n\nIn het klassement zijn de punten voor de etappes belangrijker dan de punten voor de havenraces. De eindwinnaar van de VOR is het team dat aan het einde de meeste punten voor de etappes behaald heeft.\n\nAls twee teams evenveel punten voor de etappes hebben, wordt gekeken naar de punten voor de havenraces om te bepalen welk team hoger in het klassement staat. In de tussenstand in de tabel is bijvoorbeeld te zien dat team M en team B allebei 65 punten hebben voor de etappes en dat team M op de eerste plaats staat, omdat team M meer punten heeft voor de havenraces.\n\nAls aan het einde van de VOR twee teams evenveel punten voor de etappes hebben en ook evenveel punten voor de havenraces, dan wordt op basis van de gezeilde tijd in de etappes bepaald wie hoger staat in de einduitslag.\n\nDe tussenstand in de tabel geeft de situatie weer waarin er nog één etappe en twee havenraces moeten worden gevaren.\n\nVoor de laatste etappe zijn nog de volgende punten te verdienen:\n– De winnaar van de laatste etappe krijgt 8 punten, het tweede team krijgt 6 punten, het derde team 5 punten, enzovoort (steeds 1 punt minder). Een team dat de finish niet haalt, krijgt 0 punten.\n– Het team dat de snelste totale tijd over alle etappes heeft gevaren krijgt een bonuspunt bij de totale punten voor de etappes. Op basis van hun prestaties op de eerdere etappes is nu al bekend dat dit punt naar team D gaat.\n\nVoor de havenraces geldt de volgende puntentelling: De winnaar van een wedstrijd krijgt 7 punten, het tweede team krijgt 6 punten, het derde team 5 punten, enzovoort. Een team dat de finish niet haalt, krijgt 0 punten.",
+    "answer": "Het inzicht dat een team nog maximaal 8 punten voor de etappe kan halen en dat er 0 punten gehaald worden als het team niet finish\nHet inzicht dat team A vierde wordt in de einduitslag\nIn de top 3 zijn er (3! =) 6 mogelijkheden (omdat alle opties nog open liggen)\nHet inzicht dat team T niet meer over team V heen kan en dat team S dat wel kan (als team S 8 punten voor de laatste etappe pakt en team V 0 punten, dan kan team S boven team V eindigen op basis van de havenraces, omdat er nog maximaal 14 punten voor de havenraces te verdienen zijn)\nEr zijn voor de onderste drie teams 3 mogelijke volgordes (omdat team T achter team V eindigt)\nIn totaal zijn er dus (6·1·3 =) 18 mogelijkheden\n\nof\n\nHet inzicht dat een team nog maximaal 8 punten voor de etappe kan halen en dat er 0 punten gehaald worden als het team niet finish\nVoor de eerste plaats zijn er nog 3 mogelijkheden, voor de tweede plaats zijn er nog 2 mogelijkheden\nDaarna liggen de derde en vierde plaats vast\nAls team V vijfde wordt, zijn er twee mogelijkheden voor de zesde plaats (en ligt de zevende plaats vast)\nAls team S vijfde wordt, wordt team V zesde (en ligt ook de zevende plaats vast)\nIn totaal zijn er dus (3·2·1·1·(1·2·1 + 1·1·1) =) 18 mogelijkheden"
+  }
+]

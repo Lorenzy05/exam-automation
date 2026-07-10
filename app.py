@@ -12,7 +12,8 @@ app = Flask(__name__)
 CORS(app)
 
 # 配置
-UPLOAD_FOLDER = 'uploads'
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+UPLOAD_FOLDER = os.path.join(BASE_DIR, 'uploads')
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024  # 50MB
@@ -84,15 +85,18 @@ def run_automation():
     """启动自动化任务"""
     try:
         data = request.json
+        mode = data.get('mode', 'json')
         filename = data.get('filename')
         filters = data.get('filters', {})
-        
-        if not filename:
-            return jsonify({'success': False, 'error': '未指定文件名'}), 400
-        
-        filepath = os.path.join(app.config['UPLOAD_FOLDER'], filename)
-        if not os.path.exists(filepath):
-            return jsonify({'success': False, 'error': '文件不存在'}), 404
+
+        filepath = None
+        if mode != 'ai_only':
+            if not filename:
+                return jsonify({'success': False, 'error': '未指定文件名'}), 400
+
+            filepath = os.path.join(app.config['UPLOAD_FOLDER'], filename)
+            if not os.path.exists(filepath):
+                return jsonify({'success': False, 'error': '文件不存在'}), 404
         
         # 生成任务ID
         task_id = str(uuid.uuid4())[:8]
@@ -100,17 +104,20 @@ def run_automation():
         task.status = 'running'
         task.start_time = datetime.now().isoformat()
         
-        # 读取题目数量
-        with open(filepath, 'r', encoding='utf-8') as f:
-            data = json.load(f)
-            task.total_questions = len(data)
+        # 读取题目数量（仅在 JSON 模式下）
+        if filepath:
+            with open(filepath, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                task.total_questions = len(data)
+        else:
+            task.logs.append('✨ AI-only 模式：不需要上传 JSON')
         
         tasks[task_id] = task
         
         # 在新线程中运行
         thread = threading.Thread(
             target=run_automation_script,
-            args=(task_id, filepath, filters)
+            args=(task_id, filepath, filters, mode)
         )
         thread.daemon = True
         thread.start()
@@ -135,7 +142,7 @@ def get_status(task_id):
         'task': tasks[task_id].to_dict()
     })
 
-def run_automation_script(task_id, filepath, filters):
+def run_automation_script(task_id, filepath, filters, mode='json'):
     """执行自动化脚本"""
     task = tasks[task_id]
     
@@ -144,15 +151,20 @@ def run_automation_script(task_id, filepath, filters):
         cmd = [
             sys.executable,
             'test.py',
-            '--json', filepath,
             '--vak', filters.get('vak', 'Wiskunde A'),
             '--niveau', filters.get('niveau', 'vwo'),
             '--jaar', filters.get('jaar', '2023'),
             '--tijdvak', filters.get('tijdvak', '2')
         ]
+
+        if filepath and mode != 'ai_only':
+            cmd.extend(['--json', filepath])
+        elif mode == 'ai_only':
+            task.logs.append('✨ 启动无 JSON 模式：仅选择筛选并点击 AI 按钮')
         
         task.logs.append('🚀 启动自动化...')
-        task.logs.append(f'📂 JSON文件: {filepath}')
+        if filepath:
+            task.logs.append(f'📂 JSON文件: {filepath}')
         task.logs.append(f'🔍 筛选条件: {filters}')
         task.logs.append('🌐 正在打开浏览器...')
         
@@ -166,7 +178,7 @@ def run_automation_script(task_id, filepath, filters):
             universal_newlines=True,
             encoding='utf-8',
             errors='replace',
-            cwd=os.path.dirname(os.path.abspath(__file__))
+            cwd=BASE_DIR
         )
         
         # 实时读取输出

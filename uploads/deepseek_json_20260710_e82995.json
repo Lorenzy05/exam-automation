@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 3",
+    "introductie": "Op de Hasseltrotonde in Tilburg staat een huis. Eigenlijk is 'staat' niet het goede woord, want het huis beweegt: het draait in het rond. Het gevolg is dat elke keer dat je langs de rotonde rijdt, het huis op een andere plaats kan staan. Het is een kunstproject, ontworpen door John Körmeling. Zie foto 1 en foto 2 hieronder.\n\n<center>foto 1</center>\n\n<center>Het huis legt in 20 uur één ronde af, zodat je, als je de rotonde elke dag op hetzelfde tijdstip passeert, het huis geen twee opeenvolgende dagen op dezelfde plaats ziet.</center>\n\nOp een maandag staat het huis om acht uur 's morgens (08.00 uur) precies aan de oostkant van de rotonde. Voor het vervolg van de opgave is dit t = 0 . In figuur 1 is een overzicht van de situatie te zien. Het huis is in figuur 1 weergegeven als vierkantje en bevindt zich in punt O.\n\n<center>figuur 1</center>\n\n<center>Het huis draait met de rijrichting van het verkeer mee.</center>\n\n3p 1 Geef in de figuur op de uitwerkbijlage de plaats aan waar het huis zich op diezelfde maandag om 20.30 uur bevindt. Licht je antwoord toe.",
+    "answer": "• Dat is 12,5 uur na t = 0\n• 10 uur is \( \\frac{1}{2} \) cirkel en 2,5 uur is een \( \\frac{1}{8} \) cirkel\n• Het getekende punt (zuidwest)"
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 3",
+    "introductie": "",
+    "answer": "• Na 120 uur (6 ronden) is het huis weer op dezelfde plaats\n• 120 uur komt overeen met 5 dagen\n• Na (7·5 dagen =) 5 (weken)\n\nof\n\n• Een week heeft 7·24 = 168 uur\n• Na 840 uur staat het huis weer op dezelfde plaats\n• Na (840:24:7=) 5 (weken)\n\nof\n\n• Een week heeft 7·24 =168 uur\n• Het huis gaat 168:20 = 8,4 keer rond in een week\n• (Het eerste veelvoud van 8,4 dat een geheel getal oplevert is 5, dus) na 5 (weken)\n\nOpmerking: Als de kandidaat concludeert dat het huis elke dag 4 uur vroeger punt O passeert, daarbij vergetende dat op woensdag het huis dan twee keer punt O passeert, en daarmee een cyclus van 6 dagen en als antwoord 6 weken berekent, voor deze vraag 1 scorepunt toekennen."
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 4",
+    "introductie": "De straal van de cirkel waarover het huis beweegt, is 30 meter. De afstand tussen het huis en de weg is 2,5 meter. Het oorspronkelijke idee van kunstenaar John Körmeling was om het huis in dezelfde tijd rond te laten draaien als de tijd die het de auto's kost om de rotonde rond te rijden. Omdat de auto's op de rotonde een grotere afstand moeten afleggen dan de afstand die het huis aflegt, hebben de auto's dan dus een hogere snelheid. In figuur 2 is het draaiende huis met H aangegeven en een auto op de rotonde met A.\n\n<center>figuur 2</center>\n\nDe kunstenaar ging ervan uit dat de auto's met een gemiddelde snelheid van 25 km/uur op de rotonde zouden rijden.\n\nDe omtrek van een cirkel bereken je met de formule: omtrek = 2π·straal\n\nBereken met welke snelheid in km/uur het huis dan had moeten ronddraaien. Geef je antwoord in één decimaal.",
+    "answer": "• De auto's leggen in een ronde op de rotonde \( 2\\pi \\cdot 32,5 = 204,2\\ldots \) (m) af\n• De tijd die hiervoor nodig is, is \( \\frac{0,2042\\ldots}{25} = 0,008\\ldots \) (uur)\n• Het huis legt in een ronde een afstand af van \( 2\\pi \\cdot 30 = 188,49\\ldots \) (m)\n• Het antwoord: \( \\frac{0,18849\\ldots}{0,008\\ldots} = 23,07\\ldots \) dus 23,1 (km/uur)\n\nof\n\n• De afstand die het huis aflegt is \( \\frac{30}{32,5} \) keer de afstand die de auto's afleggen\n• Het antwoord: \( \\frac{30}{32,5} \\cdot 25 = 23,07\\ldots \) dus 23,1 (km/uur)\n\nOpmerking: Bij het tweede antwoordalternatief mogen voor zowel het eerste als het tweede antwoordelement uitsluitend 0 of 2 scorepunten worden toegekend."
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 4",
+    "introductie": "Op de foto zie je een bijzonder huis: als basis voor het grondvlak zijn twee even grote overlappende vierkanten gebruikt. Het dak bestaat uit twee piramidevormige delen die aan elkaar vastzitten. In figuur 1 zie je een model van het dak van dit huis. In het vervolg van deze opgave kijken we naar dit model, waarbij de verbinding tussen de toppen van beide dakdelen buiten beschouwing is gelaten.\n\n<center>figuur 1</center>\n<center>figuur 2</center>\n\n<center>Figuur 2 laat zien hoe figuur 1 is ontstaan: ABCD.T en EFGH.S zijn twee even grote symmetrische vierzijdige piramiden. De top T ligt precies boven punt F. Verder is ∠APE = 90°.</center>\n\nOp de uitwerkbijlage is het begin van een bovenaanzicht van figuur 1 getekend.\n\n4p 4 Maak dit bovenaanzicht op de uitwerkbijlage af.",
+    "answer": "Het tekenen van de twee elkaar gedeeltelijk overlappende vierkanten\nHet tekenen van de diagonalen in deze twee vierkanten\nHet tekenen van lijnstuk PR\nHet correct afmaken van de tekening zonder het vierkant PTRS\n\nOpmerkingen:\n– Als de letters van de (hoek)punten niet of onjuist in de tekening zijn aangegeven, hiervoor geen scorepunten in mindering brengen.\n– Als vierkant PTRS gestippeld in de tekening is aangegeven, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 5",
+    "introductie": "Op de uitwerkbijlage is een perspectieftekening van grondvlak ABCD van de voorste piramide te zien.\n\n5p 5 Teken het grondvlak EFGH van de achterste piramide in deze perspectieftekening op de uitwerkbijlage.",
+    "answer": "• AD en BC verlengen en het verdwijnpunt V tekenen\n• Punt F is het snijpunt van AC en BD\n• Een lijn door F evenwijdig aan AB geeft punt E (waarbij AD EF middendoor deelt)\n• Het verlengde van BD snijden met VE geeft punt H\n• Punt G en de tekening verder afmaken\n\nof\n\n• AD en BC verlengen en het verdwijnpunt V tekenen\n• Punt F is het snijpunt van AC en BD\n• Horizon door V tekenen, AC snijden met de horizon geeft verdwijnpunt W, WD verlengen en snijden met horizontale lijn door F geeft E\n• Het verlengde van BD snijden met VE geeft punt H\n• FV snijden met EW geeft G en de tekening verder afmaken\n\nOpmerking: Als de letters van de (hoek)punten niet of onjuist in de tekening zijn aangegeven, hiervoor geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 4",
+    "introductie": "Om in te schatten hoeveel dakpannen er nodig zijn voor het dak, is het nodig om de totale oppervlakte te berekenen van alle schuine bovenvlakken van het model van het tweepiramidendak. De volgende afmetingen zijn bekend: AB = 7 m, AP = 3,5 m, AT = 6,49 m en de afstand van T tot AB is (afgerond op twee decimalen) 5,47 m. Bereken de totale oppervlakte van alle schuine bovenvlakken van het model van het tweepiramidendak. Geef je antwoord in een geheel aantal m2.",
+    "answer": "• De oppervlakte van driehoek ABT is \( 0,5 \\cdot 7 \\cdot 5,47 = 19,145 \) (m²)\n• De oppervlakte van driehoek PFQ is \( 0,5 \\cdot 3,5 \\cdot 0,5 \\cdot 5,47 = 4,78\\ldots \) (m²)\n• De oppervlakte van vierhoek EPQS is \( 19,145 – 4,78\\ldots = 14,3\\ldots \) (m²)\n• (De totale oppervlakte is \( 4 \\cdot 19,145 + 4 \\cdot 14,3\\ldots = 134,0\\ldots \) dus) het antwoord: 134 (m²)\n\nof\n\n• De oppervlakte van driehoek ABT is \( 0,5 \\cdot 7 \\cdot 5,47 = 19,145 \) (m²)\n• De oppervlakte van driehoek PFQ is \( \\frac{1}{4} \\cdot Opp_{ABT} = 4,78\\ldots \) (m²)\n• De totale oppervlakte is \( 8 \\cdot Opp_{ABT} – 4 \\cdot Opp_{PFQ} \)\n• Het antwoord: 134 (m²)"
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 3",
+    "introductie": "New York is al decennialang een van de populairste steden ter wereld om te wonen met als gevolg dat de gemiddelde prijs van huurwoningen er explosief gestegen is. In 1970 bedroeg de gemiddelde huur van een woning in New York $ 125 per maand. In 2013 was dat gestegen tot $ 917 per maand. Dat is een toename van ruim 600%.\n\nZo'n vergelijking is echter niet helemaal eerlijk, want de waarde van geld verandert ook. Dat heet inflatie. Sinds 1970 bedroeg de gemiddelde inflatie per jaar 3,95%. We gaan ervan uit dat sinds 1970 de huurprijzen, onafhankelijk van andere factoren, jaarlijks door de inflatie 3,95% gestegen zijn.\n\nDoor de $ 125 uit 1970 om te rekenen naar dollars uit 2013 kan je de reële gemiddelde huurstijging berekenen. De reële gemiddelde huurstijging is de procentuele stijging van de gemiddelde huurprijzen boven op de stijging als gevolg van de inflatie.\n\n3p 7 Bereken de reële gemiddelde huurstijging. Geef je antwoord in één decimaal.",
+    "answer": "• De groeifactor voor de inflatie sinds 1970 is gelijk aan \( 1,0395^{43} \)\n• 125 (dollar) in 1970 komt dus overeen met \( 125 \\cdot 1,0395^{43} = 661,\\ldots \) (dollar) in 2013\n• \( \\frac{917-661,\\ldots}{661,\\ldots} \\cdot 100 = 38,67\\ldots \) dus het antwoord: 38,7(%)"
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 3",
+    "introductie": "In het vervolg van deze opgave zijn alle genoemde bedragen, getallen en percentages berekend met de naar 2013-dollars omgerekende bedragen. Je hoeft dus zelf geen rekening te houden met inflatie. Verder spreken we in het vervolg van deze opgave over inkomen, huurprijs en huurlast, terwijl daar gemiddeld inkomen, gemiddelde huurprijs en gemiddelde huurlast bedoeld wordt.\n\nEen belangrijke maatstaf om de betaalbaarheid van huurwoningen te onderzoeken is het percentage van het inkomen dat besteed wordt aan het betalen van de huur: de huurlast.\n\nIn 1960 bedroeg de huurprijs in New York $ 561 en was de huurlast 15%. In de periode tussen 1960 en 2013 stegen de huurprijzen met 63,5%, terwijl het maandinkomen in dezelfde periode met slechts 17% steeg.\n\nUit deze gegevens volgt dat de huurlast in 2013 ongeveer gelijk was aan 21%.\n\n3p 8 Laat een berekening zien waaruit dit blijkt.",
+    "answer": "• Het maandinkomen in 1960 was \( \\frac{561}{0,15} = 3740 \) (dollar)\n• Het maandinkomen in 2013 was \( 3740 \\cdot 1,17 (= 4375,\\ldots) \) (dollar) en de huur in 2013 was 561·1,635 (= 917,...) (dollar)\n• \( \\frac{917}{4375,\\ldots} = 0,209,\\ldots \) dus de huurlast in 2013 was 21(%)\n\nof\n\n• Bij een stijging met 63,5% hoort een groeifactor van 1,635 en bij een stijging met 17% hoort een groeifactor van 1,17\n• De huurlast stijgt dus met een factor \( \\frac{1,635}{1,17} (=1,39\\ldots) \)\n• Dit geeft \( 1,39\\ldots \\cdot 15 = 20,9\\ldots \) dus de huurlast in 2013 was 21(%)"
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 4",
+    "introductie": "Doordat de huurprijzen sneller stijgen dan de inkomens, neemt de huurlast steeds verder toe: van 15% in 1960 tot 21% in 2013. Een econoom beweert dat er zich grote problemen zullen gaan voordoen als de huurlast boven de 25% uitkomt. De econoom gaat ervan uit dat de huurlast exponentieel is toegenomen sinds 1960 en dat die exponentiële stijging zich ook na 2013 voortzet.\n\nBereken in welk jaar de huurlast volgens deze veronderstelling voor het eerst groter is dan 25%.",
+    "answer": "• De groeifactor tussen 1960 en 2013 is \( \\frac{21}{15} (=1,4) \)\n• De groeifactor per jaar is dus \( 1,4^{\\frac{1}{53}} (=1,00636\\ldots) \)\n• Beschrijven hoe de vergelijking \( 15 \\cdot 1,00636\\ldots^{t} = 25 \) kan worden opgelost (bijvoorbeeld met behulp van een tabel)\n• Het antwoord: \( t = 80,4\\ldots \) dus in het jaar 2041 (of 2040)\n\nOpmerkingen:\n– Als gerekend wordt met (21–15)/53, voor deze vraag maximaal 2 scorepunten toekennen.\n– Als gerekend wordt met 21/15 : 53, voor deze vraag maximaal 2 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 4",
+    "introductie": "In figuur 1 is het werkelijke verloop van de huurprijs in New York en van het inkomen van zijn inwoners als percentage van de bedragen in 1960 uitgezet tegen de tijd.\n\n<center>figuur 1</center>\n\nHieronder staan twee uitspraken die gaan over de gegevens in figuur 1: 1 In de periode 1960–1980 steeg de huurprijs sneller dan in de periode 1980–2000. 2 In de periode 1990–2000 daalde de huurlast.\n\n4p 10 Leg voor elk van deze uitspraken uit of deze waar is of niet.",
+    "answer": "• De punten van de grafiek horend bij 1960, 1980 en 2000 liggen op één lijn, dus de huren stegen (in absolute zin) in beide periodes even snel. Dus uitspraak 1 is niet waar\n• Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. De huurlast neemt dan af, dus uitspraak 2 is waar\n\nof\n\n• Een berekening waaruit blijkt dat de procentuele stijging van de huren ten opzichte van het eerste jaar (1960) van de eerste periode (1960-1980) groter is dan de procentuele stijging ten opzichte van het eerste jaar (1980) van de tweede periode (1980-2000). Dus uitspraak 1 is waar\n• Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. De huurlast neemt dan af, dus uitspraak 2 is waar\n\nOpmerkingen:\n– Voor zowel het eerste als het tweede antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend.\n– Als de kandidaat geen of een onjuiste redenering gebruikt, voor het betreffende antwoordelement geen scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 5",
+    "introductie": "170 160 150 140 130 120 110 100 1960 1970 1980 1990 2000 2010\n\n<center>figuur 2</center>\n\nIn figuur 2 is te zien dat de huurprijs schommelt om een trendlijn. De huurprijs kan dus worden benaderd met behulp van deze trendlijn.\n\nIn 1960 bedroeg de huurprijs in New York $ 561 en was de huurlast 15%.\n\nHet gemiddelde maandinkomen van de inwoners van New York was op zijn hoogst in het jaar 2000 en was toen $ 4832. In een rapport van de Bank of America uit 2013 stond dat het gemiddelde maandinkomen pas in 2023 weer op het niveau van het jaar 2000 zou zijn.\n\nJe kunt nu, uitgaande van de getekende trendlijn voor de huurprijs en de veronderstelling uit het rapport van de Bank of America, berekenen wat in 2023 de huurlast in New York zal zijn.\n\n5p 11 Bereken met behulp van deze trendlijn en de genoemde veronderstelling de huurlast in New York in 2023. Geef je antwoord in één decimaal.",
+    "answer": "• Het aflezen van twee punten op de trendlijn, bijvoorbeeld de punten (1960, 100) en (2010, 163)\n• De helling van de trendlijn is \( \\frac{63}{50} (=1,26) \)\n• (In 2023 geldt volgens de trendlijn) \( 163 + 13 \\cdot 1,26 = 179,38(%) \)\n• De huurprijs is in 2023 dus \( 1,79\\ldots \\cdot 561 = 1006,\\ldots \) (dollar)\n• \( \\frac{1006,\\ldots}{4832} = 0,2082\\ldots \) dus de gevraagde huurlast is 20,8(%)\n\nOpmerking: Bij het aflezen van de huurprijs is een marge van 1% toegestaan."
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 3",
+    "introductie": "Op 19 mei 1996 werd in Monaco de Grand Prix Formule 1 de Monaco gehouden. Deze race staat in de autosport bekend als de race met de meeste uitvallers ooit. Aan deze race namen 22 coureurs deel, van wie er uiteindelijk slechts drie de finish haalden.\n\n3p 12 Bereken hoeveel verschillende top 3's er mogelijk zijn in een wedstrijd met 22 deelnemers.",
+    "answer": "• Dat kan op \( 22 \\cdot 21 \\cdot 20 \) (of \( \\binom{22}{3} \\cdot 3! \\)) manieren\n• Het antwoord: 9240 (verschillende top 3's)\n\nof\n\n• Het antwoord is het aantal permutaties van 3 uit 22\n• Het antwoord: 9240 (verschillende top 3's)\n\nOpmerkingen:\n– Voor het eerste antwoordelement in beide alternatieven mogen uitsluitend 0 of 2 scorepunten worden toegekend.\n– Als een kandidaat gerekend heeft met \( \\binom{22}{3} \\), voor deze vraag maximaal 1 scorepunt toekennen."
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 3",
+    "introductie": "De race duurde 75 ronden van 3328 meter en werd gewonnen door de Fransman Olivier Panis.\n\nPanis deed in totaal 2 uur en 45 seconden over de race.\n\n3p 13 Bereken zijn gemiddelde snelheid. Geef je antwoord in hele kilometers per uur.",
+    "answer": "• De totale te racen afstand was \( 75 \\cdot 3328 (= 249600 \\text{ m}) \) (of 249,6 km)\n• De totale tijd van Panis was \( 2 + \\frac{45}{60 \\cdot 60} (= 2,0125) \) uur\n• Zijn gemiddelde snelheid was \( \\frac{249,6}{2,0125} = 124,0\\ldots \) dus 124 (km/u)\n\nof\n\n• De totale te racen afstand was \( 75 \\cdot 3328 (= 249600 \\text{ m}) \)\n• De totale tijd van Panis was \( 2 \\cdot 60 \\cdot 60 + 45 (= 7245) \) s\n• Zijn gemiddelde snelheid was \( \\frac{249600}{7245} = 34,4\\ldots \\text{ m/s} \) dus 124 (km/u)"
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 2",
+    "introductie": "De uitslag van de race staat in de tabel. Bij de uitgevallen coureurs staat aangegeven of ze uitvielen door een ongeluk (O), door technische problemen (T) of door een stuurfout (S).\n\n<table>positienaampositienaam1O. Panis-M. BrundleS2D. Coulthard-G. BergerT3J. Herbert-P. DinizT4H. FrentzenTR. RossetS5M. SaloOU. KatayamaS6M. HäkkinenOR. BarrichelloS7E. IrvineOM. SchumacherO-J. VilleneuveOP. LamyO-J. AlesiOG. FisichellaO-L. BadoerOJ. VerstappenO-D. HillTA. MonterminiT</table>\n\nOndanks dat Frentzen, Salo, Häkkinen en Irvine uitgevallen zijn, hebben ze toch een positie in de eindstand toebedeeld gekregen, omdat ze tenminste 90% van de te racen afstand hebben afgelegd. Deze posities zijn op volgorde van het aantal afgelegde ronden. Als dat aantal gelijk is, wordt gekeken naar wie als eerste over de finish kwam aan het einde van die ronde.\n\nBij iedere race in een Formule 1-seizoen kunnen de coureurs punten verdienen voor het kampioenschap. Bij de race in 1996 gold de regel dat de eerste 6 coureurs punten kregen, de overige 16 coureurs niet. Het was dus mogelijk dat een uitgevallen coureur toch punten behaalde.\n\nIn het diagram in de figuur zijn alle mogelijkheden voor de coureurs schematisch weergegeven.\n\nIn dit diagram geldt:\n– A zijn de coureurs die punten hebben behaald.\n– B zijn de coureurs die zijn uitgevallen.\n– C zijn de coureurs die zijn uitgevallen door een ongeluk.\n– D zijn de coureurs die zijn uitgevallen door technische problemen.\n\nHet ingekleurde deel van het diagram kan maar één coureur bevatten. Leg uit welke coureur dat is.",
+    "answer": "• Het ingekleurde gebied is een coureur die is uitgevallen met technische problemen, maar die wel punten heeft behaald\n• Het antwoord: H. Frentzen"
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 2",
+    "introductie": "Er is ook één gebied in het diagram dat helemaal leeg blijft bij de race in Monaco.\n\nGeef op de uitwerkbijlage aan welk gebied dat is.",
+    "answer": "Het aangeven van het juiste gebied\n\nOpmerking: Voor deze vraag mogen uitsluitend 0 of 2 scorepunten worden toegekend."
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 2",
+    "introductie": "We kunnen de positie van een coureur in het diagram ook beschrijven met behulp van logische symbolen. Er geldt:\n– a: 'de coureur' bevindt zich in gebied A.\n– b: 'de coureur' bevindt zich in gebied B.\n– c: 'de coureur' bevindt zich in gebied C.\n– d: 'de coureur' bevindt zich in gebied D.\n\nAls bijvoorbeeld 'de coureur' zou verwijzen naar een coureur in het ingekleurde gebied, dan geldt a ∧ d .\n\nBeredeneer naar welke coureurs 'de coureur' allemaal zou kunnen verwijzen als geldt b ∧ ¬(c ∨ d) .",
+    "answer": "• Het gaat om coureurs die uitgevallen zijn, maar niet na technische problemen of een ongeluk\n• Het zijn dus de coureurs die zijn uitgevallen na een stuurfout (of: het zijn M. Brundle, R. Rosset, U. Katayama en R. Barrichello)"
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 2",
+    "introductie": "Geef in logische symbolen de situatie weer dat 'de coureur' verwijst naar M. Schumacher.",
+    "answer": "• Schumacher is uitgevallen na een ongeluk, maar heeft geen punten behaald\n• Het antwoord: \( c \\wedge \\neg a \) (of \( b \\wedge c \\wedge \\neg a \\)) (of \( b \\wedge c \\wedge \\neg a \\wedge \\neg d \\))"
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 3",
+    "introductie": "Op de foto zie je een zogenoemde Fibonacciatfel van de firma NautaBene Design. Het patroon van het tafelblad is geïnspireerd op de rij van Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21,…\n\nHet tafelblad bestaat uit vier vierkanten en een rechthoekig gat.\n\nDe zijden van de vierkanten verhouden zich als 5 : 8 : 13 : 21.\n\nDe tafel is 120 cm lang en 74 cm breed.\n\n3p 18 Bereken de afmetingen van het rechthoekige gat. Je mag hierbij de randen om de vierkanten buiten beschouwing laten. Geef je antwoord in een geheel aantal cm.",
+    "answer": "• De zijden van het rechthoekige gat verhouden zich als 5 : 3\n• De lange zijde van het rechthoekige gat is \( \\frac{5}{34} \\cdot 120 (= 17,6\\ldots) \) dus 18 (cm)\n• De korte zijde is \( \\frac{3}{21} \\cdot 74 (= 10,5\\ldots) \) dus 11 (cm)\n\nof\n\n• De zijden van de grootste drie vierkanten zijn respectievelijk 74 (cm), (120−74=) 46 (cm) en (74−46=) 28 (cm)\n• De lange zijde van het rechthoekige gat is (46−28=) 18 (cm)\n• De korte zijde is (28−18=) 10 (cm)"
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 2",
+    "introductie": "Behalve de rij van Fibonacci bestaan er ook andere rijen, bijvoorbeeld de rij van Padovan. In figuur 1 zie je het ontwerp voor een Padovatafel. Het tafelblad bestaat uit zes gelijkzijdige driehoeken met zijden van 2, 2, 3, 4, 5 en 7 dm. In het tafelblad zit een gat. Hier zijn drie gelijkzijdige driehoekjes met een zijde van 1 dm weggelaten.\n\n<center>figuur 1</center>\n\nHet patroon van het tafelblad is geïnspireerd op de rij van Padovan, een rij getallen die op de volgende manier beschreven kan worden:\n\n\\[ \\begin{cases} p_1 = 1, & p_2 = 1, & p_3 = 1 \\\\ p_n = p_{n-2} + p_{n-3} \\end{cases} \\]\n\nDe tweede regel zegt dat p4 = p2 + p1, p5 = p3 + p2, enzovoort.\n\nZo ontstaat dus de rij getallen: 1, 1, 1, 2, 2, 3, 4, 5, 7,…\n\nDeze rij kan nog verder voortgezet worden.\n\nIn figuur 2 zie je nogmaals het ontwerp voor de Padovantafel, waarvan p de lengte van de zijde van de n-de driehoek is. Bij een zijde van elke driehoek is de bijbehorende term p uit de rij van Padovan gezet.\n\n<center>figuur 2</center>\n\nIn figuur 2 is te zien dat vanaf p het volgende geldt: 6\n\n\\[ \\begin{align*} p_6 &= p_5 + p_1 \\tag{1} \\\\ p_7 &= p_6 + p_2 \\tag{2} \\\\ p_8 &= p_7 + p_3 \\tag{3} \\end{align*} \\]\n\nenzovoort.\n\nBlijkbaar kunnen de Padovan-getallen vanaf p ook op deze manier berekend worden.\n\n2p 19 Geef een recursieve formule (inclusief startwaarden) die bij deze manier hoort.",
+    "answer": "• Een formule als \( p_n = p_{n-1} + p_{n-5} \)\n• De startwaarden \( p_1 = p_2 = p_3 = 1 \) en \( p_4 = p_5 = 2 \)"
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 2",
+    "introductie": "Op grond van de formule p = p −2 + p −3 aan het begin van deze opgave geldt dus:\n\n\\[ \\begin{align*} p_4 &= p_2 + p_1 \\tag{4} \\\\ p_5 &= p_3 + p_2 \\tag{5} \\\\ p_6 &= p_4 + p_3 \\tag{6} \\end{align*} \\]\n\n2p 20 Toon aan, door uit te gaan van de formules 4, 5 en 6, dat geldt: p = p + p . Doe dit zonder een getallenvoorbeeld te gebruiken. 6 5",
+    "answer": "• (Uit \( p_6 = p_4 + p_3 \) en \( p_4 = p_2 + p_1 \) volgt) \( p_6 = p_3 + p_2 + p_1 \)\n• Omdat \( p_3 + p_2 = p_5 \) volgt hieruit \( p_6 = p_5 + p_1 \)\n\nof\n\n• \( p_3 = p_5 - p_2 \) (en \( p_4 = p_2 + p_1 \))\n• \( p_6 = p_4 + p_3 \) geeft dan \( p_6 = p_2 + p_1 + p_5 - p_2 = p_1 + p_5 \)"
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 4",
+    "introductie": "Zwembad De Wisselslag in Blerick (Limburg) heeft drie binnenbaden, waaronder een wedstrijdbad met een inhoud van 647 m3, en een buitenbad.\n\nOm een zwembad te vullen kunnen er verschillende types pompen gebruikt worden. Hoe verder een pomp van het zwembad af staat, hoe meer tijd het kost om het zwembad te vullen.\n\nIn onderstaande figuur is voor vier verschillende pompen de hoeveelheid water die een pomp per uur kan vullen (Q) in m3 per uur uitgezet tegen de afstand van de pomp tot het zwembad (A) in meters.\n\n<center>figuur</center>\n\nHet wedstrijdbad van De Wisselslag wordt gevuld met behulp van een pomp van type SB15 op 8 meter afstand. Als de medewerkers op diezelfde afstand een pomp van type SB20 zouden gebruiken, zou er minder tijd nodig zijn om het zwembad te vullen.\n\n4p 21 Bereken met behulp van de figuur hoeveel tijd er dan minder nodig zou zijn om het zwembad te vullen. Geef je antwoord in een geheel aantal minuten.",
+    "answer": "• Aflezen: bij een afstand van 8 m hoort bij SB15 een Q van 22 m³/uur en bij SB20 een Q van 28 m³/uur\n• Het bad vullen met SB15 duurt \( \\frac{647}{22} = 29,4\\ldots \) uur en met SB20 duurt dit \( \\frac{647}{28} = 23,1\\ldots \) uur\n• \( 29,4\\ldots – 23,1\\ldots = 6,3\\ldots \) uur\n• Het antwoord: 378 (minuten) (of 6 uur en 18 minuten)\n\nOpmerking: Bij het aflezen van Q is een afleesmarge van 0,5 toegestaan."
+  },
+  {
+    "id": "Vraag 22",
+    "score": "maximumscore 4",
+    "introductie": "De grafiek die hoort bij een pomp van type SB10 staat vergroot in de figuur op de uitwerkbijlage. Ook hierin is A de afstand van de pomp tot het zwembad in meters en Q het aantal m3 per uur waarmee het zwembad gevuld kan worden.\n\n4p 22 Schat met behulp van de figuur op de uitwerkbijlage de waarde van de helling van de grafiek bij A = 10 en leg uit wat de betekenis is van deze waarde. Geef de waarde van de helling in één decimaal.",
+    "answer": "• Het tekenen van de raaklijn aan de grafiek in het punt (10, 11)\n• Beschrijven hoe de richtingscoëfficiënt van deze raaklijn uit de getekende raaklijn gevonden kan worden\n• De richtingscoëfficiënt is –1,5\n• Betekenis: het aantal m³ per uur dat de pomp kan vullen (op een afstand van 10 meter) vermindert met 1,5 (m³ per uur) bij elke meter die de pomp verder van het zwembad af staat\n\nOpmerking: Voor de richtingscoëfficiënt zijn waarden in het interval [-1,7; –1,3] toegestaan."
+  },
+  {
+    "id": "Vraag 23",
+    "score": "maximumscore 3",
+    "introductie": "De bezoekersaantallen van het buitenbad van zwembad De Wisselslag lopen terug. Daardoor dreigt het buitenbad gesloten te worden. Dit teruglopen van bezoekersaantallen van zwembaden is een landelijk probleem, met name in buitenbaden. Zie onderstaande tabel.\n\ntabel\n\n<table>jaartal198819911994199720002003200620092012aantal buitenzwembaden334290260245265250225225200aantal bezoekers per buitenzwembad x 1000374452493952494333</table>\n\nJe ziet in de tabel dat in de periode tussen 2003 en 2012 zowel het aantal buitenzwembaden als het aantal bezoekers per buitenzwembad afneemt. Ook het totale aantal bezoekers zal dus vanaf 2003 afnemen.\n\n3p 23 Onderzoek of het totale aantal bezoekers van buitenzwembaden in de periode tussen 2003 en 2012 exponentieel afneemt.",
+    "answer": "• Berekenen van minimaal drie van de totalen: 13 000 000 (in 2003), 11 025 000 (in 2006), 9 675 000 (in 2009) en 6 600 000 (in 2012)\n• Berekenen van minimaal twee van de groeifactoren: \( \\frac{11\\,025\\,000}{13\\,000\\,000} = 0,84\\ldots \\) , \( \\frac{9\\,675\\,000}{11\\,025\\,000} = 0,87\\ldots \\) en \( \\frac{6\\,600\\,000}{9\\,675\\,000} = 0,68\\ldots \\)\n• (De groeifactoren zijn niet gelijk, dus) het totale aantal bezoekers neemt niet exponentieel af"
+  },
+  {
+    "id": "Vraag 24",
+    "score": "maximumscore 3",
+    "introductie": "Een deskundige beweerde in 2012 dat het zeer waarschijnlijk was dat het aantal buitenzwembaden in de jaren na 2012 zou blijven dalen tot één buitenzwembad per twee gemeenten. In 2019 telde Nederland 355 gemeenten.\n\n3p 24 Onderzoek met behulp van lineair extrapoleren of de deskundige in 2019 al gelijk heeft gekregen.",
+    "answer": "• Bijvoorbeeld: tussen 2009 en 2012 daalde het aantal buitenzwembaden met \( \\frac{25}{3} = 8,3\\ldots \) per jaar\n• In 2019 waren er dan \( 200 – 7 \\cdot 8,3\\ldots \) dus 142 zwembaden\n• Een passende conclusie"
+  }
+]

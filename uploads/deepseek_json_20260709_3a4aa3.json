@@ -1,0 +1,156 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 3",
+    "vraag": "Noteer op dezelfde manier alle overige mogelijkheden om drie voorwerpen uit het pakket te kiezen.",
+    "introductie": "Bij jongleren gaat het om het in de lucht gooien, in de lucht houden en opvangen van voorwerpen. Deze voorwerpen blijven tijdens het jongleren van hand naar hand en in de lucht rondgaan.\n\nOp de foto zie je de Amerikaanse jongleur James Reid jongleren met drie verschillende, nogal vreemde voorwerpen: een bowlingbal, een mes en een speelgoedkip. Meestal wordt er echter met ballen, kegels en ringen gejongleerd. In de figuur zie je een typisch pakket voor jongleurs, bestaande uit drie identieke ringen, drie identieke ballen en drie identieke kegels.\n\nEen jongleur kiest uit het pakket drie voorwerpen om mee te jongleren. Hij zou bijvoorbeeld een bal (B), een kegel (K) en een ring (R) kunnen kiezen. Dit noteren we met BKR.",
+    "answer": "• De mogelijkheden met drie dezelfde voorwerpen: RRR, BBB en KKK\n• Twee mogelijkheden met twee verschillende voorwerpen: (bijvoorbeeld) RBB en BRR\n• De overige mogelijkheden met twee verschillende voorwerpen: RKK, KRR, BKK en KBB\n\nOpmerking: Als een kandidaat ook verschillende volgordes heeft uitgeschreven (bijvoorbeeld RKK, KRK en KKR in plaats van alleen RKK), hiervoor 1 scorepunt in mindering brengen."
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 3",
+    "vraag": "Beredeneer met behulp van de formule van Shannon dat bij jongleren met drie ballen de vluchttijd langer zal zijn dan de leegtijd.",
+    "introductie": "De rest van deze opgave gaat over jongleren met minimaal drie ballen, door één jongleur, waarbij de jongleur altijd twee handen gebruikt. Hiervoor bestaat een verband tussen een aantal variabelen, gegeven door de formule van Shannon:\n\n\\[2 \\cdot (V + H) = B \\cdot (L + H)\\]\n\nHierin is:\n– V de vluchttijd, dat is de tijd die een bal in de lucht is tussen het gegooid en weer opgevangen worden (in seconden);\n– H de handtijd, dat is de tijd die een bal in één van de handen is tussen het vangen en het gooien van de bal (in seconden);\n– L de leegtijd, dat is de tijd dat een hand leeg is tussen het gooien van een bal en het vangen van de volgende bal (in seconden);\n– B het aantal ballen dat je gebruikt.\n\nDe formule van Shannon geldt alleen als alle ballen op dezelfde manier van de ene naar de andere hand worden gegooid, dus even snel en even hoog.",
+    "answer": "• B = 3 geeft \\(2V + 2H = 3L + 3H\\)\n• Dan moet (omdat \\(2H < 3H\\)) \\(2V > 3L\\)\n• Dus \\(V > L\\) (ofwel de vluchttijd is langer dan de leegtijd)\n\nof\n\n• B = 3 geeft \\(2(V + H) = 3(L + H)\\)\n• Dan moet (omdat \\(2 < 3\\)) \\(V + H > L + H\\)\n• Dus (omdat \\(H = H\\)) \\(V > L\\) (ofwel de vluchttijd is langer dan de leegtijd)"
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 4",
+    "vraag": "Geef deze herleiding.",
+    "introductie": "De formule van Shannon kan worden herleid tot:\n\n\\[H = \\frac{2V - BL}{B - 2}\\]",
+    "answer": "• (Uit \\(2\\cdot(V + H) = B\\cdot(L + H)\\) volgt) \\(2V + 2H = BL + BH\\)\n• Dit geeft \\(2H - BH = BL - 2V\\)\n• Dus \\(H(2 - B) = BL - 2V\\)\n• En hieruit volgt \\(H = \\frac{BL - 2V}{2 - B} = \\frac{2V - BL}{B - 2}\\)"
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 3",
+    "vraag": "Toon aan dat deze formule voor de afgeleide juist is.",
+    "introductie": "Als je met steeds meer ballen wilt jongleren, waarbij je die ballen telkens even lang in de lucht wilt houden en je handen steeds even lang leeg wilt houden, moet je de ballen steeds sneller door je handen laten gaan. De handtijd moet dan dus steeds korter worden. Dit kun je aantonen met de afgeleide van H.\n\nDe afgeleide is:\n\n\\[\\frac{dH}{dB} = \\frac{2L - 2V}{(B - 2)^2}\\]",
+    "answer": "• \\(\\frac{dH}{dB} = \\frac{-L\\cdot(B-2) - (2V-BL)\\cdot 1}{(B-2)^2}\\)\n• Dit geeft \\(\\frac{dH}{dB} = \\frac{-BL + 2L - 2V + BL}{(B-2)^2} = \\frac{2L - 2V}{(B-2)^2}\\)\n\nOpmerkingen:\n– Voor het eerste antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend.\n– Als bij het differentiëren de quotiëntregel niet is gebruikt, mogen voor het eerste antwoordelement geen scorepunten worden toegekend."
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 3",
+    "vraag": "Toon met behulp van de afgeleide \\(\\frac{dH}{dB}\\) aan dat de handtijd afneemt als het aantal ballen toeneemt.",
+    "introductie": "Volgens de formule van Shannon geldt dat bij drie of meer ballen L altijd kleiner is dan V.",
+    "answer": "• \\(L < V\\) dus de teller is negatief\n• De noemer is (een kwadraat ongelijk aan 0 en dus) positief\n• De afgeleide is dus negatief, dus H daalt"
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 3",
+    "vraag": "Bereken de jaarlijkse procentuele toename in de periode 1977 – 2002. Geef je antwoord in één decimaal.",
+    "introductie": "In de periode 1977 – 2002 is de jaarlijkse plasticproductie bij benadering exponentieel toegenomen. De jaarlijkse productie is in deze periode van 25 jaar vier keer zo groot geworden.",
+    "answer": "• De groeifactor per jaar is \\(4^{\\frac{1}{25}}\\)\n• Dit geeft \\(1,0570...\\)\n• Het antwoord: 5,7(%) (per jaar)\n\nOpmerking: Als gerekend wordt met \\(\\frac{4}{25}\\), voor deze vraag maximaal 1 scorepunt toekennen."
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 3",
+    "vraag": "Bereken hoeveel miljoen ton plastic afval in 2050 in dat geval gerecycled zal worden. Geef je antwoord in gehele miljoenen tonnen.",
+    "introductie": "De toenemende plasticproductie zorgt voor een toenemende hoeveelheid plastic afval. In 2015 kwam er 250 miljoen ton plastic afval vrij en men gaat ervan uit dat de hoeveelheid plastic afval die jaarlijks vrijkomt met 4,1% per jaar zal toenemen. Tegelijkertijd wordt er een steeds groter percentage plastic afval gerecycled. In 1990 werd 2% van de vrijgekomen hoeveelheid plastic gerecycled. De jaren erna nam dit percentage lineair toe met 0,7% per jaar tot 11,8% in 2004.\n\nWanneer deze trend in recycling ook na 2004 doorzet, zal in 2050 een substantieel deel van het plastic afval dat in dat jaar vrijkomt gerecycled worden.",
+    "answer": "• In 2050 is het recyclepercentage \\(2 + 60\\cdot0,7 = 44\\) (of \\(11,8 + 46\\cdot0,7 = 44\\))(%)\n• De hoeveelheid vrijgekomen plastic afval in 2050 is \\(250\\cdot1,041^{35} (= 1020,27...)\\)\n• Het antwoord: \\(0,44\\cdot250\\cdot1,041^{35} = 449\\) (miljoen ton)"
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 3",
+    "vraag": "Geef uitsluitend met behulp van bovenstaande uitgangspunten deze voorspelde hoeveelheid in gehele miljoenen tonnen nauwkeurig.",
+    "introductie": "Voor de voorspelling voor de jaren na 2015 van de totale hoeveelheid vrijgekomen plastic afval had men de volgende uitgangspunten:\n– Tot en met 2014 was er in totaal 6050 miljoen ton plastic afval vrijgekomen.\n– In 2015 kwam daar 250 miljoen ton bij.\n– Na 2015 nam de hoeveelheid jaarlijks vrijgekomen plastic afval met 4,1% per jaar toe.\n\nOp basis hiervan voorspelde men dat er tot en met 2018 in totaal (op honderden miljoenen ton afgerond) 7100 miljoen ton plastic afval vrij zou komen.",
+    "answer": "• De som \\(250 + 250\\cdot1,041 + 250\\cdot1,041^2 + 250\\cdot1,041^3\\)\n• Het antwoord: \\(250 + 250\\cdot1,041 + \\ldots + 250\\cdot1,041^3 = 1063,1...\\), dus \\(1063,1... + 6050 = 7113\\) (miljoen ton)\n\nOpmerkingen:\n– Wanneer een kandidaat gebruikmaakt van de somformule voor een meetkundige rij, hiervoor geen scorepunten in mindering brengen.\n– Voor het eerste antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend.\n– Als bij de beantwoording van deze vraag dezelfde foutieve groeifactor is gebruikt als bij de beantwoording van vraag 7, hiervoor bij deze vraag geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 4",
+    "vraag": "Laat zien hoe deze formule met behulp van S(t) kan worden opgesteld.",
+    "introductie": "Met behulp van de genoemde uitgangspunten is het mogelijk om een formule op te stellen voor de totale hoeveelheid vrijgekomen plastic afval tot en met een bepaald jaar. Bij het opstellen van deze formule wordt onder andere gebruikgemaakt van de somformule voor meetkundige rijen. Deze luidt:\n\n\\[S(t) = u_0 \\cdot \\frac{1 - r^{t+1}}{1 - r}\\]\n\nHierin is:\n– S(t) de hoeveelheid plastic afval in miljoenen tonnen die sinds 2015 vrijgekomen is;\n– t de tijd in jaren met t = 0 in 2015;\n– u0 de hoeveelheid vrijgekomen plastic afval in miljoenen tonnen in 2015;\n– r de groeifactor waarmee de hoeveelheid vrijgekomen plastic afval jaarlijks toeneemt.\n\nDe totale hoeveelheid plastic afval T in miljoenen tonnen die sinds het bestaan van plastic is vrijgekomen wordt gegeven door de formule:\n\n\\[T = 6348 \\cdot 1,041^t - 48\\]\n\nHierin is t de tijd in jaren met t = 0 in 2015. De gehele getallen in de formule zijn afgeronde waarden.",
+    "answer": "• Voor T geldt \\(T = 6050 + 250\\cdot\\frac{1 - 1,041^{t+1}}{1 - 1,041}\\)\n• Dit geeft \\(T = 6050 - 6097,56\\ldots(1 - 1,041^{t+1})\\)\n• Hieruit volgt \\(T = 6050 - 6097,56\\ldots(1 - 1,041\\cdot1,041^t)\\)\n• Dit geeft \\(T = 6050 - 6097,56\\ldots + 6097,56\\ldots\\cdot1,041\\cdot1,041^t\\) en dit geeft \\(T = 6348\\cdot1,041^t - 48\\)"
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 3",
+    "vraag": "Bereken in welk jaar de hoeveelheid plastic afval in het milieu voor het eerst minder zal zijn dan de helft van de hoeveelheid vrijgekomen plastic afval.",
+    "introductie": "De grafiek voor de hoeveelheid plastic afval in het milieu kan beschreven worden met de formule:\n\n\\[W = \\frac{13\\,825}{1 + 1,82 \\cdot e^{-0,071t}}\\]\n\nHierin is W de hoeveelheid plastic afval in het milieu en t is weer de tijd in jaren met t = 0 het jaar 2015.",
+    "answer": "• De vergelijking \\(\\frac{13\\,825}{1 + 1,82\\cdot e^{-0,071t}} = 0,5(6348\\cdot1,041^t - 48)\\) moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Het antwoord: t = 32,5..., dus in het jaar 2048\n\nof\n\n• De vergelijking \\(\\frac{13\\,825}{1 + 1,82\\cdot e^{-0,071t}} = 0,5(6348\\cdot1,041^t - 48)\\) moet worden opgelost\n• t = 32 geeft 11 640,... respectievelijk 11 458,... en t = 33 geeft 11 768,... respectievelijk 11 929,...\n• Het antwoord: (voor t = 33) in het jaar 2048\n\nOpmerkingen:\n– Als de kandidaat rekent met nauwkeuriger waarden in de formule van T, hiervoor geen scorepunten in mindering brengen.\n– Voor het antwoord 2047 geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 4",
+    "vraag": "Onderzoek in welk jaar het meeste plastic afval in het milieu terecht zal komen.",
+    "introductie": "In de figuur valt te zien dat men ervan uitgaat dat de toename van de hoeveelheid plastic afval in het milieu af zal nemen. Met behulp van de formule van W kan worden aangetoond dat de hoeveelheid plastic afval die jaarlijks in het milieu terechtkomt eerst nog zal blijven toenemen, maar uiteindelijk ook weer gaat afnemen.",
+    "answer": "• Het inzicht dat naar het verschil tussen twee opeenvolgende waarden van W (met gehele t) gekeken moet worden\n• \\(W(8) = 6805,9...\\) en \\(W(9) = 7051,2...\\), dus \\(W(9) - W(8) = 245,3...\\)\n• \\(W(10) = 7296,3...\\) dus \\(W(10) - W(9) = 245,0... (< 245,3...)\\)\n• Het antwoord: in het jaar 2024\n\nof\n\n• Het inzicht dat naar het verschil tussen twee opeenvolgende waarden van W (met gehele t) gekeken moet worden\n• Er moet worden bepaald voor welke t \\(W(t) - W(t - 1)\\) maximaal is\n• Beschrijven hoe deze waarde van t bepaald kan worden\n• Het antwoord: dit geeft t = 8,9... dus in het jaar 2024\n\nof\n\n• Het inzicht dat moet worden bepaald voor welke t \\(\\frac{dW}{dt}\\) maximaal is\n• De afgeleide van \\(1,82e^{-0,071t}\\) is \\(1,82e^{-0,071t} \\cdot (-0,071)\\)\n• \\(\\frac{dW}{dt} = -13\\,825\\cdot 1,82e^{-0,071t}\\cdot(-0,071) / (1 + 1,82e^{-0,071t})^2\\) (of een vergelijkbare vorm)\n• \\(\\frac{dW}{dt}\\) is maximaal voor t = 8,43... dus in het jaar 2024\n\nOpmerkingen:\n– Als de kandidaat gebruikmaakt van de numerieke afgeleide, hiervoor geen scorepunten in mindering brengen.\n– Voor het antwoord 2023 geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 3",
+    "vraag": "Bereken de daling van de totale beurswaarde in het eerste halfjaar van 2008. Geef je antwoord in gehele miljarden euro's.",
+    "introductie": "De waarde van individuele aandelen op de Amsterdamse beurs is aan fluctuaties onderhevig. Hierdoor kan ook de totale beurswaarde, dat is de totale waarde van alle aandelen die op de Amsterdamse beurs genoteerd staan, flinke schommelingen vertonen. Dit zie je bijvoorbeeld bij de ontwikkeling van de totale beurswaarde in de eerste drie kwartalen van 2008. In figuur 1 zijn zowel de absolute als de relatieve maandelijkse toenamen van de totale beurswaarde voor de eerste drie kwartalen van 2008 weergegeven.\n\nIn figuur 1 valt bijvoorbeeld af te lezen dat de totale beurswaarde in januari 2008 maar liefst 73 miljard euro lager was dan in december 2007, wat overeenkwam met een daling van 14%.\n\nDe totale beurswaarde daalde in het eerste kwartaal van 2008 met 90 miljard euro. Ondanks een licht herstel in april en mei was de totale beurswaarde na het tweede kwartaal nog verder gedaald ten opzichte van de totale beurswaarde in december 2007.",
+    "answer": "• De toenamen 37, 9 en -61\n• De berekening \\(-90 + 37 + 9 - 61 = -105\\)\n• De gevraagde daling is 105 (miljard euro)\n\nOpmerking: Bij het aflezen is telkens een marge van 2 (miljard euro) toegestaan."
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 4",
+    "vraag": "Bereken deze daling ten opzichte van het eind van het tweede kwartaal van 2008 met behulp van de procentuele toename en afnames in figuur 1. Geef je antwoord in hele procenten.",
+    "introductie": "In het derde kwartaal van 2008 daalde de totale beurswaarde nog verder.",
+    "answer": "• De percentages -5,5; 4,5 en -16\n• De groeifactoren 0,945; 1,045 en 0,84\n• De berekening \\(0,945 \\cdot 1,045 \\cdot 0,84 = 0,829...\\)\n• Het gevraagde percentage is 17(%)\n\nOpmerking: Bij het aflezen is telkens een marge van 0,5(%) toegestaan."
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 3",
+    "vraag": "Bereken het verschil tussen het werkelijke en het continue rendement op deze dag. Geef je antwoord in één decimaal.",
+    "introductie": "In het algemeen spreekt men bij het beleggen in aandelen op de beurs over het werkelijke rendement van de waarde van een aandeel. Hieronder verstaat men de waardeverandering in een periode in procenten. In de praktijk worden aandelen continu verhandeld en kunnen rendementen voortdurend variëren. Daarom gebruikt men in de economie ook wel het zogeheten continue rendement als benadering voor het werkelijke rendement. Het continue rendement is gedefinieerd als:\n\n\\[C = 100 \\cdot \\ln(1 + 0,01R) \\quad (\\text{met } R > -100)\\]\n\nHierin is R het werkelijke rendement in een periode en C het bijbehorende continue rendement in dezelfde periode, beide in procenten.\n\nDe waarde van een aandeel stijgt in een dag van € 25,- naar € 26,-.",
+    "answer": "• \\(\\frac{26}{25} = 1,04\\), dus \\(R = 4(%)\\)\n• \\(C = 100\\cdot\\ln(1 + 0,01\\cdot4) = 3,92... (%)\\)\n• Het gevraagde verschil is 0,1(%)\n\nOpmerking: Voor het antwoord -0,1(%) geen scorepunten in mindering brengen."
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 4",
+    "vraag": "Herleid de formule \\(C = 100\\cdot\\ln(1 + 0,01R)\\) tot een formule van de vorm \\(R = u\\cdot e^{v\\cdot C} + w\\).",
+    "introductie": "In de formule \\(C = 100\\cdot\\ln(1 + 0,01R)\\) is C uitgedrukt in R. Maar als er met continue rendementen gerekend wordt, wil men ook terug kunnen rekenen naar het werkelijke rendement. Daarvoor is een formule waarin R wordt uitgedrukt in C handiger.",
+    "answer": "• (Uit \\(C = 100\\cdot\\ln(1 + 0,01R)\\) volgt) \\(\\ln(1 + 0,01R) = \\frac{C}{100}\\)\n• Hieruit volgt \\(1 + 0,01R = e^{\\frac{C}{100}}\\)\n• Dit geeft \\(0,01R = e^{\\frac{C}{100}} - 1\\) (of \\(100 + R = 100\\cdot e^{\\frac{C}{100}}\\))\n• De gevraagde formule voor R is \\(R = 100\\cdot e^{0,01C} - 100\\)"
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 4",
+    "vraag": "Bereken met behulp van de formule voor C voor welke waarden van R het verschil tussen R en C meer dan 1% is. Geef je antwoord in gehelen.",
+    "introductie": "In figuur 2 valt te zien dat C en R voor waarden dicht bij 0 nagenoeg gelijk zijn, maar voor waarden die steeds verder van 0 liggen steeds meer verschillen.\n\nEr zijn aandelen waarvan de waarde sterk stijgt of daalt. Dat kan bijvoorbeeld het geval zijn als een aandeel voor het eerst op de beurs verhandeld wordt of als een bedrijf failliet dreigt te gaan.\n\nVoor deze aandelen is het mogelijk dat het verschil tussen het werkelijke en het continue rendement bijvoorbeeld meer dan 1% is. Zo kun je in figuur 2 aflezen dat R en C voor R = 40 ongeveer 6% verschillen (namelijk 40 – 33,6...).",
+    "answer": "• De vergelijking \\(R - 100\\cdot\\ln(1 + 0,01R) = 1\\) moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• Dit geeft \\(R = -13,4...\\) en \\(R = 14,8...\\)\n• Het antwoord: voor \\((-100 <) R \\leq -14\\) en \\(R \\geq 15 (%)\\)\n\nOpmerking: Als een kandidaat alleen het antwoord \\(R \\geq 15\\) (of alleen \\((-100 <) R \\leq -14\\)) geeft, voor deze vraag maximaal 3 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 4",
+    "vraag": "Toon met behulp van de afgeleide \\(\\frac{dC}{dR}\\) aan dat de helling van de grafiek van C voor alle positieve waarden van R kleiner is dan 1.",
+    "introductie": "Dat C en R voor steeds groter wordende positieve waarden van R steeds meer verschillen, volgt onder andere uit het feit dat de helling van de lijn met vergelijking C = R gelijk is aan 1, terwijl de helling van de grafiek van C voor alle positieve waarden van R kleiner dan 1 is.",
+    "answer": "• \\(\\frac{dC}{dR} = 100\\cdot\\frac{1}{1 + 0,01R}\\cdot0,01 = \\frac{1}{1 + 0,01R}\\)\n• De noemer van de afgeleide is (voor \\(R > 0\\)) altijd groter dan 1 (en de teller is gelijk aan 1)\n• Dus de afgeleide is (voor \\(R > 0\\)) altijd kleiner dan 1 (, dus de helling van de grafiek van C is voor \\(R > 0\\) kleiner dan 1)\n\nof\n\n• \\(\\frac{dC}{dR} = 100\\cdot\\frac{1}{1 + 0,01R}\\cdot0,01 = \\frac{1}{1 + 0,01R}\\)\n• Een schets van \\(\\frac{dC}{dR}\\)\n• De grafiek van de afgeleide ligt altijd onder de horizontale lijn op hoogte 1, dus de afgeleide is (voor \\(R > 0\\)) altijd kleiner dan 1 (, dus de helling van de grafiek van C is voor \\(R > 0\\) kleiner dan 1)\n\nOpmerkingen:\n– Als bij het differentiëren de kettingregel niet is gebruikt, mogen voor het eerste antwoordelement geen scorepunten worden toegekend.\n– Voor het eerste antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 3",
+    "vraag": "Bereken met behulp van de figuur op de uitwerkbijlage hoeveel procent van de tijd het volgens de verwachting in de week van 22 januari 2018 warmer zou zijn dan normaal. Geef je antwoord in hele procenten.",
+    "introductie": "Tegenwoordig kun je op veel plaatsen de verwachte temperatuur vinden. Zo ook op de website van het KNMI. Het KNMI kan aan de hand van weerkaarten de temperatuur voor een aantal dagen voorspellen.\n\nOp 21 januari 2018 heeft het KNMI een grafiek gemaakt van de verwachte temperatuur van 22 januari tot en met 5 februari van dat jaar.\n\nOok zie je in deze figuur twee stippellijnen. Deze lijnen geven het gemiddelde van de minimumtemperatuur en het gemiddelde van de maximumtemperatuur voor de periode 1981 – 2010 weer. Als de temperatuur tussen deze twee stippellijnen in zit, noemen we de temperatuur normaal voor de tijd van het jaar.\n\nIn figuur 1 is te zien dat het volgens de verwachting in de week van 22 januari 2018 behoorlijk warm zou worden voor de tijd van het jaar.",
+    "answer": "• De hele periode is 105 (mm)\n• De grafiek ligt er in totaal \\(7 + 39 + 6 + 4 + 10 = 66\\) (mm) boven\n• \\(\\frac{66}{105}\\cdot100 = 62,8...\\) dus het gevraagde percentage is 63(%)\n\nOpmerking: Bij het aflezen is per meting een marge van 1 mm toegestaan."
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 4",
+    "vraag": "Stel een formule op voor \\(T_J\\).",
+    "introductie": "Deze grafiek geeft het verwachte temperatuurverloop aan in de week van 22 januari als de temperatuur normaal is voor de tijd van het jaar. We noemen dit de modelgrafiek voor 22 tot 29 januari.\n\nJe kunt deze grafiek modelleren met een sinusoïde van de volgende vorm:\n\n\\[T_J = d + a \\sin(b(t - c))\\]\n\nIn deze formule is \\(T_J\\) de temperatuur in °C in de week van 22 januari en t de tijd in dagen met t = 0 op 22 januari om 00:00 uur.\n\nIn het model nemen we aan dat de laagste temperatuur zich steeds voordoet om 03:00 uur en de hoogste temperatuur steeds om 15:00 uur.",
+    "answer": "• De evenwichtsstand is \\(\\frac{6 + 0,4}{2} = 3,2\\) en de amplitude is \\(6 - 3,2 = 2,8\\)\n• De periode is één dag, dus \\(b = 2\\pi (= 6,28...)\\)\n• Als de minimumtemperatuur bereikt wordt om 03:00 uur, dan stijgt de grafiek (een kwart periode later) om 09:00 uur door de evenwichtsstand\n• Dat is bij \\(t = \\frac{9}{24} = 0,375\\), dus een formule is \\(T_J = 3,2 + 2,8\\sin(2\\pi(t - 0,375))\\) (of \\(T_J = 3,2 + 2,8\\sin(6,28...(t - 0,375))\\))"
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 3",
+    "vraag": "Laat met een berekening zien hoe je de getallen 0,13 en 9,75 kunt afleiden uit de gegevens.",
+    "introductie": "De gemiddelde minimum- en maximumtemperaturen zijn echter niet altijd constant. In het voorjaar bijvoorbeeld, zullen deze temperaturen stijgen.\n\n1 april: gemiddeld minimum 5,3; gemiddeld maximum 14,2\n1 mei: gemiddeld minimum 9,2; gemiddeld maximum 18,1\n\nAls we aannemen dat de gemiddelde minimum- en maximumtemperatuur tussen 1 april en 1 mei lineair toenemen, dan is het met behulp van deze tabel nu ook mogelijk een modelgrafiek te maken voor de gehele maand april. We gaan er hierbij van uit dat de minimumtemperatuur steeds bereikt wordt om 03:00 uur en de maximumtemperatuur steeds om 15:00 uur.\n\nDe formule van deze modelgrafiek is:\n\n\\[T_A = 0,13t + 9,75 + 4,45\\sin(2\\pi(t - 0,375))\\]\n\nmet \\(T_A\\) de verwachte temperatuur in °C in april en t de tijd in dagen met t = 0 op 1 april om 00:00 uur.",
+    "answer": "• Het inzicht dat de evenwichtsstand van de sinusoïde het gemiddelde van de twee lineair stijgende lijnen is\n• De lijnen (zijn even steil en) hebben een richtingscoëfficiënt van \\(\\frac{9,2 - 5,3}{30} = 0,13\\)\n• De gemiddelde temperatuur op t = 0 is \\(\\frac{5,3 + 14,2}{2} = 9,75\\)\n\nof\n\n• Het gemiddelde op 1 april is \\(\\frac{5,3 + 14,2}{2} = 9,75\\) (en dit is het begingetal)\n• Het gemiddelde op 1 mei is \\(\\frac{9,2 + 18,1}{2} = 13,65\\)\n• De richtingscoëfficiënt is \\(\\frac{13,65 - 9,75}{30} = 0,13\\)"
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 4",
+    "vraag": "Bereken de temperatuuranomalieën van de laatste twee dagen van april 2018 en teken deze er in de grafiek op de uitwerkbijlage bij.",
+    "introductie": "Volgens het model is de temperatuur om 21:00 's avonds precies gelijk aan de gemiddelde temperatuur op die dag. Dat wordt de theoretische dagtemperatuur genoemd. Het KNMI meet ook gedurende de dag steeds de temperatuur en berekent met behulp van deze meetwaarden de werkelijke (gemiddelde) dagtemperatuur. Het verschil tussen de werkelijke dagtemperatuur en de theoretische dagtemperatuur wordt de temperatuuranomalie genoemd.\n\nBijvoorbeeld: Volgens de formule van \\(T_A\\) is de theoretische dagtemperatuur op 5 april 2018 gelijk aan 10,4 °C. Op 5 april 2018 was de werkelijke dagtemperatuur 5,9 °C. De temperatuuranomalie is dan 5,9 – 10,4 = –4,5 °C.\n\nOp 29 april 2018 was de werkelijke dagtemperatuur 9,2 °C. Op 30 april 2018 was dit 9,5 °C.",
+    "answer": "• Op 29 april om 21:00 uur is \\(t = 28,875\\); op 30 april om 21:00 uur is \\(t = 29,875\\)\n• De theoretische dagtemperaturen op 29 en 30 april zijn 13,5 en 13,6 (°C)\n• De temperatuuranomalieën zijn -4,3 en -4,1\n• Het tekenen van de twee waarden in de grafiek op de uitwerkbijlage\n\nOpmerking: Bij het tekenen van de staafjes in de grafiek is een marge van 1 mm toegestaan."
+  },
+  {
+    "id": "Vraag 22",
+    "score": "maximumscore 7",
+    "vraag": "Onderzoek met behulp van de tabel en de figuur op de uitwerkbijlage hoeveel dagen het minimaal duurt voordat Hans bij dezelfde snelheid efficiënt zwemt.",
+    "introductie": "Om zijn zwemtechniek te kunnen verbeteren moet Hans efficiënt leren zwemmen. De meetbare grootheid slagfrequentie helpt hem hierbij.\n\nDe slagfrequentie is het aantal slagen dat een zwemmer per minuut maakt.\n\nVerder gebruikt Hans de tabel op de uitwerkbijlage en de figuur, die ook vergroot op de uitwerkbijlage staat. In de figuur staat op de horizontale as de tijd die hij zwemt per 100 m. Op de verticale as staat de slagfrequentie. In de tabel kun je deze slagfrequentie aflezen aan de hand van de zwemtijd over 100 meter en het aantal gemaakte slagen per 25 meter. De tabel compenseert voor de onafgemaakte slagen in het zwembad waar Hans traint.\n\nHet is bij de borstcrawl belangrijk dat de timing van je slag goed is en dat je er gebruik van maakt dat je even uitdrijft als je je arm uitstrekt. Als je te lang uitdrijft, verlies je snelheid; je slagfrequentie is dan te laag. In de figuur is dit zone III. Als je te kort uitdrijft, dan is je slagfrequentie te hoog. In de figuur is dit zone I.\n\nZone II in de figuur is het gebied waarin je efficiënt zwemt.\n\nHans heeft een te hoge slagfrequentie. Hij zwemt met een snelheid van 2,9 km/uur en maakt 33 slagen per 25 meter. Hans gaat elke dag trainen en we nemen aan dat hij hiermee het aantal slagen per 25 meter met 1% per dag omlaag kan brengen.",
+    "answer": "100 m met een snelheid van 2,9 km/uur is \\(\\frac{0,1}{2,9}\\) (uur)\nDit is \\(\\frac{0,1}{2,9}\\cdot3600 = 124,...\\) seconden dus een tijd van 2:04\nIn de figuur aflezen dat bij een tijd van 2:04 maximaal een slagfrequentie van 55 hoort\nIn de tabel aflezen dat bij een tijd van 2:04 en een slagfrequentie van 54, 25 slagen per 25 meter horen\nBij een afname van 1% per dag hoort een groeifactor van 0,99 (per dag)\nBeschrijven hoe de vergelijking \\(33\\cdot0,99^t = 25\\) kan worden opgelost\n\\(t = 27,6...\\) dus 28 (dagen)\n\nof\n\n100 m met een snelheid van 2,9 km/uur is \\(\\frac{0,1}{2,9}\\) (uur)\nDit is \\(\\frac{0,1}{2,9}\\cdot3600 = 124,...\\) seconden dus een tijd van 2:04\nIn de figuur aflezen dat bij een tijd van 2:04 maximaal een slagfrequentie van 55 hoort\nUit de tabel concluderen dat bij een tijd van 2:04 en een slagfrequentie van 55 naar schatting 25,5 slagen per 25 meter horen\nBij een afname van 1% per dag hoort een groeifactor van 0,99 (per dag)\nBeschrijven hoe de vergelijking \\(33\\cdot0,99^t = 25,5\\) kan worden opgelost\n\\(t = 25,6...\\) dus 26 (dagen)\n\nof\n\n100 m met een snelheid van 2,9 km/uur is \\(\\frac{0,1}{2,9}\\) (uur)\nDit is \\(\\frac{0,1}{2,9}\\cdot3600 = 124,...\\) seconden dus een tijd van 2:04\nIn de figuur aflezen dat bij een tijd van 2:04 maximaal een slagfrequentie van 55 hoort\nIn de tabel aflezen dat bij een tijd van 2:04 en 33 slagen per 25 m een slagfrequentie van 70 hoort\nBij een afname van 1% per dag hoort een groeifactor van 0,99 (per dag)\nBeschrijven hoe de vergelijking \\(70\\cdot0,99^t = 55\\) kan worden opgelost\n\\(t = 23,9...\\), dus 24 (dagen)\n\nOpmerkingen:\n– Bij het aflezen in de figuur op de uitwerkbijlage is een marge van 1 mm toegestaan.\n– Voor een aanpak waarbij geen gebruik wordt gemaakt van de tabel op de uitwerkbijlage ten hoogste 5 scorepunten toekennen.\n– Zoals uit de verschillende antwoordalternatieven blijkt, kunnen – ten gevolge van de onvolledigheid van de tabel – verschillende aanpakken tot verschillende juiste antwoorden leiden."
+  }
+]

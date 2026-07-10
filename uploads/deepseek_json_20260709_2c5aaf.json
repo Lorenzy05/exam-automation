@@ -1,0 +1,205 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 1",
+    "vraag": "Bereken de gemiddelde koers van Acé van de laatste 12 maanden voor het overnamebod. Rond hierbij af op hele centen.",
+    "introductie": "Het ICT bedrijf Kanon bv wil zeggenschap verwerven binnen een software-ontwikkelingsbedrijf: Ace. Hierdoor kunnen de belangen van Kanon beter gewaarborgd worden. Kanon verwerft op 30 november 2020 15% van de geplaatste aandelen van Acé tegen de beurskoers € 8,60 per aandeel Acé. Deze beurskoers ligt 37% boven de gemiddelde koers van Acé van de laatste 12 maanden voor het overnamebod.",
+    "answer": "\\(\\frac{8,60}{1,37} = € 6,28\\)"
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 2",
+    "vraag": "Bereken het bedrag dat Kanon voor het gewenste aandelenpakket Acé biedt.",
+    "introductie": "Hieronder is een deel van de creditzijde van de balans van Acé per 30 november 2020 vermeld.\n\nAandelenkapitaal: 42.441.000\nAgioreserve: 512.026.000\nAlgemene reserve: -/- 91.870.000 (negatief)\nWinstreserve: 169.742.000\nEigen vermogen: 632.339.000\n\nDe nominale waarde van een aandeel Acé bedraagt € 0,50.",
+    "answer": "\\(\\frac{42.441.000}{0,50} \\times 8,60 \\times 0,15 = € 109.497.780\\)"
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 2",
+    "vraag": "Motiveer onder welke balanspost (Deelnemingen of Effecten) bij Kanon de gekochte aandelen Acé opgenomen zullen worden. Betrek in de motivatie zowel \"Deelnemingen\" als \"Effecten\".",
+    "introductie": "Op de balans van Kanon komen onder andere de volgende posten voor: Deelnemingen, als onderdeel van de financiële vaste activa; Effecten.",
+    "answer": "• Deelnemingen\nBij Deelnemingen gaat het om verworven aandelen waarvan het doel is om zeggenschap te verwerven / hierdoor de concurrentiepositie van de onderneming te handhaven of te verbeteren (op lange termijn)\n• Bij Effecten is het doel (op korte termijn) met de verworven aandelen dividend en/of koerswinst te behalen"
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 2",
+    "vraag": "Geef twee niet-financiële redenen waarom HRM-afdelingen er de voorkeur aan geven om voor te verrichten werkzaamheden werknemers in loondienst te nemen in plaats van zzp'ers te contracteren.",
+    "introductie": "Telefoonprovider Super Mobile betrad per 1 januari 2020 de Nederlandse markt. Om ontevreden klanten beter van dienst te kunnen zijn, startte Super Mobile op 1 oktober 2020 met een proef: een eigen callcenter. Het callcenter verwerkt vragen, klachten, wijzigingsverzoeken en dergelijke naar aanleiding van binnenkomende telefoontjes, e-mails en chatberichten.\n\nOver de proef is het volgende bekend:\n– Het callcenter is gevestigd in hetzelfde gebouw als het hoofdkantoor en kan daar gebruikmaken van services zoals HRM (Human Resource Management) en ICT.\n– Het callcenter ontvangt van het hoofdkantoor een vergoeding per klantcontact om de kosten te dekken.\n– De proef wordt in januari 2021 geëvalueerd.\n\nDe afdeling HRM had voor de te verrichten werkzaamheden in het callcenter een voorkeur voor het in loondienst nemen van werknemers boven het contracteren van zzp'ers.",
+    "answer": "Voorbeelden van juiste antwoorden zijn:\n– Een werknemer heeft een grotere binding met de organisatie / is loyaler aan het werk of werkgever dan een zzp'er.\n– Een werknemer investeert meer in werkrelaties, kennisoverdracht en lange-termijnsucces van de organisatie.\n– Zzp'ers moeten hun aandacht (vaak) verdelen over meerdere opdrachtgevers, waardoor ze vaak minder beschikbaar zijn."
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 2",
+    "vraag": "Noem twee voordelen voor Super Mobile van een individuele arbeidsovereenkomst voor bepaalde tijd in vergelijking met een individuele arbeidsovereenkomst voor onbepaalde tijd.",
+    "introductie": "Er werden 15 werknemers aangesteld. Deze kregen een individuele arbeidsovereenkomst voor bepaalde tijd. De duur van de arbeidsovereenkomst is van 1 oktober 2020 tot en met 31 januari 2021.",
+    "answer": "Voorbeelden van juiste antwoorden zijn:\nDe werkgever kan de arbeidsovereenkomst opzeggen met ingang van de afloopdatum van de arbeidsovereenkomst voor bepaalde tijd zonder vermelding van een goede, gedocumenteerde reden.\nDe medewerker kan gemotiveerder zijn, omdat hij/zij een verlenging wil.\n\nOpmerking: Voor het antwoord \"makkelijker te ontslaan tijdens de looptijd\" wordt geen scorepunt toegekend."
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 3",
+    "vraag": "Bereken het rapportcijfer van het callcenter voor de niet-financiële prestaties.\n\nGa hierbij als volgt te werk:\n– Beantwoord de vraag of tabel 1 de kritische succesfactoren of de prestatie-indicatoren bevat.\n– Koppel de kritische succesfactoren aan de bijbehorende prestatie-indicatoren.\n– Bereken vervolgens het gewogen gemiddelde rapportcijfer.",
+    "introductie": "De directie van Super Mobile beoordeelt het functioneren van het callcenter in het vierde kwartaal van 2020 op basis van financiële en niet-financiële prestaties. Zij zal overwegen het callcenter te continueren als voldaan wordt aan twee criteria:\n– de niet-financiële prestaties van het callcenter leveren een voldoende (≥ 6,0) rapportcijfer op;\n– het gerealiseerde financiële resultaat van het callcenter over het vierde kwartaal 2020 is positief.",
+    "answer": "kritische succesfactoren\na - 2, b - 3, c - 1, d - 4\n\\(\\frac{3 \\times 7 + 1 \\times 2 + 5 \\times 8 + 4 \\times 6}{13} = 6,7\\)"
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 6",
+    "vraag": "Bereken het gerealiseerde resultaat van het callcenter over het vierde kwartaal van 2020. Vul hiervoor de uitwerkbijlage bij deze vraag volledig in.",
+    "introductie": "",
+    "answer": "gerealiseerde opbrengsten: 182.208\ngerealiseerde kosten:\nafschrijving computernetwerk: 1.000\nICT-ondersteuning: 2.700\nloonkosten medewerkers callcenter: 193.752\nreiskosten medewerkers callcenter: 16.650\nHRM-ondersteuning: 8.775\ntotale gerealiseerde kosten: 222.877\ngerealiseerd resultaat: 40.669 negatief\n\nBerekeningen:\ngerealiseerde opbrengsten: \\(62.400 \\times 2,92 = 182.208\\)\nafschrijving computernetwerk: \\(4.000 / 4 = 1.000\\)\nICT-ondersteuning: \\(3 \\times 900 = 2.700\\)\nloonkosten: \\(15 \\times 20 \\times 40 \\times 13 \\times 1,08 \\times 1,15 = 193.752\\)\nreiskosten: \\(15 \\times 370 \\times 3 = 16.650\\)\nHRM-ondersteuning: \\(45 \\times 15 \\times 13 = 8.775\\)"
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 1",
+    "vraag": "Van welk ander recht maakt de OR van Super Mobile gebruik?",
+    "introductie": "Uit de evaluatie van de proefperiode blijkt dat niet aan alle criteria wordt voldaan.\n\nDe directie van het hoofdkantoor gaat in januari 2021 in overleg met de ondernemingsraad (OR). De directie maakt aan de OR van Super Mobile bekend dat zij overweegt om het callcenter per 1 februari 2021 te sluiten (optie B, zie onder). De OR adviseert om het callcenter niet te sluiten, omdat het niet in het belang van de onderneming is. De directie neemt dit advies echter niet over. Desondanks komt de OR met een tegenvoorstel (optie A, zie onder).\n\nDe OR heeft in het algemeen vier bevoegdheden of rechten. De OR van Super Mobile maakt al gebruik van haar adviesrecht.",
+    "answer": "het recht van initiatief"
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 1",
+    "vraag": "Bereken hoe hoog de vergoeding per gerealiseerd klantcontact zal moeten zijn, zodat het callcenter tenminste kostendekkend is in het eerste kwartaal 2021. Ga hierbij uit van hetzelfde aantal gerealiseerde klantcontacten en dezelfde kosten als in het vierde kwartaal 2020.",
+    "introductie": "De opties houden in:\n– Optie A: de OR stelt een hogere vergoeding per klantcontact door het hoofdkantoor voor, waardoor het callcenter kostendekkend wordt.\n– Optie B: de directie sluit het eigen callcenter en gaat gebruikmaken van een extern callcenter in India (outsourcing) per 1 februari 2021 tegen betaling van een tarief per afgenomen uur dienstverlening.",
+    "answer": "totale werkelijke kosten = \\(\\frac{222.877}{62.400} = € 3,57(17)\\)\n\nOpmerking: Het antwoord ≥ € 3,5717 of ≥ 3,58 ook goed rekenen."
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 1",
+    "vraag": "Toon aan dat in het eigen callcenter het aantal gerealiseerde klantcontacten per betaald uur 8 is.",
+    "introductie": "Bij outsourcing zijn de computers van het callcenter nog op een andere afdeling te gebruiken. Dat speelt dus geen rol bij de keuze om wel of niet optie B uit te voeren.\n\nHet gebruik van outsourcing heeft een positief financieel effect. Bij outsourcing wordt alleen voor productieve tijd betaald, dat wil zeggen voor de tijd dat er contact is met een klant. Er wordt niet betaald voor de tijd om te wachten op een oproep, voor koffiepauzes of voor scholingstijd, zoals in het eigen callcenter wel het geval is.\n\neigen callcenter: 48 minuten productief, 12 minuten niet productief, aantal klantcontacten per betaald uur: 8\noutsourcing: 60 minuten productief, aantal klantcontacten per betaald uur: ... (vraag 11)",
+    "answer": "\\(\\frac{62.400}{13 \\times 40 \\times 15} = 8\\) klantcontacten"
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 1",
+    "vraag": "Bereken het aantal klantcontacten per betaald uur indien gekozen wordt voor outsourcing.",
+    "introductie": "De duur van een klantcontact is bij het eigen callcenter even lang als bij outsourcing.",
+    "answer": "\\(8 \\times \\frac{60}{48} = 10\\) klantcontacten"
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 1",
+    "vraag": "Bereken het totale aantal benodigde uren indien gekozen wordt voor outsourcing.",
+    "introductie": "Ga voor de beantwoording van vraag 12 en 13 uit van het aantal gerealiseerde contacten in het vierde kwartaal 2020.",
+    "answer": "In 1 uur outsourcing zijn er 10 klantcontacten.\nEén klantcontact outsourcing vergt \\(\\frac{1}{10}\\) uur\ndus nodig: \\(62.400 \\times 0,10 = 6.240\\) uren bij outsourcing.\n\nof\n\n\\(\\frac{62.400}{10} = 6.240\\) uren"
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 1",
+    "vraag": "Toon dit aan.",
+    "introductie": "Het tarief per uur dat het externe callcenter vraagt is € 30.\n\nDe directie stelt dat de totale kosten per kwartaal van het eigen callcenter hoger zijn dan de totale kosten per kwartaal bij outsourcing bij elke vergoeding door het hoofdkantoor.",
+    "answer": "kosten bij eigen callcenter: € 222.877 (en zijn onafhankelijk van de vergoeding door het hoofdkantoor) en kosten bij outsourcing: \\(6.240 \\times 30 = € 187.200\\)"
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 2",
+    "vraag": "Noem een voordeel voor een belegger van obligaties met een korte looptijd ten opzichte van obligaties met een lange looptijd. Motiveer het antwoord.",
+    "introductie": "Piet verdiept zich in de wereld van het beleggen. Hij onderzoekt beleggingen in obligaties met korte looptijd en obligaties met lange looptijd.",
+    "answer": "Het vrijgekomen geld kan dan mogelijk belegd worden met een verwachte opbrengst die hoger is dan de verwachte opbrengst van de langlopende obligatie."
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 3",
+    "vraag": "Maak bovenstaande zinnen economisch correct. Kies uit: bij (1) lager / hoger, bij (2) meer / minder, bij (3) een schuldeiser / een schuldenaar.\n\nEen brede spreiding van de beleggingsportefeuille over obligaties van verschillende uitgevende partijen is van groot belang. Daarbij geldt: hoe … (1) … de kredietwaardigheid van de uitgevers van de obligaties, hoe … (2) … spreiding noodzakelijk is. Een belegger die obligaties van een onderneming in bezit heeft, is …(3)… van die onderneming.",
+    "introductie": "",
+    "answer": "(1) lager\n(2) meer\n(3) een schuldeiser\n\nof\n\n(1) hoger\n(2) minder\n(3) een schuldeiser"
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 2",
+    "vraag": "Geef een argument voor deze stelling.",
+    "introductie": "Stelling: een belegger kan in jaren van een verwacht dalend interestpercentage op de kapitaalmarkt beter kiezen voor een belegging in aandelen dan in obligaties.",
+    "answer": "Voorbeelden van een juist antwoord zijn:\n• Ondernemingen kunnen in de toekomst goedkoper lenen. Hierdoor kunnen de investeringen toenemen en daarmee wordt het toekomstige resultaat positief beïnvloed.\n• Hierdoor kan het dividend toenemen / stijgt de beurskoers van aandelen en worden aandelen aantrekkelijker en obligaties niet.\n\nof\n\n• Interestkosten van ondernemingen dalen waardoor het resultaat van ondernemingen positief wordt beïnvloed.\n• Hierdoor kan het dividend toenemen / stijgt de beurskoers van aandelen en worden aandelen aantrekkelijker en obligaties niet.\n\nof\n\n• Als de kapitaalmarktinterest in de toekomst omlaag gaat, zal het interestpercentage op nieuwe obligaties ook omlaag gaan.\n• Voor beleggers is het alternatief aandelen dan interessanter bij gelijkblijvend resultaat dan beleggen in obligaties."
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 1",
+    "vraag": "Geef een economisch argument om in deze situatie te beleggen in aandelen in plaats van in obligaties.",
+    "introductie": "",
+    "answer": "Voorbeelden van een juist antwoord zijn:\n– (Uit de historie blijkt dat) aandelen op langere termijn beter renderen dan obligaties.\n– Hoe langer de periode hoe groter het risico dat een belegger zich kan permitteren. De kans dat tegenvallers worden goedgemaakt, is groter bij een lange periode dan bij een korte periode."
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 2",
+    "vraag": "Leg met behulp van bovenstaande grafiek en een berekening uit voor welke vorm van aflossing Edo en Jesse hebben gekozen.",
+    "introductie": "Edo en Jesse hebben op 1 januari 2019 een woning gekocht zonder Nationale Hypotheek Garantie (NHG).\n\nW. Assuur heeft Edo en Jesse bij de keuze van een geschikte hypothecaire lening geholpen. Zij heeft hen onder andere gewezen op twee aflossingsvormen: lineair of door middel van annuïteiten.\nDe gekozen hypothecaire lening heeft een looptijd van 30 jaar en een vast interestpercentage gedurende 10 jaar. De hypotheekakte is opgemaakt op het kantoor van H. van den Bergh.\n\nIn onderstaande grafiek zijn voor 2019, 2020 en 2021 de waarde van de woning van Edo en Jesse en hun hypothecaire schuld in beeld gebracht. Alle bedragen zijn per 1 januari.",
+    "answer": "• De aflossing is in het eerste jaar \\(360.000 - 351.175 = 8.825\\) en in het tweede jaar \\(351.175 - 342.197 = 8.978\\)\n• De aflossingen nemen toe en dus wordt er annuïtair afgelost\n\nof\n\n• Bij lineaire aflossing zou de jaarlijkse aflossing steeds \\(\\frac{360.000}{30} = 12.000\\) zijn\n• Dat is hier niet het geval. De aflossing is in het eerste jaar \\(360.000 - 351.175 = 8.825\\) en in het tweede jaar \\(351.175 - 342.197 = 8.978\\), dus er wordt annuïtair afgelost"
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 2",
+    "vraag": "Geef voor zowel W. Assuur als voor H. van den Bergh aan tot welke van deze drie beroepsgroepen deze persoon behoort.",
+    "introductie": "Tijdens het koopproces van de woning hebben Edo en Jesse te maken gekregen met de kredietverstrekker en drie andere beroepsgroepen: de hypotheekadviseur, de makelaar en de notaris.",
+    "answer": "• W. Assuur: hypotheekadviseur\n• H. van den Bergh: notaris"
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 2",
+    "vraag": "Leg uit dat de kredietverstrekker de hoogte van de interestopslag laat afhangen van de verhouding hypothecaire schuld en woningwaarde, gemeten via (hypothecaire schuld / woningwaarde x 100%).",
+    "introductie": "De basisinterest die de kredietverstrekker in rekening brengt, is de interest voor hypothecaire leningen met NHG. NHG is een borgstelling voor de kredietverstrekker. Wanneer de geldlener in betalingsgebreke blijft, kan de kredietverstrekker zich wenden tot NHG. NHG is er alleen voor woningen tot een maximale aankoopprijs van € 310.000 (in 2020). Bovenop deze basisinterest komt een interestopslag die afhangt van de verhouding tussen hypothecaire schuld en woningwaarde (hypothecaire schuld / woningwaarde x 100%).",
+    "answer": "• Wanneer de waarde van de hypothecaire schuld in verhouding tot de waarde van de woning (zekerheid voor de bank) lager wordt, loopt de kredietgever minder risico\n• en daalt het interestpercentage omdat dit een vergoeding is voor het gelopen risico"
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 2",
+    "vraag": "Bereken de opslag op de basisinterest met NHG die de kredietverstrekker heeft toegepast bij het afsluiten van de lening van Edo en Jesse in 2019. Gebruik zowel de grafiek als de tabel.",
+    "introductie": "",
+    "answer": "• \\(\\frac{360.000}{365.000} \\times 100\\% = 99\\%\\) dus kolom ≤ 100%\n• Bij 10 jaar (zonder NHG) is dan een interest van 1,73% van toepassing. De interestopslag is dan \\(1,73\\% - 1,33\\% = 0,40\\%\\)"
+  },
+  {
+    "id": "Vraag 22",
+    "score": "maximumscore 3",
+    "vraag": "Toon aan dat Willem en Liesbeth in het jaar 2020 geen recht hebben op huurtoeslag. Bereken hiervoor het saldo op het spaardeposito op 1 januari 2020.",
+    "introductie": "Willem en Liesbeth zijn in gemeenschap van goederen getrouwd en hebben een zoon (Ivan) en een kleinkind (Erik, kind van Ivan). Willem en Liesbeth wonen al jaren in een sociale huurwoning. In 2013 hebben ze een geldprijs van € 55.000 netto in de loterij gewonnen. Ze nemen zich voor om Ivan en Erik eind 2020 een bedrag te schenken.\n\nHet gewonnen geld hebben ze op 1 januari 2014 op een spaardeposito gestort. Op 1 januari 2016 hebben ze eenmalig € 5.000 op deze rekening bijgestort. Willem en Liesbeth hebben geen ander vermogen dan het spaardeposito.\n\nWillem en Liesbeth hebben in 2020 een te groot vermogen en daardoor geen recht op huurtoeslag in 2020.",
+    "answer": "• \\((55.000 \\times 1,02^2 + 5.000) \\times 1,02^4 = 67.351,09\\) of \\(55.000 \\times 1,02^6 + 5.000 \\times 1,02^4 = 67.351,09\\)\n• \\(67.351,09 > 60.720\\). Daarmee vervalt het recht op huurtoeslag in 2020"
+  },
+  {
+    "id": "Vraag 23",
+    "score": "maximumscore 1",
+    "vraag": "Bereken het bedrag aan huurtoeslag dat Willem en Liesbeth in 2020 zijn misgelopen doordat ze geen recht meer hadden op huurtoeslag.",
+    "introductie": "",
+    "answer": "\\(12 \\times 168 = € 2.016\\)"
+  },
+  {
+    "id": "Vraag 24",
+    "score": "maximumscore 2",
+    "vraag": "Bereken de schenkbelasting over de schenking aan Erik.",
+    "introductie": "De schenkingsplannen van eind 2020 worden bijgesteld.\nWillem en Liesbeth hebben op dat moment een slechte relatie met Ivan en besluiten om op 31 december 2020 alleen een schenking van € 10.000 te doen aan hun kleinkind Erik.",
+    "answer": "Een van de volgende berekeningen:\n– \\((10.000 - 2.173) \\times 0,18 = € 1.408,86\\)\n– \\(102.010 > 10.000\\). Als Erik de schenking gebruikt voor een koophuis is de schenking volledig vrijgesteld van schenkbelasting. Dus is de schenkbelasting € 0."
+  },
+  {
+    "id": "Vraag 25",
+    "score": "maximumscore 4",
+    "vraag": "Toon met een berekening van het vermogen van Willem en Liesbeth aan dat zij nu zowel in 2021 als in 2022 wel recht zullen hebben op huurtoeslag. Geef de berekening voor zowel 2021 als voor 2022.\nGa er hierbij van uit dat de vermogensgrens in 2021 en 2022 gelijk is aan die in 2020.",
+    "introductie": "Om de schenking aan Erik te kunnen betalen, nemen Willem en Liesbeth op 31 december 2020 eenmalig een bedrag van het spaardeposito op, na aftrek van de boete.\nDiezelfde dag nog maken ze de schenking over aan Erik.\nDe schenking aan Erik kan gevolgen hebben voor het recht op huurtoeslag over 2021 en 2022.",
+    "answer": "• Vermogen op 1 januari 2021 na geldopname en boete: onder de vermogensgrens \\(67.351,09 \\times 1,02 - 10.000 - 0,01 \\times 10.000 \\times 3 = 58.398,11\\)\n• \\(58.398,11 < 60.720\\). In 2021 recht op huurtoeslag\n• Saldo spaardeposito op 1 januari 2022: \\(58.398,11 \\times 1,02 = 59.566,07 < 60.720\\). Ook in 2022 recht op huurtoeslag"
+  },
+  {
+    "id": "Vraag 26",
+    "score": "maximumscore 2",
+    "vraag": "Leg uit wat de buurman met deze tip bedoelt. Ga hierbij als volgt te werk: Wat wordt verstaan onder legitieme portie? Leg uit dat door schenkingen de legitieme portie van Ivan afneemt.",
+    "introductie": "",
+    "answer": "• De legitieme portie is het gedeelte van de erfenis waar een kind recht op houdt wanneer hij/zij in een testament onterfd wordt (de helft van wat hij/zij zonder testament zou hebben gekregen)\n• Door schenkingen aan Erik daalt het vermogen van Willem en Liesbeth en daarmee ook de legitieme portie van Ivan"
+  },
+  {
+    "id": "Vraag 27",
+    "score": "maximumscore 4",
+    "vraag": "Geef voor elk van de twee financiële feiten (a en b) aan wat de consequenties ervan zijn voor zowel het liquiditeitsoverzicht als de winst- en verliesrekening. Vul hiervoor de uitwerkbijlage bij deze vraag volledig in (naam van de post, bedrag en juiste plek).",
+    "introductie": "In deze opgave is het btw-tarief 21%.\n\nAnnemiek en haar zakenpartner Rianna hebben een relatiebemiddelingsbureau: Only1 vof. De administratie wordt door Annemiek gedaan. Op 30 december 2020 heeft ze onderstaande (gedeeltelijk ingevulde) overzichten opgesteld voor de nog niet afgesloten maand december 2020.\n\nLiquiditeitsoverzicht van december 2020:\nuitgaven: marketing 555, huur-overig 250, afgedragen btw 2.800, privé-onttrekking Rianna 2.000, privé-onttrekking Annemiek 3.000\nontvangsten: relatiebemiddeling 9.680\n\nWinst- en verliesrekening over december 2020:\nkosten: marketingkosten 450, huurkosten 460, overige kosten 240, afschrijvingskosten 200\nopbrengsten: relatiebemiddeling 7.500\n\nAnnemiek moet op 31 december 2020 nog enkele financiële feiten in deze overzichten verwerken.\na Only1 heeft een banklening. Op 31 december 2020 worden de interest van € 600 over geheel 2020 en de jaarlijkse aflossing van € 2.000 betaald.\nb Op 31 december 2020 komen er nog ontvangsten binnen van facturen die in november zijn verzonden voor verleende bemiddelingsdiensten van Only1. Het gaat om een totaalbedrag van € 2.178 inclusief 21% btw. De btw is al eerder verrekend met de Belastingdienst.\n\nOnly1 bepaalt het resultaat elke maand.",
+    "answer": "Liquiditeitsoverzicht:\nfinancieel feit a: uitgaven - interest € 600, aflossing € 2.000\nfinancieel feit b: ontvangsten - relatiebemiddeling € 2.178\n\nWinst- en verliesrekening:\nfinancieel feit a: kosten - interest(kosten) € 50\nfinancieel feit b: -\n\nToelichting: interest(kosten): \\(\\frac{600}{12} = 50\\)\n\nOpmerkingen:\n- Per juiste naam, bedrag en plek 1 scorepunt toekennen.\n- Voor elke ten onrechte opgevoerde post 1 scorepunt in mindering brengen."
+  },
+  {
+    "id": "Vraag 28",
+    "score": "maximumscore 3",
+    "vraag": "Toon met een berekening aan of Only1 zich op 31 december 2020 aan deze overeenkomst met de kredietverstrekker houdt.",
+    "introductie": "Volgens de overeenkomst met de kredietverstrekker mag het eigen vermogen van Only1 aan het einde van een maand nooit minder zijn dan aan het begin van die maand.",
+    "answer": "• bedrijfsresultaat: \\(7.500 - 450 - 460 - 240 - 200 - 50 (interest) = 6.100\\)\n• bedrijfsresultaat – privé-onttrekkingen = \\(6.100 - 5.000\\)\n• dus het eigen vermogen stijgt (met 1.100) / daalt niet\n\nOpmerking: Wanneer in de eerste twee onderdelen van de uitwerking van deze vraag gewerkt wordt met gegevens uit het liquiditeitsoverzicht, dan kan het 3e scorepunt niet worden toegekend."
+  },
+  {
+    "id": "Vraag 29",
+    "score": "maximumscore 2",
+    "vraag": "Met welke aanpassing van de rechtsvorm van Only1 kunnen de zorgen van Nick worden weggenomen? Motiveer het antwoord.",
+    "introductie": "Annemiek vertelt haar zakenpartner Rianna, dat ze in de maand februari 2021 met haar levenspartner Nick wil gaan trouwen. Op dit moment hebben Annemiek en Nick een samenlevingscontract. Om de kosten van de notaris te voorkomen, trouwt Annemiek het liefst in wettelijke (beperkte) gemeenschap van goederen, maar Nick is bang dat er dan een kans bestaat dat hij in dat geval ook opdraait voor de schulden van Only1.",
+    "answer": "• Door de vof om te zetten in een bv (of in een andere ondernemingsvorm met rechtspersoonlijkheid)\n• zijn de eigenaren niet meer hoofdelijk aansprakelijk voor de schulden van de onderneming"
+  }
+]

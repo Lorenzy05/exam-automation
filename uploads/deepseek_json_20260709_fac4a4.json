@@ -1,0 +1,128 @@
+[
+  {
+    "id": "Vraag 1",
+    "score": "maximumscore 4",
+    "introductie": "Onderzoek uit 2013 heeft uitgewezen dat linkshandigen eerder geneigd zijn ronde getallen te kiezen dan rechtshandigen. Deelnemers aan het onderzoek kregen elk 60 vragen voorgelegd, waarop het antwoord een geheel getal is.\n\nDe vragen waren bijvoorbeeld:\n– Hoeveel knopen heb je in je klerenkast?\n– Hoeveel diersoorten kun je noemen?\n– Hoeveel eieren heb je vorig jaar gegeten?\n\nBij het onderzoek werd alleen gekeken naar de vragen waarop een antwoord werd gegeven vanaf 20 tot en met 1000. Linkshandigen bleken vaker een rond getal als antwoord te geven dan rechtshandigen.\n\nWat is eigenlijk een rond getal? Een rond getal is een getal dat eindigt op één of meer nullen, dus bijvoorbeeld 20 of 300. Maar is 100 een ronder getal dan bijvoorbeeld 1000? En hoe zit het dan met getallen die niet op een nul eindigen, maar wel 'mooi' zijn, zoals bijvoorbeeld 25?\n\nOm de rondheid van getallen te bepalen, gebruikten de onderzoekers de definitie van Sigurd. Deze definitie zegt dat de rondheid van een getal ervan afhangt of het getal een veelvoud is van machten van 10, of van helften of kwarten van machten van 10.\n\nDe rondheid R wordt voor de getallen (n) vanaf 20 tot en met 1000 dan als volgt berekend:\n\n\\[R(n) = \\frac{1000}{n} + \\frac{100}{n} + \\frac{10}{n} + \\frac{1}{2} \\cdot \\left(\\frac{500}{n} + \\frac{50}{n} + \\frac{5}{n}\\right) + \\frac{1}{4} \\cdot \\left(\\frac{250}{n} + \\frac{25}{n}\\right)\\]\n\nElke term telt alleen mee als n een veelvoud van de teller is.\n\nWe spreken af dat getallen n ronder zijn, naarmate R(n) hoger is.\n\nZo geldt bijvoorbeeld voor het getal 600:\n\n\\[R(600) = \\frac{1000}{600} + \\frac{100}{600} + \\frac{10}{600} + \\frac{1}{2} \\cdot \\left(\\frac{500}{600} + \\frac{50}{600} + \\frac{5}{600}\\right) + \\frac{1}{4} \\cdot \\left(\\frac{250}{600} + \\frac{25}{600}\\right) \\approx 0,24\\]",
+    "answer": "• R(750) = 1000/750 + 100/750 + 10/750 + 1/2·(500/750 + 50/750 + 5/750) + 1/4·(250/750 + 25/750)\n• R(750) = 0,14...\n• Dus 600 is het rondst"
+  },
+  {
+    "id": "Vraag 2",
+    "score": "maximumscore 4",
+    "introductie": "De rondheid van 1000 is groter dan die van 500. Het is echter niet zo dat 600 ook ronder is dan 500. Sterker nog, voor alle honderdtallen tussen 500 en 1000 geldt dat de rondheid ervan steeds kleiner wordt.\n\nJe kunt dat beredeneren door de formule te herschrijven tot een formule die alleen voor honderdtallen tussen 500 en 1000 geldt. Dat kan worden gedaan met behulp van de substitutie n = 100p (met p de gehele getallen 6 tot en met 9) en daarna de formule te herleiden tot R = 23/(16p).",
+    "answer": "• Substitutie van n = 100p geeft R = 1/p + 1/(10p) + 1/(4p) + 1/(40p) + 1/(16p)\n• Herleiden tot R = 23/(16p)\n• Als p toeneemt (van 6 naar 9), dan wordt de noemer van 23/(16p) groter (en de teller blijft constant)\n• Als de noemer groter wordt, dan wordt R = 23/(16p) (en dus de rondheid) kleiner"
+  },
+  {
+    "id": "Vraag 3",
+    "score": "maximumscore 4",
+    "introductie": "Er waren 200 deelnemers aan het onderzoek, die elk 60 vragen kregen voorgelegd. 1,3% van de gegeven antwoorden was een getal boven de 1000. Na het wegstrepen van deze antwoorden, en het wegstrepen van de antwoorden beneden de 20, bleven er 3412 antwoorden over die waren gegeven door linkshandigen, en 4329 die waren gegeven door rechtshandigen.",
+    "answer": "• (Er zijn) 60·200 = 12000 (antwoorden gegeven)\n• (Er zijn) 0,013·12000 = 156 (antwoorden boven de 1000)\n• (Er zijn) 12000 – 3412 – 4329 – 156 = 4103 (antwoorden beneden de 20)\n• Dat is 4103/12000 · 100 = 34,2(%) (antwoorden beneden de 20)\n\nof\n\n• (Er zijn) 60·200 = 12000 (antwoorden gegeven)\n• 3412 + 4329 = 7741 ofwel 7741/12000 · 100 = 64,5(%) (van alle gegeven antwoorden zijn antwoorden van 20 tot en met 1000)\n• Er moet nog 1,3(%) worden afgehaald (antwoorden boven de 1000)\n• Dus 100 – 64,5 – 1,3 = 34,2(%) (antwoorden beneden de 20)"
+  },
+  {
+    "id": "Vraag 4",
+    "score": "maximumscore 4",
+    "introductie": "In onderstaande figuur staat een overzicht van de gegeven antwoorden door de links- en rechtshandigen. Van de 3412 antwoorden van de linkshandigen was 6,7% het getal 20. Van de 4329 gegeven antwoorden van de rechtshandigen was dit percentage 5,7. Het verschil tussen deze twee percentages is 1. In de figuur zie je daarom bij het getal 20 een stip staan op een hoogte van 1%.\n\nDe horizontale as heeft een logaritmische schaalverdeling. In de figuur is het volgende zichtbaar gemaakt: hoe dikker de verticale streep bij een getal, hoe ronder dat getal. Veel ronde getallen worden procentueel vaker genoemd door linkshandigen dan door rechtshandigen.\n\nHet antwoord 100 werd 276 maal gegeven door de linkshandigen.",
+    "answer": "• (276/3412·100 =) 8,08...%\n• Aflezen dat het verschil tussen de percentages van links- en rechtshandigen 1,6% is\n• Het percentage voor de rechtshandigen is dus 6,5\n• 6,5% van 4329 = 281 keer\n\nOpmerking: Bij deze vraag is een afleesmarge van 0,1% toegestaan."
+  },
+  {
+    "id": "Vraag 5",
+    "score": "maximumscore 4",
+    "introductie": "We geven twee uitspraken:\n\n1. Naarmate getallen groter worden, worden ze minder vaak gekozen.\n2. Grote getallen worden procentueel bijna even vaak door de linkshandigen als door de rechtshandigen als antwoord gegeven.",
+    "answer": "Een antwoord als:\n• Uitspraak 1 volgt niet uit de figuur, omdat het voor grote getallen ook mogelijk is dat ze heel vaak als antwoord worden gegeven, maar daarbij even vaak door links- als door rechtshandigen\n• Uitspraak 2 volgt wel uit de figuur, omdat voor heel veel grote getallen het verschil tussen de percentages ongeveer nul is\n\nOpmerkingen:\n– Als de kandidaat geen of een onjuiste redenering gebruikt, voor het betreffende antwoordelement geen scorepunten toekennen.\n– Voor beide antwoordelementen mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 6",
+    "score": "maximumscore 3",
+    "introductie": "Op de Hasseltrotonde in Tilburg staat een huis. Eigenlijk is 'staat' niet het goede woord, want het huis beweegt: het draait in het rond. Het gevolg is dat elke keer dat je langs de rotonde rijdt, het huis op een andere plaats kan staan. Het is een kunstproject, ontworpen door John Körmeling.\n\nHet huis legt in 20 uur één ronde af, zodat je, als je de rotonde elke dag op hetzelfde tijdstip passeert, het huis geen twee opeenvolgende dagen op dezelfde plaats ziet.\n\nOp een maandag staat het huis om acht uur 's morgens (08.00 uur) precies aan de oostkant van de rotonde. Voor het vervolg van de opgave is dit t = 0. In figuur 1 is een overzicht van de situatie te zien. Het huis is in figuur 1 weergegeven als vierkantje en bevindt zich in punt O.\n\nHet huis draait met de rijrichting van het verkeer mee.",
+    "answer": "• Dat is 12,5 uur na t = 0\n• 10 uur is 1/2 cirkel en 2,5 uur is een 1/8 cirkel\n• Het getekende punt (zuidwest)"
+  },
+  {
+    "id": "Vraag 7",
+    "score": "maximumscore 3",
+    "introductie": "",
+    "answer": "• Na 120 uur (6 ronden) is het huis weer op dezelfde plaats\n• 120 uur komt overeen met 5 dagen\n• Na (7·5 dagen =) 5 (weken)\n\nof\n\n• Een week heeft 7·24 = 168 uur\n• Na 840 uur staat het huis weer op dezelfde plaats\n• Na (840 : 24 : 7 =) 5 (weken)\n\nof\n\n• Een week heeft 7·24 = 168 uur\n• Het huis gaat 168:20 = 8,4 keer rond in een week\n• (Het eerste veelvoud van 8,4 dat een geheel getal oplevert is 42, dus) na 5 (weken)\n\nOpmerking: Als de kandidaat concludeert dat het huis elke dag 4 uur vroeger punt O passeert, daarbij vergetende dat op woensdag het huis dan twee keer punt O passeert, en daarmee een cyclus van 6 dagen en als antwoord 6 weken berekent, voor deze vraag 1 scorepunt toekennen."
+  },
+  {
+    "id": "Vraag 8",
+    "score": "maximumscore 3",
+    "introductie": "De straal van de cirkel waarover het huis beweegt, is 30 meter. De afstand A in meters van het huis tot de west-oost-as gedurende een rondgang over de rotonde kan worden weergegeven met de formule A = 30 sin(π/10 · t), met t de tijd in uren, en t = 0 op het moment dat het huis in O is. Hierbij worden afstanden onder de west-oost-as als negatieve getallen weergegeven.\n\nJe kunt de formule ook zó schrijven dat het beginpunt (t = 0) in het noorden, in punt N ligt. De formule heeft dan de volgende vorm: y = 30 sin(π/10 · (t − d)).",
+    "answer": "• Punt N ligt een kwart cirkel verder\n• Een kwart cirkel komt overeen met 20:4 = 5 (uur)\n• d = -5 of 15, 35, 55, ...\n\nof\n\n• De vergelijking 30 sin(π/10 · (0 - d)) = 30 moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost\n• d = -5 of 15, 35, 55, ..."
+  },
+  {
+    "id": "Vraag 9",
+    "score": "maximumscore 4",
+    "introductie": "In figuur 2 zie je aan de vetgemaakte cirkeldelen waar het huis zich minder dan 15 meter van de west-oost-as bevindt.",
+    "answer": "• De vergelijkingen 30 sin(π/10 · t) = 15 en 30 sin(π/10 · t) = -15 moeten worden opgelost\n• Beschrijven hoe deze vergelijkingen kunnen worden opgelost\n• t = 1,66... en t = 8,33... en t = 11,66... en t = 18,33...\n• Dus 1,66... + 11,66... - 8,33... + 1,66... = 6,66... (uur) en dat geeft 33(%)\n\nOpmerkingen:\n– Als de kandidaat slechts één van de vergelijkingen heeft opgelost en daarna gebruik makend van symmetrie tot het juiste antwoord is gekomen, hiervoor geen scorepunten in mindering brengen.\n– Als de kandidaat slechts één van de vergelijkingen correct heeft opgelost, voor deze vraag maximaal twee scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 10",
+    "score": "maximumscore 3",
+    "introductie": "Op foto 1 zie je de Mathematical Bridge, een houten brug in Cambridge. Deze brug werd in 1748 ontworpen door William Etheridge.\n\nAls je goed kijkt naar de brug, dan zie je dat deze bestaat uit een aantal balken die een denkbeeldige boog (gevormd door de onderkant van de brug) raken.\n\nWe maken van deze brug een wiskundig model. De onderkant van de brug is 12,19 m breed en deze onderkant beschouwen we als een deel van een cirkel met straal 9,75 m. Zie de figuur, waarin de maten gegeven zijn in meters. De standaardformule voor een cirkel met middelpunt (0, 0) en straal r is x² + y² = r².\n\nWanneer we de oorsprong O kiezen zoals in de figuur aangegeven, dan geldt voor de hoogte van de onderkant van de brug:\n\n\\[y = \\sqrt{95,0625 - x^2}\\]\n\nHierbij zijn x en y in meters.",
+    "answer": "• x² + y² = 9,75²\n• y² = 95,0625 - x²\n• y = √(95,0625 - x²) (y = -√(95,0625 - x²) is hier niet van toepassing)"
+  },
+  {
+    "id": "Vraag 11",
+    "score": "maximumscore 3",
+    "introductie": "Er varen veel bootjes onder de brug door. Het is daarom belangrijk om te weten hoe hoog de onderkant van de brug op bepaalde punten is ten opzichte van de waterspiegel.",
+    "answer": "• Het hoogste punt ligt op y(0) = 9,75 (m)\n• Het begin van de boog ligt op y(-6,095) = 7,61... (m)\n• Het hoogteverschil is 214 (cm) (of 2,14 m)"
+  },
+  {
+    "id": "Vraag 12",
+    "score": "maximumscore 4",
+    "introductie": "Op foto 3 zie je een raaklijn die ongeveer gelijk loopt met het begin van het looppad van de brug. Deze raaklijn raakt de cirkel in het punt (-1,90; 9,56). Zowel dit punt als het beginpunt van de raaklijn is in de foto aangegeven.",
+    "answer": "• dy/dx = 1/2 · (95,0625 - x²)^(-1/2) · -2x\n• y'(-1,90) = 0,198...\n• Een antwoord als: (het looppad van) de brug heeft (het eerste stuk) een helling van (ongeveer) 0,2 (of: een hellingspercentage van (ongeveer) 20(%))\n\nOpmerkingen:\n– Als bij het differentiëren de kettingregel niet is gebruikt, mogen voor het eerste antwoordelement geen scorepunten worden toegekend.\n– Voor het eerste antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 13",
+    "score": "maximumscore 4",
+    "introductie": "Electronic Sports, afgekort E-Sports, is de term die wordt gebruikt voor het competitief spelen van computerspellen. Hoewel het tegen andere spelers spelen van computerspellen al bijna net zo lang bestaat als de spellen zelf, wordt algemeen aangenomen dat E-Sports bestaat sinds 1998. Dat is namelijk het jaar dat er voor het eerst een officieel E-Sports-toernooi gehouden werd waarbij geldprijzen te winnen waren.\n\nIn 1998 was er in totaal zo'n 100 000 dollar te verdienen door de spelers. Sinds dat jaar is E-Sports uitgegroeid tot een internationaal fenomeen. In 2016 streden tienduizenden spelers in zo'n honderd verschillende spellen om een totale prijzenpot van ruim 95 miljoen dollar.\n\nDe totale prijzenpot nam van 2009 tot en met 2016 toe van 3,7 miljoen tot 95,1 miljoen dollar. Als we ervan uitgaan dat deze groei exponentieel was en ook na 2016 exponentieel doorzet, dan zal het totale prijzengeld binnen enkele jaren tot boven de 1 miljard dollar stijgen.",
+    "answer": "• De jaarlijkse groeifactor is (95,1/3,7)^(1/7) = 1,59...\n• De vergelijking 95,1·1,59...^t = 1000 moet worden opgelost\n• Beschrijven hoe deze vergelijking kan worden opgelost (bijvoorbeeld met behulp van een tabel)\n• Het antwoord: t = 5,07... dus in 2022 (of 2021)\n\nOpmerkingen:\n– Als gerekend wordt met (95,1 - 3,7)/7, voor deze vraag maximaal 2 scorepunten toekennen.\n– Als gerekend wordt met 95,1/3,7 : 7, voor deze vraag maximaal 2 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 14",
+    "score": "maximumscore 4",
+    "introductie": "Bijna de helft van het totale prijzengeld in E-Sports wordt gewonnen door spelers van één bepaald spel. Dit spel wordt gespeeld door twee teams van elk vijf spelers, waarbij elk van de spelers een eigen held bestuurt. De spelers proberen met hulp van door de computer bestuurde troepen het gebied van de tegenstander te veroveren.\n\nEr zijn bij dit spel 112 verschillende helden, die worden onderverdeeld in drie categorieën: er zijn 49 aanvallers, 27 verdedigers en de overige helden zijn ondersteunende helden.\n\nAan het begin van het spel kiezen de teams volgens een gecompliceerd systeem beurtelings hun helden. Iedere held kan hierbij slechts één keer gekozen worden.\n\nHet is gebruikelijk dat een team bestaat uit twee aanvallers, één verdediger en twee ondersteunende helden.",
+    "answer": "• Er zijn 36 ondersteunende helden\n• De twee aanvallers kunnen op C(49,2) manieren gekozen worden en de twee ondersteunende helden op C(36,2) manieren\n• Berekend moet worden C(49,2)·C(36,2)·27\n• Het antwoord: 20 003 760"
+  },
+  {
+    "id": "Vraag 15",
+    "score": "maximumscore 4",
+    "introductie": "In elk team zitten vijf helden. Het spelgebied waarop de teams elkaar bestrijden kan globaal worden ingedeeld in drie zones: Noord, Midden en Zuid. Een held kan een rol krijgen in een van deze drie zones. Bovendien bestaat er de mogelijkheid om een held tussen de zones te laten wisselen; we noemen dat een zwervende held. Er zijn dus eigenlijk vier mogelijke rollen voor een held: Noord, Midden, Zuid en zwervend.\n\nTeams kiezen er altijd voor om in elk van de drie zones ten minste één held te plaatsen. Een mogelijke verdeling van de aantallen helden is dan bijvoorbeeld: 1 held in Noord, 1 held in Midden, 2 helden in Zuid en 1 zwervende held. We gaan er hierbij vanuit dat het niet van belang is welke held in welke zone aanwezig is.",
+    "answer": "Als er geen zwerwende helden zijn, dan zijn de mogelijke verdelingen over de zones 3-1-1 en 2-2-1. Deze verdelingen kunnen elk op 3 manieren\nAls er één zwerwende held is, dan is de enige mogelijke verdeling voor de andere vier helden 2-1-1, en dat kan op 3 manieren\nAls er twee zwerwende helden zijn, dan is de enige mogelijke verdeling voor de andere drie helden 1-1-1, en dat kan op 1 manier\nHet antwoord: (3+3+3+1=) 10 mogelijke verdelingen\n\nof\n\nDe drie zones Noord, Midden en Zuid moeten elk één held krijgen, dus er moeten nog twee helden worden verdeeld\nAls deze twee helden dezelfde positie krijgen, zijn daarvoor 4 mogelijkheden (Noord, Midden, Zuid, zwervend)\nAls ze een verschillende positie krijgen zijn daarvoor C(4,2) = 6 mogelijkheden\nHet antwoord: (4+6=) 10 mogelijke verdelingen\n\nOpmerking: Als de kandidaat het antwoord vindt door alle mogelijke verdelingen uit te schrijven, hierbij per vergeten of foute verdeling 1 scorepunt in mindering brengen."
+  },
+  {
+    "id": "Vraag 16",
+    "score": "maximumscore 4",
+    "introductie": "Het verloop van de hoogte van de prijzenpot voor The International 2016 staat in figuur 2.\n\nDe totale prijzenpot voor The International 2016 was als volgt opgebouwd:\n– De organisatie van het toernooi, in dit geval de ontwikkelaar van het spel, legde een bepaald startbedrag in de prijzenpot.\n– De ontwikkelaar gaf de spelers van het spel vanaf 16 mei de mogelijkheid om virtuele voorwerpen te kopen die zij in het spel konden gebruiken. Van de opbrengsten daarvan werd 25% aan de prijzenpot toegevoegd.\n\nDe grafiek in figuur 2 kan redelijk worden benaderd met de volgende formule:\n\n\\[P = 8,157 \\cdot \\ln(0,1(t+10)) + 1,6\\]\n\nIn deze formule is P het totale prijzengeld in miljoenen dollars en t de tijd in dagen met t = 0 op 16 mei 2016.\n\nVolgens een website die verslag doet van E-Sports-toernooien hadden spelers binnen een maand 40 miljoen dollar uitgegeven aan virtuele voorwerpen.",
+    "answer": "• Op t = 0 geldt P = 1,6 dus het startbedrag was 1,6 (miljoen dollar)\n• Als er 40 miljoen dollar door spelers uitgegeven is, dan is er 10 miljoen dollar in de prijzenpot bij gekomen\n• Beschrijven hoe de vergelijking 8,157·ln(0,1(t+10)) + 1,6 = 11,6 kan worden opgelost\n• Het antwoord: t = 24,07... dus na 25 (of 24) (dagen)\n\nOpmerkingen:\n– Als de kandidaat de vergelijking P = 40 heeft opgelost, voor deze vraag maximaal 2 scorepunten toekennen.\n– Als de kandidaat de vergelijking P = 10 heeft opgelost, voor deze vraag maximaal 3 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 17",
+    "score": "maximumscore 5",
+    "introductie": "In de grafiek in figuur 2 is goed te zien dat de toename van de totale prijzenpot niet regelmatig verliep. Dat kwam doordat de ontwikkelaar af en toe met speciale acties kwam om spelers te verleiden extra voorwerpen te kopen.\n\nEen van die acties was bijvoorbeeld op 30 juni. Op die dag groeide de prijzenpot met 1,125 miljoen dollar. Dat is een veel sterkere toename dan je op basis van de afgeleide van P mag verwachten.",
+    "answer": "Op 30 juni geldt t = 45\ndP/dt = 8,157 · 1/(0,1(t+10)) · 0,1 (of een gelijkwaardige vorm)\ndP/dt(45) = 0,14...\n1,125/0,14... = 7,58... , dus 8 keer zo groot\n\nOpmerkingen:\n– Als bij het differentiëren de kettingregel niet is gebruikt, mogen voor het tweede antwoordelement geen scorepunten worden toegekend.\n– Voor het tweede antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend."
+  },
+  {
+    "id": "Vraag 18",
+    "score": "maximumscore 3",
+    "introductie": "New York is al decennialang een van de populairste steden ter wereld om te wonen met als gevolg dat de gemiddelde prijs van huurwoningen er explosief gestegen is. In 1970 bedroeg de gemiddelde huur van een woning in New York $ 125 per maand. In 2013 was dat gestegen tot $ 917 per maand. Dat is een toename van ruim 600%.\n\nZo'n vergelijking is echter niet helemaal eerlijk, want de waarde van geld verandert ook. Dat heet inflatie. Sinds 1970 bedroeg de gemiddelde inflatie per jaar 3,95%. We gaan ervan uit dat sinds 1970 de huurprijzen, onafhankelijk van andere factoren, jaarlijks door de inflatie 3,95% gestegen zijn.\n\nDoor de $ 125 uit 1970 om te rekenen naar dollars uit 2013 kan je de reële gemiddelde huurstijging berekenen. De reële gemiddelde huurstijging is de procentuele stijging van de gemiddelde huurprijzen boven op de stijging als gevolg van de inflatie.",
+    "answer": "• De groeifactor voor de inflatie sinds 1970 is gelijk aan 1,0395^43\n• 125 (dollar) in 1970 komt dus overeen met 125·1,0395^43 = 661,... (dollar) in 2013\n• (917 - 661,...)/661,... · 100 = 38,67... dus het antwoord: 38,7(%)"
+  },
+  {
+    "id": "Vraag 19",
+    "score": "maximumscore 4",
+    "introductie": "In 1960 bedroeg de huurprijs in New York $ 561 en was de huurlast 15%.\n\nDoordat de huurprijzen sneller stijgen dan de inkomens, neemt de huurlast steeds verder toe: van 15% in 1960 tot 21% in 2013. Een econoom beweert dat er zich grote problemen zullen gaan voordoen als de huurlast boven de 25% uitkomt. De econoom gaat ervan uit dat de huurlast exponentieel is toegenomen sinds 1960 en dat die exponentiële stijging zich ook na 2013 voortzet.",
+    "answer": "• De groeifactor tussen 1960 en 2013 is 21/15 (= 1,4)\n• De groeifactor per jaar is dus 1,4^(1/53) (= 1,00636...)\n• Beschrijven hoe de vergelijking 15·1,00636...^t = 25 kan worden opgelost (bijvoorbeeld met behulp van een tabel)\n• Het antwoord: t = 80,4... dus in het jaar 2041 (of 2040)\n\nOpmerkingen:\n– Als gerekend wordt met (21 - 15)/15, voor deze vraag maximaal 2 scorepunten toekennen.\n– Als gerekend wordt met 21/15 : 53, voor deze vraag maximaal 2 scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 20",
+    "score": "maximumscore 4",
+    "introductie": "In de figuur hieronder is het werkelijke verloop van de huurprijs in New York en van het inkomen van zijn inwoners als percentage van de bedragen in 1960 uitgezet tegen de tijd.\n\nHieronder staan twee uitspraken die gaan over de gegevens in de figuur:\n1. In de periode 1960-1980 steeg de huurprijs sneller dan in de periode 1980-2000.\n2. In de periode 1990-2000 daalde de huurlast.",
+    "answer": "• De punten van de grafiek horend bij 1960, 1980 en 2000 liggen op één lijn, dus de huren stegen (in absolute zin) in beide periodes even snel. Dus uitspraak 1 is niet waar\n• Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. De huurlast neemt dan af, dus uitspraak 2 is waar\n\nof\n\n• Een berekening waaruit blijkt dat de procentuele stijging van de huren ten opzichte van het eerste jaar (1960) van de eerste periode (1960-1980) groter is dan de procentuele stijging ten opzichte van het eerste jaar (1980) van de tweede periode (1980-2000). Dus uitspraak 1 is waar\n• Tussen 1990 en 2000 stijgen de huren nauwelijks, terwijl het inkomen flink toeneemt. De huurlast neemt dan af, dus uitspraak 2 is waar\n\nOpmerkingen:\n– Voor zowel het eerste als het tweede antwoordelement mag voor een niet volledig juist antwoord 1 scorepunt worden toegekend.\n– Als de kandidaat geen of een onjuiste redenering gebruikt, voor het betreffende antwoordelement geen scorepunten toekennen."
+  },
+  {
+    "id": "Vraag 21",
+    "score": "maximumscore 7",
+    "introductie": "Het primair inkomen van een huishouden bestaat uit de som van alle bruto inkomens uit werk en vermogen van alle personen uit dat huishouden. Als in een huishouden niemand betaald werk heeft of over vermogen beschikt, dan is het primair inkomen van dit huishouden gelijk aan nul.\n\nHet totale primair inkomen van alle huishoudens in Nederland in 2014 was 376,3 miljard euro. Er waren toen in totaal 7,8 miljoen huishoudens en 16,7 miljoen personen.\n\nIn de tabel zijn alle huishoudens op basis van hun primair inkomen gerangschikt en verdeeld in tien groepen die elk ongeveer evenveel huishoudens bevatten. De eerste groep bevat de huishoudens met de laagste primaire inkomens en de tiende groep bevat die met de hoogste primaire inkomens.\n\nIn de tabel kun je bijvoorbeeld zien dat de groep met de hoogste primaire inkomens 776 000 huishoudens bevat en uit 2 535 000 personen bestaat. Van het totale primair inkomen van 376,3 miljard euro is 35% van deze groep. Dit is 131,705 miljard euro.\n\nDe mate van inkomensongelijkheid tussen personen wordt weergegeven door S. We definiëren S als volgt:\nS is het gemiddeld inkomen per persoon in de tiende groep min het gemiddeld inkomen per persoon in de eerste groep.\n\nJe kunt met de bovenstaande gegevens berekenen dat S bij het primair inkomen ongeveer 51 955 euro is.\n\nDoor uitkeringen te geven en belastingen te heffen, verkleint de Nederlandse overheid de inkomensongelijkheid.\n\nAls we bij het primair inkomen van een huishouden alle ontvangen uitkeringen optellen en alle betaalde belastingen eraf halen, krijgen we het secundair inkomen van het huishouden.\n\nIn de figuur staat voor dezelfde tien groepen huishoudens als in de tabel het verschil tussen het secundair en primair inkomen per huishouden.\n\nIn de figuur kun je bijvoorbeeld zien dat het secundair inkomen per huishouden in de eerste vijf groepen hoger is dan het primair inkomen. Er is dan een hoger bedrag aan uitkeringen ontvangen dan er aan belasting is betaald.\n\nDoor de uitkeringen en belastingen zal S bij het secundair inkomen kleiner zijn dan bij het primair inkomen.",
+    "answer": "• Aflezen uit de figuur: in de eerste groep is het secundair inkomen per huishouden 16 000 (euro) hoger dan het primair inkomen; in de tiende groep is dit 76 000 (euro) lager\n• Het totale secundair inkomen in de eerste groep is 16 000·784 000 = 12 544 000 000 (euro)\n• Het totale secundair inkomen in de tiende groep is 131 705 000 000 - 76 000·776 000 = 72 729 000 000 (euro)\n• Het gemiddelde secundair inkomen per persoon in de eerste groep is 12 544 000 000 / 1 138 000 = 11 022,... (euro)\n• Het gemiddelde secundair inkomen per persoon in de tiende groep is 72 729 000 000 / 2 535 000 = 28 689,... (euro)\n• Bij het secundair inkomen is S dus gelijk aan 28 689,... - 11 022,... = 17 667,... (euro)\n• S is (bij het secundair inkomen) 51 955 - 17 667,... = 34 287,... meer dan 30 000 (euro) lager (dan bij het primair inkomen)"
+  }
+]

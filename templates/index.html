@@ -221,6 +221,18 @@
             background: rgba(255, 255, 255, 0.15);
         }
 
+        .btn-ai {
+            background: linear-gradient(135deg, #f59e0b, #fb7185);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            min-width: 88px;
+        }
+
+        .btn-ai:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(245, 158, 11, 0.32);
+        }
+
         .logs-container {
             background: rgba(0, 0, 0, 0.3);
             border-radius: 16px;
@@ -427,6 +439,9 @@
                     <button class="btn btn-secondary" id="resetBtn">
                         <i class="fas fa-undo"></i> Reset
                     </button>
+                    <button class="btn btn-ai" id="aiSuggestBtn" type="button" title="AI suggestions for subject and school language">
+                        <i class="fas fa-wand-magic-sparkles"></i> AI
+                    </button>
                     <button class="btn btn-primary" id="startBtn" disabled>
                         <i class="fas fa-play"></i> Start Automation
                     </button>
@@ -462,6 +477,7 @@
     const fileName = document.getElementById('file-name');
     const startBtn = document.getElementById('startBtn');
     const resetBtn = document.getElementById('resetBtn');
+    const aiSuggestBtn = document.getElementById('aiSuggestBtn');
     const progressFill = document.getElementById('progressFill');
     const progressText = document.getElementById('progressText');
     const questionInfo = document.getElementById('questionInfo');
@@ -640,6 +656,47 @@
         logsContainer.innerHTML = '';
         addLog('system', '🔄 Reset complete, waiting for a new task');
         fileInput.value = '';
+    });
+
+    // AI suggestions
+    aiSuggestBtn.addEventListener('click', () => {
+        const selectedVak = filterVak.value || 'Alle vakken';
+        const selectedNiveau = filterNiveau.value;
+        const selectedJaar = filterJaar.value;
+        const selectedTijdvak = filterTijdvak.value;
+
+        const filters = {
+            vak: selectedVak,
+            niveau: selectedNiveau,
+            jaar: selectedJaar,
+            tijdvak: selectedTijdvak
+        };
+
+        fetch('/api/run', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                mode: 'ai_only',
+                filters: filters
+            })
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                taskId = data.task_id;
+                updateStatus('running', 'Running AI-only mode...');
+                addLog('system', `✨ AI-only mode started for ${selectedVak}, ${selectedNiveau}, ${selectedJaar}, session ${selectedTijdvak}`);
+                addLog('system', '🚀 The browser will open and click the AI button on each question');
+
+                if (statusInterval) clearInterval(statusInterval);
+                statusInterval = setInterval(pollStatus, 1000);
+            } else {
+                alert('Failed to start AI mode: ' + data.error);
+            }
+        })
+        .catch(err => {
+            alert('Request error: ' + err.message);
+        });
     });
 
     // Helper functions

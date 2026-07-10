@@ -1,4 +1,4 @@
-'''
+r'''
 我需要你从下面的 PDF 内容中提取所有题目和答案，生成一个 JSON 文件。
 
 ## 提取规则
@@ -49,6 +49,8 @@ import sys
 import io
 import json
 import argparse
+import os
+import re
 from playwright.sync_api import sync_playwright
 
 # 强制使用UTF-8编码
@@ -57,16 +59,20 @@ sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
 
 # 添加命令行参数解析
 parser = argparse.ArgumentParser()
-parser.add_argument('--json', required=True, help='JSON文件路径')
-parser.add_argument('--vak', default='Wiskunde A', help='科目')
+parser.add_argument('--json', default=None, help='JSON文件路径（可选；不提供时仅执行筛选和点击 AI 按钮）')
+parser.add_argument('--vak', default='Wiskunde C', help='科目')
 parser.add_argument('--niveau', default='vwo', help='级别')
 parser.add_argument('--jaar', default='2023', help='年份')
 parser.add_argument('--tijdvak', default='2', help='时间段')
 args = parser.parse_args()
 
-# 使用传入的JSON文件
-with open(args.json, 'r', encoding='utf-8') as f:
-    answers = json.load(f)
+# 使用传入的JSON文件（可选）
+answers = []
+json_path = None
+if args.json:
+    json_path = os.path.abspath(args.json)
+    with open(json_path, 'r', encoding='utf-8') as f:
+        answers = json.load(f)
 
 # 然后使用 args.vak, args.niveau, args.jaar, args.tijdvak
 # 替代原来硬编码的值
@@ -103,8 +109,6 @@ with sync_playwright() as p:
     page.click("button.bg-accent-orange")
     page.wait_for_timeout(3000)
     print("✅ 筛选已应用")
-    
-    # ... 其余代码保持不变 ...
     
     rows = page.query_selector_all("tr.cursor-pointer")
     total_questions = len(rows)
@@ -240,6 +244,71 @@ with sync_playwright() as p:
       # 情况3：完全找不到 introductie 框
       print(f"  ⚠️ 找不到 introductie 框，跳过")
       return False
+
+
+    def fill_vraag(page, vraag_text):
+      """填入题目本身的 vraag tekst"""
+
+      textarea = page.query_selector("textarea[placeholder='(geen vraagtekst)']")
+      if textarea:
+          print(f"  ✅ 找到 vraag textarea")
+          textarea.fill("")
+          textarea.fill(vraag_text)
+          page.evaluate("element => element.dispatchEvent(new Event('input', { bubbles: true }))", textarea)
+          print(f"  ✅ 已填入 vraag (长度: {len(vraag_text)} 字符)")
+          return True
+
+      print(f"  ⚠️ 找不到 vraag 框，跳过")
+      return False
+
+
+    def fill_score(page, score_text):
+      """填入分数输入框"""
+
+      if not score_text:
+          return False
+
+      match = re.search(r"(\d+)", str(score_text))
+      if not match:
+          print(f"  ⚠️ 无法从 score 提取数字: {score_text}")
+          return False
+
+      score_value = match.group(1)
+      score_input = page.query_selector("input[type='number'][min='0']")
+      if score_input:
+          print(f"  ✅ 找到 score 输入框")
+          score_input.fill(score_value)
+          page.evaluate("element => element.dispatchEvent(new Event('input', { bubbles: true }))", score_input)
+          print(f"  ✅ 已填入 score: {score_value}")
+          return True
+
+      print(f"  ⚠️ 找不到 score 输入框，跳过")
+      return False
+
+
+    def click_ai_suggestions(page):
+      """点击题目编辑页里的 AI-suggesties 按钮"""
+
+      selectors = [
+          "button[title='AI-suggesties voor vaktaal én schooltaal, op basis van de introtekst en de vraag']",
+          "button:has-text('AI')",
+          "button[aria-label*='AI']",
+      ]
+
+      for selector in selectors:
+          try:
+              button = page.query_selector(selector)
+              if button:
+                  print(f"  ✨ 找到 AI 按钮，点击中 ({selector})...")
+                  button.click()
+                  page.wait_for_timeout(1000)
+                  print("  ✅ 已点击 AI 按钮")
+                  return True
+          except Exception as e:
+              print(f"  ⚠️ 点击 AI 按钮失败 ({selector}): {e}")
+
+      print("  ⚠️ 找不到 AI 按钮，跳过")
+      return False
     
     # ============================================================
     # 辅助函数：关闭模态框（安全版）
@@ -293,6 +362,41 @@ with sync_playwright() as p:
             except:
                 pass
             return False
+
+    if not answers:
+        print("✨ 未提供 JSON，进入仅点击 AI 按钮模式")
+        for i in range(total_questions):
+            print(f"\n{'='*50}")
+            print(f"📌 [{i+1}/{total_questions}] 打开题目并点击 AI 按钮...")
+
+            close_modal(page)
+
+            rows = page.query_selector_all("tr.cursor-pointer")
+            if i >= len(rows):
+                print(f"  ⚠️ 行数不足")
+                break
+
+            row = rows[i]
+            row.click()
+            page.wait_for_timeout(2000)
+
+            click_ai_suggestions(page)
+
+            save_btn = page.query_selector("button:has-text('Opslaan en volgende vraag')")
+            if save_btn:
+                print(f"  💾 点击保存并进入下一题...")
+                save_btn.click()
+                page.wait_for_timeout(1500)
+                close_modal(page)
+                page.wait_for_timeout(1000)
+            else:
+                print(f"  ⚠️ 找不到保存按钮，尝试关闭当前页并继续")
+                close_modal(page)
+
+        print(f"\n✅ 仅点击 AI 按钮的流程完成！")
+        input("按 Enter 关闭浏览器...")
+        browser.close()
+        sys.exit(0)
     
 # ========== 主循环 ==========
     for i in range(total_questions):
@@ -312,16 +416,20 @@ with sync_playwright() as p:
         print(f"  题号: Vraag {question_number}")
         
         # ===== 查找当前题目的数据 =====
+        vraag_text = ""
         introductie_text = ""
         answer_text = ""
+        score_text = ""
         for a in answers:
             if a["id"] == f"Vraag {question_number}":
+                vraag_text = a.get("vraag", "")
                 introductie_text = a.get("introductie", "")
                 answer_text = a.get("answer", "")
+                score_text = a.get("score", "")
                 break
         
-        if not answer_text and not introductie_text:
-            print(f"  ⚠️ 无答案且无 introductie，跳过")
+        if not answer_text and not introductie_text and not vraag_text and not score_text:
+            print(f"  ⚠️ 无可填内容，跳过")
             row.click()
             page.wait_for_timeout(1500)
             save_btn = page.query_selector("button:has-text('Opslaan en volgende vraag')")
@@ -334,6 +442,14 @@ with sync_playwright() as p:
         print(f"  🖱️ 点击行进入编辑...")
         row.click()
         page.wait_for_timeout(2000)
+
+        # ===== 填入 vraag =====
+        if vraag_text:
+            print(f"  📝 正在填入 vraag...")
+            if not fill_vraag(page, vraag_text):
+                print(f"  ⚠️ vraag 填入失败，继续...")
+        else:
+            print(f"  ℹ️ 没有 vraag 需要填入")
         
         # ===== 填入 introductie =====
         if introductie_text:
@@ -342,6 +458,18 @@ with sync_playwright() as p:
                 print(f"  ⚠️ introductie 填入失败，继续...")
         else:
             print(f"  ℹ️ 没有 introductie 需要填入")
+
+        # ===== 填入 score =====
+        if score_text:
+            print(f"  🧮 正在填入 score...")
+            if not fill_score(page, score_text):
+                print(f"  ⚠️ score 填入失败，继续...")
+        else:
+            print(f"  ℹ️ 没有 score 需要填入")
+
+        # ===== 点击 AI 建议按钮 =====
+        print(f"  ✨ 尝试点击 AI 建议按钮...")
+        click_ai_suggestions(page)
         
         # ===== 填入答案 =====
         if answer_text:
